@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "record_id": "dialogue-extraction-2026-11-12",
+  "purpose": "verified-extraction-result",
+  "source_image": {
+    "profile_id": "kof94-rebout-jp-slps25448-survey-1",
+    "purpose": "survey-baseline",
+    "size_bytes": 2719744000,
+    "sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade"
+  },
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "specifications": {
+    "catalog": {
+      "path": "config/dialogue-catalog.json",
+      "id": "slps25448-dialogue-tables-v1",
+      "sha256": "3844e9b0e202fe804fd305e50aea242b5d8691e130db37e79ad535cbb9488fce"
+    },
+    "encoding": {
+      "path": "config/dialogue-encoding.json",
+      "id": "kof94-new-mess-u16be-v1",
+      "sha256": "0a5ddc881c20209641d178694dd196cbf2b204f9eddd8ae07b17d114b8e8eea2"
+    },
+    "candidate_review": {
+      "path": "config/dialogue-audit.json",
+      "sha256": "781f6906a3a367e0b6f467e6f15ef9c6b5175f4cf41b850195471144ceee5724"
+    }
+  },
+  "tools": {
+    "extractor": {
+      "path": "tools/dialogue.py",
+      "sha256": "798ddfc58b647556fecf925d532fbd276f888d3f0c306c6065957d64d8aec43b"
+    },
+    "auditor": {
+      "path": "tools/dialogue_audit.py",
+      "sha256": "24a9675230dda324d931a77d77f1ca999343ac21dc6fdd333889901d7511e840"
+    }
+  },
+  "population": {
+    "status": "complete-within-six-adopted-tables",
+    "leaf_references": 380,
+    "physical_strings": 380,
+    "selector_bindings": 381,
+    "unresolved_members_in_these_tables": 0,
+    "whole_game_status": "unresolved",
+    "whole_game_count": null
+  },
+  "statistics": {
+    "leaf_references": 380,
+    "physical_strings": 380,
+    "selector_bindings": 381,
+    "references_by_category": {
+      "victory": 234,
+      "ending": 58,
+      "story": 85,
+      "invitation": 3
+    },
+    "references_by_language": {
+      "ja": 378,
+      "en": 1,
+      "es": 1
+    },
+    "source_code_units_including_controls": 13441,
+    "source_glyph_code_units": 11992,
+    "controls": {
+      "line-break": 605,
+      "end": 380,
+      "advance-space": 315,
+      "layout-reset": 149
+    },
+    "source_bytes": 26882,
+    "identical_source_text_groups": 3,
+    "authored_rows": 0
+  },
+  "font": {
+    "iso_path": "/DATA/BG/NEW_MESS.GRC;1",
+    "atlas_cells": 1024,
+    "atlas_ideograph_cells": 520,
+    "used_glyph_ids": 678,
+    "used_ideograph_glyph_ids": 494,
+    "used_distinct_ideographs": 493,
+    "claim_limit": "Original source atlas/corpus measurement. Used kanji cells include a duplicate bitmap/character; corpus-unused cells are not globally free and counts do not measure Korean glyph demand."
+  },
+  "checks": {
+    "fixed_source_and_regenerated_artifacts": "passed",
+    "csv_source_and_authored_field_preservation": "passed",
+    "unchanged_roundtrip": {
+      "status": "passed",
+      "equivalence": "whole-executable-byte-identity",
+      "physical_units": 380,
+      "leaf_references": 380,
+      "writers": 380,
+      "parsed_bytes": 26882,
+      "protected_bytes": 4025174,
+      "changed_bytes": 0,
+      "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08",
+      "scope": "enumerated catalog, not whole-game completeness"
+    },
+    "independent_candidate_review": {
+      "prose_candidates": {
+        "instruction-bytes": 42,
+        "preceding-HUD-data-prefix": 1,
+        "zero-padding-prefix": 1220,
+        "palette-data": 41
+      },
+      "reference_candidates": {
+        "excluded-non-reference": 13
+      },
+      "reference_sites": {
+        "debug-ASCII-bytes": 2,
+        "instruction-word": 11,
+        "sprite-frame-record": 3,
+        "sprite-coordinate-pair": 1,
+        "invalid-high-low-pair": 1,
+        "consecutive-u16-indices": 1
+      },
+      "newly_adopted_dialogue": 0,
+      "claim_limit": "Reviewed false positives and catalog prefixes are accounted for. Unranked starts and other encodings/consumers are retained or unresolved; this is not a whole-game denominator or relocation proof."
+    },
+    "tests": {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "passed": 21,
+      "failed": 0
+    }
+  },
+  "resource_audit": {
+    "logical_files": 483,
+    "GRC_transform_counts": {
+      "passed-byte-LZ": 80
+    },
+    "GRC_dialogue_states": {
+      "unresolved": 52,
+      "resolved-glyph-provider": 1,
+      "excluded-non-dialogue-art": 27
+    },
+    "reviewed_win_demo_pages": 32,
+    "scope_limit": "All logical files and all GRC transform results are enumerated. NEW_MESS is the confirmed glyph provider; 27 reviewed win-demo images (32 pages) are excluded as non-dialogue art. Other pixel text, containers, movies and external executables are unresolved."
+  },
+  "artifacts": [
+    {
+      "path": "work/dialogue/dialogue.csv",
+      "size_bytes": 244930,
+      "sha256": "7acd9f7a239964456285228687d2ac90b937c6d9ff4f3e8fff9a90bbc4152ce3"
+    },
+    {
+      "path": "work/dialogue/source.json",
+      "size_bytes": 3042898,
+      "sha256": "3e727872af9a3bcc18d47ee28f29ff90d8fe70b3c82e5934b9aa2f58402218ad"
+    },
+    {
+      "path": "work/dialogue/glyph-usage.json",
+      "size_bytes": 285506,
+      "sha256": "1468af43072c1689092f6987ce2ef6e364c13b95a4450b2d65245caffdceae60"
+    },
+    {
+      "path": "work/dialogue/font-kanji.png",
+      "size_bytes": 138563,
+      "sha256": "1073cca6bf406844dd2ead439f6df59fb19bdf5330f892583fd91ea881aa55bb"
+    },
+    {
+      "path": "work/dialogue/report.json",
+      "size_bytes": 5230,
+      "sha256": "435aaa7e44b4fa43d5420da2be1f08ed8a98f38bd1d8d9a2b90d799742b1d718"
+    },
+    {
+      "path": "work/dialogue/roundtrip/SLPS_254.48",
+      "size_bytes": 4052056,
+      "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+    },
+    {
+      "path": "work/dialogue/audit.json",
+      "size_bytes": 3390672,
+      "sha256": "db57bc88b7a47fb0411fea156e13d7d5ac2678603d4e5a7a8b4fce46c3a340a9"
+    },
+    {
+      "path": "work/dialogue/win-demo.png",
+      "size_bytes": 521689,
+      "sha256": "a263a638b1d1b9d51c0cfe4e2efabfe175f1bc237b6bbf7b0ef8296ecb3d231b"
+    }
+  ],
+  "translation_states": {
+    "untranslated": 380
+  },
+  "reinsertion_policy": {
+    "mode": "unchanged-roundtrip-only",
+    "relocation_allowed": false,
+    "space_reclamation_allowed": false,
+    "protected": "All bytes outside the union of parsed source strings; all leaf pointers, descriptor roots, padding and code remain byte-identical."
+  },
+  "runtime": {
+    "original_font": "Full NEW_MESS decoded atlas matched Lucky-result EE RAM at 0x82F440.",
+    "original_win_art": "Full WDEM10 decoded image matched three Lucky-result RAM locations; all 27 images/32 pages have static content review.",
+    "korean_victory_poc": "unverified-on-screen; extraction and byte round trip do not change this status"
+  },
+  "remaining_scopes": [
+    {
+      "id": "other-consumers-and-inline-text",
+      "state": "unresolved",
+      "evidence": "config/dialogue-audit.json; work/dialogue/audit.json. All 1304 prose-ranked residual starts are accounted for as source prefixes, instruction bytes or palette data; all 13 additional reference targets (19 sites) are reviewed coincidences. Every maximal parseable run, including short/non-prose runs, is retained.",
+      "next_check": "Establish the remaining indirect/generated consumers and other encodings against an exhaustive consumer-defined scope. Reviewed search false positives and direct-JAL discovery do not establish a whole-game denominator or relocation safety."
+    },
+    {
+      "id": "graphics-and-containers",
+      "state": "unresolved",
+      "evidence": "The 483 logical disc files are enumerated. All 80 GRC streams decode through the bounded byte-LZ codec with exact termination. WIN_DEM's 27 images/32 pages are reviewed non-dialogue art; WDEM10 matches original Lucky-result RAM at 0x1BD5700, 0x1C15740 and 0x1D0CF00. Other successful decodes are transform results, not non-dialogue exclusions.",
+      "next_check": "Trace BASE/BIN/CNV/DAT containers, remaining pixel text, movies and external executables to their real consumers; establish whether any additional dialogue representation exists."
+    },
+    {
+      "id": "renderer-provider-variants",
+      "state": "unresolved",
+      "next_check": "Verify font/provider selection and punctuation under each story/ending and alternate-selector rendering path."
+    }
+  ],
+  "release_eligible": false,
+  "claim_limit": "The enumerated table population is exact. Whole-game dialogue coverage, language-selector reachability and runtime display of every entry are not established by this catalog."
+}

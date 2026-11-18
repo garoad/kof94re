@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "catalog_id": "kof94-skill-u16le-v1",
+  "purpose": "source-extraction-and-static-consumer-profile",
+  "source_profile": "config/source-profile.json",
+  "script_asset": {
+    "iso_path": "/DATA/SKILL.DAT;1",
+    "size_bytes": 26284,
+    "sha256": "9d8e00d100a5a0220236aca6fb2146e32511a0dc0c2898f5ad6f08a14203ddb2"
+  },
+  "font_asset": {
+    "iso_path": "/DATA/SK_PV.DAT;1",
+    "size_bytes": 229376,
+    "sha256": "995c2998d143a7d56fc5811e928343a7cff52fb515c8cedc4cd196f25defe98a"
+  },
+  "table": {
+    "offset": 0,
+    "rows": 72,
+    "selectors": 8,
+    "pointer_width": 4,
+    "byte_order": "little",
+    "absent": 4294967295,
+    "data_start": 2304,
+    "eof_pointer_policy": "Retain and classify an offset equal to the file size as an EOF marker, not a readable stream. Normal gameplay selection of that slot is not established."
+  },
+  "encoding": {
+    "code_unit_bytes": 2,
+    "byte_order": "little",
+    "terminator": 65535,
+    "newline": 65534,
+    "advance_without_glyph": 65533,
+    "source_transcription": "Glyph IDs and raw bytes are authoritative; Unicode transcriptions require review of the linked original glyph pixels."
+  },
+  "font_lookup": {
+    "physical_pages": 7,
+    "page_width": 256,
+    "page_height": 256,
+    "page_bytes": 32768,
+    "pixel_format": "linear-4bpp-low-nibble-first",
+    "cell_width": 24,
+    "cell_height": 24,
+    "columns": 10,
+    "rows": 10,
+    "glyphs_per_page": 100,
+    "formula": "page=id//100; x=(id%10)*24; y=((id%100)//10)*24",
+    "palette": "Runtime palette contents remain unverified; the file-backed CLUT area at 0x0045E1C0 contains zeros. Analysis previews show palette-index contrast."
+  },
+  "consumer_evidence": {
+    "executable_iso_path": "/SLPS_254.48;1",
+    "executable_sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08",
+    "source_spans": [
+      {
+        "id": "table_lookup",
+        "virtual_address": 3565624,
+        "size_bytes": 64,
+        "sha256": "953469e0c1149a750152667ee12444236ade92815949c25636088318ba167c84"
+      },
+      {
+        "id": "code_reader",
+        "virtual_address": 3565924,
+        "size_bytes": 60,
+        "sha256": "120ce170bb9bb3b020d9ef079a06579182cf16ac16fc997aec07f831de3f8e06"
+      },
+      {
+        "id": "newline",
+        "virtual_address": 3566144,
+        "size_bytes": 12,
+        "sha256": "2e91b4c5a964df0b97a3901b31f7f77188e160093816c268de77b623ab8b1532"
+      },
+      {
+        "id": "glyph_coordinates",
+        "virtual_address": 3566160,
+        "size_bytes": 140,
+        "sha256": "22fcf65e11957aa8d6fe895cffd8f72e513bb746bd45510b214bc5a347d80f73"
+      },
+      {
+        "id": "texture_pages",
+        "virtual_address": 3565744,
+        "size_bytes": 168,
+        "sha256": "f906686031a3f3984035459d122112b1ea0f862148dfbe8638be1acac3f2d02b"
+      }
+    ],
+    "records": [
+      "work/probes/scope-skill-366e20.txt",
+      "work/probes/scope-skill-reads.txt",
+      "work/scope/consumers/skill-glyph-addressing.json"
+    ],
+    "state": "Static table, u16 reader, terminator/newline and glyph address calculations are confirmed against the fixed executable. Full normal-play route and palette contents are not yet verified."
+  },
+  "reinsertion_policy": "unchanged-source-only; no relocation, translation insertion or font replacement",
+  "claim_limit": "This profile enumerates the stored command-list streams and their raw glyph rows. It does not approve Unicode transcriptions, all selector reachability, Korean font demand, free glyph cells or distribution."
+}

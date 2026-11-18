@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-grc-menu-aux-1",
+  "purpose": "analysis-grc-aux-source-catalog",
+  "analysis_only": true,
+  "family_id": "grc-aux",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "consumer_guards": [
+    {
+      "purpose": "atlas-cell-addressing",
+      "virtual_address": 3588704,
+      "size_bytes": 384,
+      "sha256": "b7e5407196d5cb4f5f168af718cbd58f539fd9832aa20527b3c587af6137f480"
+    },
+    {
+      "purpose": "atlas-block-consumer",
+      "virtual_address": 2575904,
+      "size_bytes": 528,
+      "sha256": "b1f334774cabb12f0b133040fbe8e44a8d4bc1970f0fc786eebb03985a5bf337"
+    },
+    {
+      "purpose": "atlas-selection-consumer",
+      "virtual_address": 2576432,
+      "size_bytes": 448,
+      "sha256": "f6e572954facce512b6d25c7c5a557948269542d68216c8231bbbfe245cd7cd8"
+    },
+    {
+      "purpose": "local-atlas-loader",
+      "virtual_address": 3604288,
+      "size_bytes": 528,
+      "sha256": "76177eb1d4b33afd582360a2fd3f99ecfe2cc5c935bb49c2862e90729fb17f4b"
+    },
+    {
+      "purpose": "common-menu-loader",
+      "virtual_address": 3605088,
+      "size_bytes": 288,
+      "sha256": "bede2867896ef999a60cc57a15e6def3d9b0e4619a2d268014673ae676453d65"
+    },
+    {
+      "purpose": "base-load-caller",
+      "virtual_address": 2583628,
+      "size_bytes": 72,
+      "sha256": "efc2b7c7cbfc8eacca489b67d22e3ed6d3602eaa6e46c57561bb537cf9adca30"
+    },
+    {
+      "purpose": "base-full-image-submit",
+      "virtual_address": 2571216,
+      "size_bytes": 48,
+      "sha256": "9023a322f7c2b9f812819b665bb0c529ce91b8bb47282f1853751cc4b536617c"
+    },
+    {
+      "purpose": "binding-icon-table",
+      "virtual_address": 4941248,
+      "size_bytes": 22,
+      "sha256": "087c2ab1aef11a6b6cf766bea0b170d5fd6738f134e9ece78d57900bf3182577"
+    }
+  ],
+  "entries": [
+    {
+      "file_id": "kof94.disc-file.386",
+      "compiled_index": 386,
+      "iso_path": "/DATA/SUB/MENU_S.GRC;1",
+      "selector_namespace": "local-atlas",
+      "filename_table_va": 4523632,
+      "selector_index": 0,
+      "stored_size_bytes": 42278,
+      "stored_sha256": "c42d927a89e80b610c91f393d9ccccb7f977c99f6263246b09f5fa93a0d7fd7e",
+      "decoded_size_bytes": 132096,
+      "decoded_sha256": "af8e7bc019adfb42a8de3070e2c4589ba9f547d3e3e7e75d1bb05acb6e24c5d7",
+      "stored_tail_bytes": 0,
+      "format_state": "static_consumer_defined_atlas",
+      "format": {
+        "format": "surface-tiles8",
+        "width_cells": 16,
+        "height_cells": 32,
+        "tile_size": 16,
+        "storage_order": "rows",
+        "pixel_start": 1024,
+        "palette_start": 0,
+        "palette_bytes": 1024,
+        "tail_bytes": 0,
+        "size_bytes": 132096
+      }
+    },
+    {
+      "file_id": "kof94.disc-file.392",
+      "compiled_index": 392,
+      "iso_path": "/DATA/SUB/M_BASE.GRC;1",
+      "selector_namespace": "common-menu",
+      "filename_table_va": 4523120,
+      "selector_index": 1,
+      "stored_size_bytes": 201667,
+      "stored_sha256": "cd76ee415b5420a012f41df9d9c2b03057e89682dc712ce44542b19c1c934eef",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "69911cff572dde80cb442027bd7bceb76fd783a4834ae6a072675b416bb588cd",
+      "stored_tail_bytes": 0,
+      "format_state": "shared_full_image_primitive_source",
+      "format": {
+        "format": "paged-linear8",
+        "page_count": 1,
+        "width": 640,
+        "height": 448,
+        "tile_size": 0,
+        "storage_order": "linear",
+        "pixel_start": 1024,
+        "palette_start": 0,
+        "palette_bytes": 1024,
+        "tail_bytes": 0,
+        "size_bytes": 287744
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.00",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 384,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          0
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.01",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 386,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          1
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.02",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 388,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          2
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.03",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 390,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          3
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.04",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 416,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          4
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.05",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 418,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          5
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.06",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 420,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          6
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.07",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 422,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          7
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.binding-icon.08",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 424,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "indexed_binding_icon",
+        "table_va": "004b65c0",
+        "table_rows": [
+          8,
+          9,
+          10
+        ],
+        "call_va": "00274f98"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.row11.zero",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 329,
+      "width": 96,
+      "height": 32,
+      "basis": {
+        "kind": "row11.zero",
+        "call_va": "00274f08"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.row11.nonzero",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 297,
+      "width": 96,
+      "height": 32,
+      "basis": {
+        "kind": "row11.nonzero",
+        "call_va": "00274f34"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.selection.fill11",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 484,
+      "width": 16,
+      "height": 32,
+      "basis": {
+        "kind": "selection.fill11",
+        "call_va": "002750d4"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.selection.fill-other",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 452,
+      "width": 16,
+      "height": 32,
+      "basis": {
+        "kind": "selection.fill-other",
+        "call_va": "00275144"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.selection.left",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 480,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "selection.left",
+        "call_va": "0027518c"
+      }
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.selection.right",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 482,
+      "width": 32,
+      "height": 32,
+      "basis": {
+        "kind": "selection.right",
+        "call_va": "002751b8"
+      }
+    }
+  ],
+  "preview_policy": "Preserve every compressed byte and all decoded palette/pixel bytes. MENU_S uses 512 row-major 16x16 PSMT8 cells with 16 cells per row; M_BASE uses shared full-image submission geometry. Fifteen inspected source blocks are a consumer subset. RGB previews do not reproduce runtime palette/alpha states.",
+  "claim_limit": "Analysis inputs only. Source layouts and inspected blocks are not a whole-game text/state denominator or normal-play/lifetime proof; unseen atlas and byte-string consumers remain unresolved."
+}

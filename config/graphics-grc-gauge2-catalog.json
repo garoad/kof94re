@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "purpose": "analysis-grc-graphics-catalog",
+  "analysis_only": true,
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "profile_id": "kof94-grc-gauge2-source-1",
+  "family_id": "GRC_GAUGE2",
+  "filename_selection": {
+    "virtual_address": 4522928,
+    "record_stride": 32
+  },
+  "consumer_guards": [
+    {
+      "purpose": "gauge-provider-one",
+      "virtual_address": 3597216,
+      "size_bytes": 180,
+      "sha256": "e8e51f543f64a9bf28d2f97e2b0e23736eb1e21cdec59404b0fa9951a29a67b5"
+    },
+    {
+      "purpose": "gauge-provider-two",
+      "virtual_address": 3597408,
+      "size_bytes": 216,
+      "sha256": "458c03519cddfa791b45a174d89684136fc6401e56340126b63e864e68447062"
+    },
+    {
+      "purpose": "counted-decoder-fixed-integer-range",
+      "virtual_address": 2192496,
+      "size_bytes": 184,
+      "sha256": "341d4a27fcec243dfb5facd512e67f8b55d405cedb6e0ad32458bfbc473a6c05"
+    },
+    {
+      "purpose": "loader-filename-lookup-read-and-decoder-call",
+      "virtual_address": 2220880,
+      "size_bytes": 448,
+      "sha256": "a2714c407705c046c492423b1bd21a4814adfcc4c71a1528c0263fe3d89cfbe9"
+    },
+    {
+      "purpose": "local-menu-selector-loader",
+      "virtual_address": 3604288,
+      "size_bytes": 520,
+      "sha256": "f4fefa9853cf73b8fcf63352f80b217675bcc0d0d1e8ba11f0f35857d67065d3"
+    },
+    {
+      "purpose": "positive-size-gauge-descriptor-builder",
+      "virtual_address": 3591600,
+      "size_bytes": 868,
+      "sha256": "ede01924efba4bd2b3dc012331036b96bd874ffa0aa137329a93dc26b7ada188"
+    },
+    {
+      "purpose": "PSMT8-source-index-times-width-times-height-and-palette-transfer",
+      "virtual_address": 3591136,
+      "size_bytes": 304,
+      "sha256": "bbfcd5e85a20fdf3aa02e76187ac87717e362eb9996ffa57ca0d75ce49cf8f02"
+    }
+  ],
+  "format": {
+    "format": "paged-linear8",
+    "page_count": 1,
+    "palette_start": 0,
+    "palette_bytes": 1024,
+    "pixel_start": 1024,
+    "tile_size": 0,
+    "storage_order": "linear",
+    "width": 128,
+    "height": 1024,
+    "size_bytes": 132096,
+    "tail_bytes": 0
+  },
+  "entries": [
+    {
+      "file_id": "kof94.disc-file.371",
+      "selector_index": 0,
+      "compiled_index": 371,
+      "iso_path": "/DATA/SUB/GAUGE_2.GRC;1",
+      "stored_size_bytes": 27992,
+      "stored_sha256": "93a7048d01060d31bd615f73c56974d37297c441154331d73bed300d7b70574c",
+      "decoded_size_bytes": 132096,
+      "decoded_sha256": "e5afc8bd738479a615ae6f76c0e63efabd64bdd62ff0049c8893ba9ce14f7f68",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    }
+  ],
+  "evidence": {
+    "prior_audit": "work/probes/resources/grc-inventory.json",
+    "source_and_fixed_decoder_probe": "work/scope/grc-gauge2/source-probe.json",
+    "provider_queries": "work/scope/grc-gauge2/elf/gauge-loads.json",
+    "descriptor_builder": "work/scope/grc-gauge2/elf/gauge-primitive.json",
+    "descriptor_transfer": "work/scope/grc-gauge2/elf/gauge-transfer.json"
+  },
+  "preview_policy": "One 128x1024 source view concatenates 64 physical 128x16 indexed strips. Inspected positive-size PSMT8 descriptors select pixels+index*128*16 and the source palette. Preserve all original palette/pixel bytes. Runtime writers zero the first palette word; original RGB/alpha, CLUT ordering and final display remain separate.",
+  "claim_limit": "One unchanged GAUGE_2 stream and this inspected 128x16-strip consumer path only. Source rows and 64 strips do not establish translation units, reviewed text, editable masks, full index/state domains, normal-play reachability or buffer lifetime. This analysis profile is not a product-build input."
+}

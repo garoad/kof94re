@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-rebout-jp-grc-menu-source",
+  "purpose": "analysis-grc-graphics-catalog",
+  "analysis_only": true,
+  "family_id": "GRC_MENU",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "filename_selection": {
+    "virtual_address": 4523120,
+    "record_stride": 32
+  },
+  "consumer_guards": [
+    {
+      "purpose": "indexed filename selection and special buffers",
+      "virtual_address": 3604816,
+      "size_bytes": 544,
+      "sha256": "074c0a7b489d9e4051e51f97e838491e031daddcf630b9c00793446b410b2fe5"
+    },
+    {
+      "purpose": "menu source pixels/palette and PSMT8 primitive fields",
+      "virtual_address": 3601712,
+      "size_bytes": 156,
+      "sha256": "42c464699b992b5ddcc2cf57cc8a724f9f4ba9970fa196cd03732c628490bbb1"
+    },
+    {
+      "purpose": "shared 640x448 menu frame primitive",
+      "virtual_address": 2571216,
+      "size_bytes": 88,
+      "sha256": "d9b87e7a71b1956b96c47afffbd092804a100316f9c7b00301bd9837c1baf061"
+    },
+    {
+      "purpose": "counted GRC source decoder",
+      "virtual_address": 2192496,
+      "size_bytes": 320,
+      "sha256": "4eb236179afbef5db4f2b9386aa1636113ecb1bfd4e829f18c64993566d07ac7"
+    },
+    {
+      "purpose": "GRC loader to counted decoder",
+      "virtual_address": 2221264,
+      "size_bytes": 64,
+      "sha256": "4e1a52aed64a6ec07b0074132e5f0c7ad7ede735e1db1b2663914d8bbd9c8f00"
+    }
+  ],
+  "format": {
+    "format": "paged-linear8",
+    "page_count": 1,
+    "palette_start": 0,
+    "palette_bytes": 1024,
+    "pixel_start": 1024,
+    "tile_size": 0,
+    "storage_order": "linear",
+    "width": 640,
+    "height": 448,
+    "size_bytes": 287744,
+    "tail_bytes": 0
+  },
+  "entries": [
+    {
+      "file_id": "kof94.disc-file.375",
+      "selector_index": 2,
+      "compiled_index": 375,
+      "iso_path": "/DATA/SUB/MENU_01.GRC;1",
+      "stored_size_bytes": 20020,
+      "stored_sha256": "bd1620b3dc24cbd388fb6749293d678f19235e236d2cd92d0f9bd0aee534d46a",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "ee5165e44e748e35fb1e5c4ff706516ee0a41fdaeecd1886770ce119cdcb0743",
+      "stored_tail_bytes": 0,
+      "format_state": "independently_verified_linear"
+    },
+    {
+      "file_id": "kof94.disc-file.377",
+      "selector_index": 3,
+      "compiled_index": 377,
+      "iso_path": "/DATA/SUB/MENU_02.GRC;1",
+      "stored_size_bytes": 22367,
+      "stored_sha256": "1d685cbf5090568e7089ffccd186503c0ca03f5cdb3d1c0d3eb88f1640d483da",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "3d61b119572a6d122690dcad514501e974a238008dc10dc1170ba2e4273ed61d",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.378",
+      "selector_index": 4,
+      "compiled_index": 378,
+      "iso_path": "/DATA/SUB/MENU_03.GRC;1",
+      "stored_size_bytes": 19231,
+      "stored_sha256": "c7eff3665faab42bee6592c638b694d5f21cb4ef42ebc5b147eff0919a4204d0",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "e394167f827fd46db3a3ea87d078464d0384f849a4774befafb75b527c364935",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.379",
+      "selector_index": 5,
+      "compiled_index": 379,
+      "iso_path": "/DATA/SUB/MENU_04.GRC;1",
+      "stored_size_bytes": 24470,
+      "stored_sha256": "acfd097d23d1101baed542b6c1ec1e1a3ef3e95b79f22d414fb333c263234cc7",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "a684a43930fd599ef1498d4dc71cbe91ce11311e656d8111e8e63edcc1930ac3",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.380",
+      "selector_index": 6,
+      "compiled_index": 380,
+      "iso_path": "/DATA/SUB/MENU_05.GRC;1",
+      "stored_size_bytes": 15001,
+      "stored_sha256": "cea621e83960035baa4448a0255e49408b885bb592688dee3d209b017316ecca",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "9686e0a39961e6e30410e262343e17e0033ee7c50e63cb42930bdce84b1b0e7c",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.381",
+      "selector_index": 7,
+      "compiled_index": 381,
+      "iso_path": "/DATA/SUB/MENU_06.GRC;1",
+      "stored_size_bytes": 15388,
+      "stored_sha256": "c359b8d29d805edcc5d3a51a0b142f4c255bc40cbf00624e7f40d61f96aa15f9",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "eee44e33811dd36b3a8ba0bfd20ccbfe73fe9b919f783f111cba44acc6a97525",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.382",
+      "selector_index": 8,
+      "compiled_index": 382,
+      "iso_path": "/DATA/SUB/MENU_07.GRC;1",
+      "stored_size_bytes": 14552,
+      "stored_sha256": "5879f612c7a43cb53e23efa7e3031550075a4c5b8fd7418885921fa9141dc36f",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "77b1faa60d8bd6db2df13bc02e54b107a7141a9922f3132bfec44603c51c9d08",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.383",
+      "selector_index": 9,
+      "compiled_index": 383,
+      "iso_path": "/DATA/SUB/MENU_08.GRC;1",
+      "stored_size_bytes": 47828,
+      "stored_sha256": "926ddd1030421f8d74215eda8b0ec2303a5fbf9092cd4b95f3827770d0ca84b1",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "bd36293345b4331796b8774f4a5f0480b1f59646a934d6b982acff91954c9566",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.384",
+      "selector_index": 10,
+      "compiled_index": 384,
+      "iso_path": "/DATA/SUB/MENU_09.GRC;1",
+      "stored_size_bytes": 11881,
+      "stored_sha256": "21fe5dfabbeb89016720243e9a04bfa85f99aaa624a1f777cc7e5bd4541178fe",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "a1b8aeaf94e42f05affaf3dc16e6f1ff89d6e4746a447e4110e17770fd12f5f7",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    },
+    {
+      "file_id": "kof94.disc-file.385",
+      "selector_index": 11,
+      "compiled_index": 385,
+      "iso_path": "/DATA/SUB/MENU_0A.GRC;1",
+      "stored_size_bytes": 14562,
+      "stored_sha256": "cd423b5a0009cbb794fd3c7ca5b807dd1aa2944bcca36a0255d4c2e0f7f2dfba",
+      "decoded_size_bytes": 287744,
+      "decoded_sha256": "660ad53d57d5c935e630e6beb13e7aa15673404b0efbc69272c63c00e79789df",
+      "stored_tail_bytes": 0,
+      "format_state": "common_primitive_source_candidate"
+    }
+  ],
+  "evidence": [
+    "config/menu-poc.json",
+    "work/scope/consumers/grc-menu-selector-table.json",
+    "work/scope/consumers/grc-menu-renderer-36f530.json",
+    "work/scope/consumers/grc-menu-frame-273bd0.json"
+  ],
+  "preview_policy": "Preserve original compressed source and every decoded pixel and RGBA palette byte. RGB previews have no runtime alpha/color claim. MENU_01 linear layout is independently verified; other menu states are source candidates from shared selection and primitive evidence.",
+  "claim_limit": "Ten menu streams and candidate source surfaces only. Normal-play routes, all caller/frame geometry and state variants, text-block scope, editable regions and reinsertion/repacking capacity remain unresolved; this analysis profile is not a product-build input."
+}

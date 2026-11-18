@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "poc_id": "menu-and-victory-hangul-v2",
+  "input_policy": "development-poc-only",
+  "release_eligible": false,
+  "source_profile": "config/source-profile.json",
+  "menu_component": "config/menu-poc.json",
+  "font_asset": {
+    "iso_path": "/DATA/BG/NEW_MESS.GRC;1",
+    "udf_path": "/data/bg/new_mess.grc",
+    "offset_bytes": 1306634240,
+    "size_bytes": 97033,
+    "sha256": "b685103cdfadecb495e535251031fa436a0c91f96d554821500f96776c479c89",
+    "decoded_bytes": 524288,
+    "decoded_sha256": "1d95829920df24e68392df948671d4dea58365dbd6c1312575bfed88fab34c41",
+    "cell_width": 32,
+    "cell_height": 32,
+    "bytes_per_cell": 512,
+    "cell_count": 1024,
+    "pixel_format": "sequential-cells-linear-4bpp-low-nibble-first",
+    "palette_bytes": 0,
+    "runtime_address": 8582208
+  },
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "udf_path": "/SLPS_254.48",
+    "offset_bytes": 1285484544,
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08",
+    "virtual_to_file_delta": 1048320
+  },
+  "message": {
+    "id": "victory.lucky.japan-top",
+    "status": "poc-candidate",
+    "virtual_address": 4873856,
+    "pointer_reference_address": 4883160,
+    "source_hex": "4919494c004845b245a0000e002e005d003a0069004b0027002f0074000d01bf00a9004c005e48f549c1003a004e002b003f0077ffff",
+    "source_sha256": "9bdc89e1ab8ca2ccac4aee97273b547a8928f04a65d03656a794f75758c1d3b1",
+    "source_lines": ["日本でトップかもしれないが、", "世界にゃ通用しねえぜ！"],
+    "target_lines": ["일본에선 최고일지 몰라도,", "세계에선 안 통하지!"],
+    "source_code_units_per_line": [14, 11],
+    "code_unit_bytes": 2,
+    "byte_order": "big",
+    "newline_code": 13,
+    "terminator_code": 65535,
+    "layout_policy": "Preserve each line's code-unit count and the exact positions of newline and terminator."
+  },
+  "temporary_mapping": {
+    "allowed_slot_range": [272, 304],
+    "source_cell_sha256": "5a9361c6257e243a4cdfdc51b4d75791668149f65111e062f7e735e127eac7e8",
+    "assignment": "Distinct target characters in first-occurrence order, starting at the declared slot range.",
+    "code_rule": "In this range the big-endian source code directly selects the same glyph ID through EE VA 0x214E60.",
+    "collision_status": "unresolved-outside-this-message",
+    "claim_limit": "Placeholder appearance does not prove global freedom. These assignments are only for this non-release visibility PoC."
+  },
+  "rendering": {
+    "font_source": "config/menu-poc.json#/font",
+    "pixel_size": 32,
+    "baseline_y": 28,
+    "punctuation_baseline_adjustments": {",": -3},
+    "x_origin": 1,
+    "threshold": 128,
+    "foreground_index": 1,
+    "background_index": 0,
+    "cell_width": 32,
+    "cell_height": 32,
+    "final_font_approval": "not-requested-for-this-development-poc"
+  },
+  "hypothesis": "One real victory message can display a continuous Korean sentence through the existing big-endian character parser and NEW_MESS glyph path, without executable hooks or relocation.",
+  "pass_criteria": [
+    "A fresh boot from the exact cumulative ISO displays the intended two Korean lines when Lucky's identified message is selected.",
+    "The target-produced font, message bytes and queued glyph IDs equal the generated outputs.",
+    "The original menu changes remain present and normal selection, battle entry, result-screen exit and nearby graphics remain functional.",
+    "All protected glyphs, executable bytes, controls, filesystem metadata and final image differences satisfy the prior write plan."
+  ],
+  "protected_policy": "Only generated glyph cells inside the declared placeholder range and the identified 54-byte text record may change; all other font cells, executable bytes, pointer values and metadata stay byte-identical. The prior menu component retains its existing three rectangles.",
+  "claim_limit": "One menu path and one character-rendered victory-message path are development PoCs. Other messages, parser paths, mapping collisions, complete Korean glyph demand, final typography and release readiness remain unresolved."
+}

@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "record_id": "P001-menu-hangul-visibility",
+  "timestamp_utc": "2026-11-11T08:07:14.417220+00:00",
+  "poc_id": "menu-hangul-visibility-v1",
+  "outcome": "pass",
+  "input_policy": "development-poc-only",
+  "release_eligible": false,
+  "source_profile": "config/source-profile.json",
+  "runtime_profile": "config/runtime-profile.json",
+  "spec": "config/menu-poc.json",
+  "spec_sha256": "9fd5cc11c2e2917ec3e7e974190791aa094d5e2e6c813b670310cf5a67016262",
+  "supported_claims": [
+    "Three main-menu Hangul bitmap labels survive extraction, editing, recompression, fixed-size ISO reinsertion and a fresh game boot.",
+    "Target-produced menu bytes match the generated asset after the existing alpha-zero transform at entry and return.",
+    "Menu selection, GAME OPTION entry, EXIT selection and return preserve the observed nearby UI.",
+    "The output is fully explained by one prior write and reproduced from the original source."
+  ],
+  "unsupported_claims": [
+    "Complete Japanese text/graphics population.",
+    "Dialogue or victory-message Korean font and encoding support.",
+    "Other menu files and online/disabled variants.",
+    "Final human approval of font, typography, terminology or translation.",
+    "Full playthrough, sound QA or release readiness."
+  ],
+  "artifacts": {
+    "iso": {
+      "path": "build/poc/kof94-menu-hangul-poc.iso",
+      "size_bytes": 2719744000,
+      "sha256": "239694bc7a0392a3df429f3124b51fec037810ca3fa9abef3de0879a45681a24",
+      "changed_bytes": 16813
+    },
+    "patch": {
+      "path": "build/poc/kof94-menu-hangul-poc.xdelta",
+      "size_bytes": 16519,
+      "sha256": "0540516ee0778216ee5e0fa5f7b762ae7933ec1838efb032bd7c609b55c29bd9"
+    },
+    "build_record": "build/poc/build.json",
+    "write_plan": "build/poc/write-plan.json",
+    "capture_entry": {
+      "path": "work/verification/poc-entry/Screenshot.png",
+      "sha256": "973b1c0b382a24e4c974be1e2992e60c40b8cbdefe149799ec1ba9813ae730a7"
+    },
+    "capture_return": {
+      "path": "work/verification/poc-return/Screenshot.png",
+      "sha256": "901f1a7660c10d0720a9bad531c417efef3526f3c9de8b22434f6073a813eedb"
+    }
+  },
+  "G001": {
+    "asset": "/DATA/SUB/MENU_01.GRC;1",
+    "consumer_vas": [
+      "0x00216ff0",
+      "0x00217470"
+    ],
+    "consumer_span_sha256": "8aa8efcb89c6c6331201ad034c1e48a052f15e8b2454bf98a563fd53b8d3e762",
+    "source_consumer_comparison": {
+      "asset": "/DATA/SUB/MENU_01.GRC;1",
+      "expected_bytes": 287744,
+      "palette_transform": {
+        "offset": 3,
+        "before": 128,
+        "after": 0
+      },
+      "full_ee_match_offset": 13589824,
+      "source_decoded_sha256": "ee5165e44e748e35fb1e5c4ff706516ee0a41fdaeecd1886770ce119cdcb0743",
+      "target_bytes_sha256": "6823647cb47852ba8b920595f479f1b007eb592dc6460feae64e7d99bc9abbb3",
+      "ee_memory_sha256": "d7257809f3ac2ae75fbcf346c60d02137f8b23482e1292bea4634910a9006cd0",
+      "snapshot": "work/states/main-menu-original/main-menu.p2s",
+      "scope": "original main-menu asset transform"
+    },
+    "support_denominator": {
+      "original_menu_streams": 1,
+      "modified_menu_streams": 1,
+      "asset_paths": [
+        "/DATA/SUB/MENU_01.GRC;1"
+      ]
+    },
+    "source_byte_reproduction": "not a canonical-format requirement",
+    "self_round_trip": "passed",
+    "recompressed_target_compatibility": "passed by full output comparison and real display",
+    "distance_zero": "unsupported; reads current destination, not 256 bytes backward"
+  },
+  "P001": {
+    "labels": [
+      {
+        "id": "main-menu.heading",
+        "source": "MAIN MENU",
+        "target": "메인 메뉴",
+        "rect": [
+          32,
+          24,
+          272,
+          32
+        ],
+        "source_region_sha256": "ca198fbbf74bfc1fe275438553292ea586aecc0bc186b796c3fe9296f6c00050",
+        "ink_pixels": 1079,
+        "ink_bbox": [
+          0,
+          0,
+          110,
+          28
+        ]
+      },
+      {
+        "id": "main-menu.team-play",
+        "source": "TEAM PLAY",
+        "target": "팀 플레이",
+        "rect": [
+          32,
+          88,
+          208,
+          32
+        ],
+        "source_region_sha256": "f19f89ea64ff30559bbd9bf122072e64f1f218222c7067a190cdae76dec9a271",
+        "ink_pixels": 1227,
+        "ink_bbox": [
+          0,
+          0,
+          110,
+          28
+        ]
+      },
+      {
+        "id": "main-menu.game-option",
+        "source": "GAME OPTION",
+        "target": "게임 설정",
+        "rect": [
+          32,
+          280,
+          240,
+          32
+        ],
+        "source_region_sha256": "f64a4f91e0dc4f2a85276ee71a41a2ccdbd421521e2c42ef045e3431883bdf7c",
+        "ink_pixels": 1199,
+        "ink_bbox": [
+          0,
+          0,
+          110,
+          28
+        ]
+      }
+    ],
+    "font": {
+      "name": "Noto Sans KR Bold",
+      "version": "2.004",
+      "size_bytes": 4816044,
+      "sha256": "5a6ceb287ed2fc6cfc6213144ebea68cbd94b20fc9eb873d8486493bf02d9bda",
+      "source_commit": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+      "source_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/KR/NotoSansKR-Bold.otf",
+      "license": "SIL Open Font License 1.1",
+      "license_url": "https://openfontlicense.org/open-font-license-official-text/",
+      "pixel_size": 28,
+      "threshold": 128,
+      "shadow_offset": [
+        3,
+        3
+      ]
+    },
+    "protected_checks": {
+      "labels": [
+        {
+          "id": "main-menu.heading",
+          "source": "MAIN MENU",
+          "target": "메인 메뉴",
+          "rect": [
+            32,
+            24,
+            272,
+            32
+          ],
+          "source_region_sha256": "ca198fbbf74bfc1fe275438553292ea586aecc0bc186b796c3fe9296f6c00050",
+          "ink_pixels": 1079,
+          "ink_bbox": [
+            0,
+            0,
+            110,
+            28
+          ]
+        },
+        {
+          "id": "main-menu.team-play",
+          "source": "TEAM PLAY",
+          "target": "팀 플레이",
+          "rect": [
+            32,
+            88,
+            208,
+            32
+          ],
+          "source_region_sha256": "f19f89ea64ff30559bbd9bf122072e64f1f218222c7067a190cdae76dec9a271",
+          "ink_pixels": 1227,
+          "ink_bbox": [
+            0,
+            0,
+            110,
+            28
+          ]
+        },
+        {
+          "id": "main-menu.game-option",
+          "source": "GAME OPTION",
+          "target": "게임 설정",
+          "rect": [
+            32,
+            280,
+            240,
+            32
+          ],
+          "source_region_sha256": "f64a4f91e0dc4f2a85276ee71a41a2ccdbd421521e2c42ef045e3431883bdf7c",
+          "ink_pixels": 1199,
+          "ink_bbox": [
+            0,
+            0,
+            110,
+            28
+          ]
+        }
+      ],
+      "changed_pixels": 14049,
+      "protected_pixels_verified": 263680,
+      "palette_unchanged": true
+    }
+  },
+  "A001": {
+    "image": {
+      "filename": "kof94-menu-hangul-poc.iso",
+      "size_bytes": 2719744000,
+      "sha256": "239694bc7a0392a3df429f3124b51fec037810ca3fa9abef3de0879a45681a24",
+      "changed_bytes": 16813
+    },
+    "writes": [
+      {
+        "writer": "menu-hangul-visibility-v1",
+        "purpose": "Replace three bitmap menu labels inside the existing GRC file extent",
+        "coordinate_system": "cooked-ISO-byte-offset",
+        "offset_bytes": 1478080512,
+        "size_bytes": 20020,
+        "allowed_range": [
+          1478080512,
+          1478100532
+        ],
+        "expected_source_sha256": "bd1620b3dc24cbd388fb6749293d678f19235e236d2cd92d0f9bd0aee534d46a",
+        "final_sha256": "26dc35134f3427c426e0248ae7ea14f01b7b2ef9d7da93f804b686a45f7d5a65"
+      }
+    ],
+    "filesystem_readback": [
+      "ISO9660",
+      "UDF"
+    ],
+    "reproduction": {
+      "reproduced": true,
+      "iso_sha256": "239694bc7a0392a3df429f3124b51fec037810ca3fa9abef3de0879a45681a24",
+      "decoded_sha256": "44485c9cd0326a2e0b440ef8758a6dfcf4b394480fa1b6c41a1e015a8f7894a4",
+      "source_unchanged": true,
+      "spec_sha256": "9fd5cc11c2e2917ec3e7e974190791aa094d5e2e6c813b670310cf5a67016262",
+      "tools": {
+        "Pillow": "13.0.0",
+        "fonttools": "4.68.0",
+        "pycdlib": "1.22.0"
+      }
+    },
+    "xdelta_application": {
+      "patch": "kof94-menu-hangul-poc.xdelta",
+      "identity": {
+        "size_bytes": 16519,
+        "sha256": "0540516ee0778216ee5e0fa5f7b762ae7933ec1838efb032bd7c609b55c29bd9"
+      },
+      "applied_identity": {
+        "size_bytes": 2719744000,
+        "sha256": "239694bc7a0392a3df429f3124b51fec037810ca3fa9abef3de0879a45681a24"
+      },
+      "matches_audited_iso": true,
+      "xdelta_version": "Xdelta version 3.2.2, Copyright (C) Joshua MacDonald"
+    },
+    "controlled_tests": {
+      "command": ".venv/bin/python -m unittest discover -s tests -v",
+      "tests": 8,
+      "result": "pass",
+      "scope": "synthetic codec and final-write boundaries; no game assets in fixtures"
+    }
+  },
+  "V001": {
+    "boot": "fresh PCSX2 fast boot from the exact derived ISO; no loaded save state",
+    "route": [
+      "Start (Return)",
+      "Main menu with TEAM PLAY selected",
+      "Down four times",
+      "GAME OPTION selected",
+      "Confirm (L)",
+      "Game option menu",
+      "Down eight times",
+      "EXIT selected",
+      "Confirm (L)",
+      "Return to main menu with GAME OPTION selected"
+    ],
+    "observed_by": "agent visual inspection of actual emulator captures and target-produced RAM; not human final-layout approval",
+    "input_method": "normal emulated pad keyboard input via process-targeted macOS key events",
+    "memory_injection": false,
+    "external_overlay": false,
+    "entry_comparison": {
+      "schema_version": 1,
+      "evidence_class": "target-produced-state-comparison",
+      "poc_id": "menu-hangul-visibility-v1",
+      "state_sha256": "53b376bb2e510d4365ea64590eaada7bed099f8063b8a7951e36c19275b13efb",
+      "decoded_sha256": "44485c9cd0326a2e0b440ef8758a6dfcf4b394480fa1b6c41a1e015a8f7894a4",
+      "target_transform_sha256": "636855098962fa7db18fc7b592fba1bf0bc9c635dbf874a48d72711fb506f10e",
+      "ee_memory_sha256": "37cb8755d0fb1ced0eb26b2156580f96d5e7d67083c9f097e7cb9929ac44fdae",
+      "full_match": true,
+      "match_offset_bytes": 13589824,
+      "match_address": "0x00cf5d40",
+      "unique_match": true,
+      "compared_bytes": 287744,
+      "palette_transform": {
+        "offset": 3,
+        "original": 128,
+        "runtime": 0
+      },
+      "screenshot_sha256": "973b1c0b382a24e4c974be1e2992e60c40b8cbdefe149799ec1ba9813ae730a7",
+      "claim_limit": "Requires a separate artifact-bound fresh-boot and normal-input record; no memory is injected."
+    },
+    "return_comparison": {
+      "schema_version": 1,
+      "evidence_class": "target-produced-state-comparison",
+      "poc_id": "menu-hangul-visibility-v1",
+      "state_sha256": "36f5c3ffe56881d8e9285f87d372a023eee242bdcf55fd8d21a81aee3edec834",
+      "decoded_sha256": "44485c9cd0326a2e0b440ef8758a6dfcf4b394480fa1b6c41a1e015a8f7894a4",
+      "target_transform_sha256": "636855098962fa7db18fc7b592fba1bf0bc9c635dbf874a48d72711fb506f10e",
+      "ee_memory_sha256": "76a723f83eeda18ec51d77ef5f89b3985284aebe4e8764e0d4b56d0ed2353c34",
+      "full_match": true,
+      "match_offset_bytes": 13589824,
+      "match_address": "0x00cf5d40",
+      "unique_match": true,
+      "compared_bytes": 287744,
+      "palette_transform": {
+        "offset": 3,
+        "original": 128,
+        "runtime": 0
+      },
+      "screenshot_sha256": "901f1a7660c10d0720a9bad531c417efef3526f3c9de8b22434f6073a813eedb",
+      "claim_limit": "Requires a separate artifact-bound fresh-boot and normal-input record; no memory is injected."
+    },
+    "log": {
+      "path": "work/menu-poc-boot-evidence.log",
+      "sha256": "e1d23131dcf6a3fa9281861de3f608aa7419ee5af2436f10b973578ff81f6f6d"
+    },
+    "settings": {
+      "path": "work/menu-poc-settings.ini",
+      "sha256": "7596f2dbdad3fd94b162452d6bad5c64508f6eccf10f955e584c4030c77e6598"
+    },
+    "compatibility": {
+      "game_crc": "E74F7C39",
+      "builtin_game_patches": 1,
+      "renderer": "Auto (Metal)",
+      "internal_resolution": "640x448 (1x)"
+    },
+    "nearby_ui_and_entry_return": "observed intact",
+    "full_playthrough": "not performed",
+    "audio_qa": "not performed"
+  },
+  "F001": {
+    "asset": "/DATA/SUB/SUB2/MOZI16.GRC;1",
+    "status": "candidate",
+    "layout_hypothesis": "512 sequential 16x16 cells, low nibble first, 4bpp",
+    "readable_preview": "work/previews/MOZI16-tile16-highfirst-False.png",
+    "mapping_candidate": {
+      "path": "/DATA/SUB/SUB2/S_JIS.GRC;1",
+      "u16_words": 1168,
+      "non_ffff": 280,
+      "distinct_ids": 280,
+      "minimum_id": 0,
+      "maximum_id": 281
+    },
+    "runtime_character_consumer": "unresolved"
+  },
+  "next_condition": "Connect Japanese dialogue/victory-message storage, selection and real rendering, and enumerate menu state variants before scale-up.",
+  "final_preservation_checks": {
+    "path": "work/menu-poc-final-checks.json",
+    "sha256": "d2fa1c8316e6e628c403f89616b552f560f129a636b348e20edc92522d7a5b1f",
+    "source_unchanged": true,
+    "original_bios_inputs_unchanged": true,
+    "post_runtime_image_audit": "pass"
+  }
+}

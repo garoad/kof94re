@@ -1,0 +1,59 @@
+# Python environments and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+/dist/
+
+# Local settings, credentials, and editor files
+.env
+.env.*
+!.env.example
+!.env.sample
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Original assets, extraction/OCR evidence, runtime state, and product builds
+/work/
+/build/
+/captures/
+/bios/
+/local/
+*.log
+*.tmp
+
+# Disc/ROM/BIOS images and extracted executable or memory dumps
+*.[iI][sS][oO]
+*.[bB][iI][nN]
+*.[cC][uU][eE]
+*.[iI][mM][gG]
+*.[eE][lL][fF]
+*.[cC][hH][dD]
+*.[cC][sS][oO]
+*.[mM][dD][fF]
+*.[mM][dD][sS]
+*.[nN][rR][gG]
+*.[rR][oO][mM]
+*.[bB][iI][oO][sS]
+*.[dD][mM][pP]
+*.[dD][uU][mM][pP]
+
+# PCSX2 memory cards/save states and generated patch files
+*.[pP][sS]2
+*.[pP]2[sS]
+*.xdelta
+*.xdelta3

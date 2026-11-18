@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "poc_id": "menu-hangul-visibility-v1",
+  "input_policy": "development-poc-only",
+  "release_eligible": false,
+  "source_profile": "config/source-profile.json",
+  "asset": {
+    "iso_path": "/DATA/SUB/MENU_01.GRC;1",
+    "udf_path": "/data/sub/menu_01.grc",
+    "offset_bytes": 1478080512,
+    "size_bytes": 20020,
+    "sha256": "bd1620b3dc24cbd388fb6749293d678f19235e236d2cd92d0f9bd0aee534d46a",
+    "decoded_bytes": 287744,
+    "decoded_sha256": "ee5165e44e748e35fb1e5c4ff706516ee0a41fdaeecd1886770ce119cdcb0743",
+    "palette_bytes": 1024,
+    "width": 640,
+    "height": 448,
+    "pixel_format": "linear-8bpp-indexed",
+    "runtime_palette_zero_alpha": true
+  },
+  "font": {
+    "name": "Noto Sans KR Bold",
+    "version": "2.004",
+    "size_bytes": 4816044,
+    "sha256": "5a6ceb287ed2fc6cfc6213144ebea68cbd94b20fc9eb873d8486493bf02d9bda",
+    "source_commit": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+    "source_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/KR/NotoSansKR-Bold.otf",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://openfontlicense.org/open-font-license-official-text/",
+    "pixel_size": 28,
+    "threshold": 128,
+    "shadow_offset": [3, 3]
+  },
+  "labels": [
+    {
+      "id": "main-menu.heading",
+      "source": "MAIN MENU",
+      "target": "메인 메뉴",
+      "status": "poc-candidate",
+      "rect": [32, 24, 272, 32],
+      "foreground_palette_base": 224,
+      "shadow_palette_base": 192
+    },
+    {
+      "id": "main-menu.team-play",
+      "source": "TEAM PLAY",
+      "target": "팀 플레이",
+      "status": "poc-candidate",
+      "rect": [32, 88, 208, 32],
+      "foreground_palette_base": 160,
+      "shadow_palette_base": 192
+    },
+    {
+      "id": "main-menu.game-option",
+      "source": "GAME OPTION",
+      "target": "게임 설정",
+      "status": "poc-candidate",
+      "rect": [32, 280, 240, 32],
+      "foreground_palette_base": 160,
+      "shadow_palette_base": 192
+    }
+  ],
+  "protected_policy": "Keep the entire palette and every pixel outside the three rectangles byte-identical; keep the ISO size and both filesystems unchanged.",
+  "untranslated_policy": "Every other label, screen, font asset, executable, sound and gameplay asset is retained for this bounded visibility experiment.",
+  "hypothesis": "Hangul bitmap labels can pass through the existing main-menu GRC loader and renderer without an executable hook or character-code change.",
+  "pass_criteria": [
+    "A fresh boot from the exact derived ISO reaches the intended three Hangul labels with identifiable letterforms.",
+    "Target-produced EE bytes equal the generated asset after the established palette-zero alpha transform.",
+    "The protected palette, pixels and final image differences satisfy the prior write plan.",
+    "Menu selection, entry into GAME OPTION and return preserve nearby UI and interaction."
+  ],
+  "fail_criteria": [
+    "The loader produces different bytes, glyph pixels are incorrect or clipping prevents reading.",
+    "A protected region changes or menu entry/return fails."
+  ],
+  "unresolved_criteria": [
+    "A failure cannot be assigned to loading, transformation, residency or rendering with current evidence."
+  ],
+  "claim_limit": "This proves a bounded menu graphics visibility path. It does not prove Japanese text encoding, dialogue font supply, a complete translation population, final font/layout approval or release readiness."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-rebout-jp-network-char-pages",
+  "purpose": "static-source-graphics-catalog",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "consumer_guards": [
+    {
+      "purpose": "CHAR source buffer and filename loading",
+      "virtual_address": 2136032,
+      "size_bytes": 88,
+      "sha256": "1e5b95983c4a576551ae1b73e7ca3a27677da2118d03a76a0fc6426efc9ab8d3"
+    },
+    {
+      "purpose": "four 256x512 PSMT8 pages and four 16x16 palettes",
+      "virtual_address": 2136200,
+      "size_bytes": 208,
+      "sha256": "f9efd42c6dddabdc2bbe6f5e4f4a21d206ca0b255768970d38a362f987c9f250"
+    },
+    {
+      "purpose": "GS pixel-size dispatch",
+      "virtual_address": 1054136,
+      "size_bytes": 172,
+      "sha256": "b57f36af2ed1a816ed0fc6abbf5be1a2489486ddea931f55eb9cc1f31e5fbf09"
+    }
+  ],
+  "families": [
+    {
+      "family_id": "CHAR",
+      "iso_pattern": "/DATA/BBM/CHAR\\.DAT;1",
+      "file_count": 1,
+      "size_bytes": 528384,
+      "format": "paged-linear8",
+      "tile_size": 0,
+      "storage_order": "linear",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 4096,
+      "page_count": 4,
+      "width": 256,
+      "height": 512,
+      "tail_bytes": 0
+    }
+  ],
+  "preview_policy": "Linear source palette-index pages with source RGB previews. Original RGBA palette bytes remain protected; runtime colors and glyph cell/Unicode mappings are unverified.",
+  "claim_limit": "One fixed CHAR.DAT file and four 256x512 PSMT8 pages are fully byte-preserved. Glyph addressing, repertoire, Unicode mapping, dynamic text source and normal-play reachability are separate unresolved claims."
+}

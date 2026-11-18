@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-rebout-jp-dat-graphics",
+  "purpose": "static-source-graphics-catalog",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "consumer_guards": [
+    {
+      "purpose": "MC/CONT filename loading",
+      "virtual_address": 2182176,
+      "size_bytes": 236,
+      "sha256": "e1080d4b94b8f888c461efec729a74d265225aab6a596240f2e0d334a70f0573"
+    },
+    {
+      "purpose": "descriptor palette/geometry reader",
+      "virtual_address": 2166136,
+      "size_bytes": 152,
+      "sha256": "0b4e1425d4b37a6772c26bcde703f7ea8814d4247d52c3845d01cbf5f17a0b34"
+    },
+    {
+      "purpose": "descriptor column-major pixel addressing",
+      "virtual_address": 2166500,
+      "size_bytes": 248,
+      "sha256": "fd2340ab936c3e273109bf893a5552260d8e780a3da1d4ad9c9a9d41b6e07e9a"
+    },
+    {
+      "purpose": "network palette and surface reader",
+      "virtual_address": 2134880,
+      "size_bytes": 296,
+      "sha256": "8b556205a3dfb6f31abdddae152503758da0113e2a2af87afaeaf4afb6736ee8"
+    },
+    {
+      "purpose": "network filename loading",
+      "virtual_address": 2134560,
+      "size_bytes": 312,
+      "sha256": "62f1aed17a4ca70a21fdd2651334d62f15064fb4c7392bc3edc49fc4ede9e954"
+    },
+    {
+      "purpose": "logo filename loading and six-file loop",
+      "virtual_address": 2532592,
+      "size_bytes": 260,
+      "sha256": "96ed5ee53e348b1acc9e147182554e6b1ac30400e5f36bb00b1b6363509cc7bf"
+    },
+    {
+      "purpose": "logo row-major RGBA tiles",
+      "virtual_address": 2533088,
+      "size_bytes": 256,
+      "sha256": "ded5bcaa5218fcdfe29d1d016f821a047b4b1d6ac9c12f9b719bb0a95b4fcb1b"
+    },
+    {
+      "purpose": "logo alpha transformation and pixel count",
+      "virtual_address": 2532912,
+      "size_bytes": 164,
+      "sha256": "4dd2b381ad0c6549cf543935799df36ca7974b9822f71842f7d437d547ed8e91"
+    },
+    {
+      "purpose": "GS transfer pixel-size dispatch",
+      "virtual_address": 1054136,
+      "size_bytes": 172,
+      "sha256": "b57f36af2ed1a816ed0fc6abbf5be1a2489486ddea931f55eb9cc1f31e5fbf09"
+    }
+  ],
+  "families": [
+    {
+      "family_id": "MC",
+      "iso_pattern": "/DATA/MC/[^/]+\\.DAT;1",
+      "file_count": 34,
+      "size_bytes": 323584,
+      "format": "descriptor-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 4096,
+      "palette_bytes": 1024,
+      "pixel_start": 28672,
+      "descriptors": [
+        [
+          0,
+          20,
+          14,
+          0
+        ],
+        [
+          1,
+          4,
+          1,
+          280
+        ],
+        [
+          2,
+          4,
+          1,
+          284
+        ]
+      ],
+      "tail_bytes": 0
+    },
+    {
+      "family_id": "CONT_BG",
+      "iso_pattern": "/DATA/CONT_BG/[^/]+\\.DAT;1",
+      "file_count": 27,
+      "size_bytes": 745472,
+      "format": "descriptor-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 4096,
+      "palette_bytes": 1024,
+      "pixel_start": 28672,
+      "descriptors": [
+        [
+          0,
+          20,
+          14,
+          0
+        ],
+        [
+          1,
+          20,
+          14,
+          280
+        ],
+        [
+          2,
+          20,
+          7,
+          560
+        ]
+      ],
+      "tail_bytes": 0
+    },
+    {
+      "family_id": "DNAS0",
+      "iso_pattern": "/DATA/DNAS0/[^/]+\\.DAT;1",
+      "file_count": 19,
+      "size_bytes": 291840,
+      "format": "surface-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 1024,
+      "width_cells": 20,
+      "height_cells": 14,
+      "tail_bytes": 4096
+    },
+    {
+      "family_id": "DNAS1",
+      "iso_pattern": "/DATA/DNAS1/[^/]+\\.DAT;1",
+      "file_count": 18,
+      "size_bytes": 291840,
+      "format": "surface-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 1024,
+      "width_cells": 20,
+      "height_cells": 14,
+      "tail_bytes": 4096
+    },
+    {
+      "family_id": "KDDI",
+      "iso_pattern": "/DATA/KDDI/[^/]+\\.DAT;1",
+      "file_count": 14,
+      "size_bytes": 291840,
+      "format": "surface-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 1024,
+      "width_cells": 20,
+      "height_cells": 14,
+      "tail_bytes": 4096
+    },
+    {
+      "family_id": "NET_MESS",
+      "iso_pattern": "/DATA/NET_MESS/[^/]+\\.DAT;1",
+      "file_count": 58,
+      "size_bytes": 304128,
+      "format": "surface-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 1024,
+      "width_cells": 20,
+      "height_cells": 14,
+      "tail_bytes": 16384
+    },
+    {
+      "family_id": "NETBG",
+      "iso_pattern": "/DATA/BBM/NETBG[0-9A-F]{2}\\.DAT;1",
+      "file_count": 13,
+      "size_bytes": 287744,
+      "format": "surface-tiles8",
+      "tile_size": 32,
+      "storage_order": "columns",
+      "palette_start": 0,
+      "palette_bytes": 1024,
+      "pixel_start": 1024,
+      "width_cells": 20,
+      "height_cells": 14,
+      "tail_bytes": 0
+    },
+    {
+      "family_id": "LOGO",
+      "iso_pattern": "/DATA/LOGO/LOGO[0-9]{2}\\.DAT;1",
+      "file_count": 6,
+      "size_bytes": 1310720,
+      "format": "surface-tiles32",
+      "tile_size": 128,
+      "storage_order": "rows",
+      "pixel_start": 0,
+      "width_cells": 5,
+      "height_cells": 4,
+      "tail_bytes": 0
+    }
+  ],
+  "preview_policy": "Palette previews use source RGB entries without runtime CLUT/alpha claims; RGBA previews retain source alpha bytes. Original palettes and all metadata/tails remain byte-preserved.",
+  "claim_limit": "These families define 189 fixed source files and their decoded surface boundaries. Tail contents, graphics text/state decisions and normal-play consumer reachability remain separate; no translation-unit count or whole-game completeness is asserted."
+}

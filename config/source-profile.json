@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-rebout-jp-slps25448-survey-1",
+  "purpose": "survey-baseline",
+  "title": "The King of Fighters '94 Re-Bout",
+  "platform": "PlayStation 2",
+  "disc_serial": "SLPS-25448",
+  "region": "Japan",
+  "size_bytes": 2719744000,
+  "sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade",
+  "logical_block_size": 2048,
+  "boot_iso_path": "/SLPS_254.48;1"
+}

@@ -1,0 +1,669 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-grc-label-ui-1",
+  "purpose": "analysis-grc-label-source-catalog",
+  "analysis_only": true,
+  "family_id": "grc-label",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "consumer_guards": [
+    {
+      "purpose": "atlas-builder",
+      "virtual_address": 3588704,
+      "size_bytes": 384,
+      "sha256": "b7e5407196d5cb4f5f168af718cbd58f539fd9832aa20527b3c587af6137f480"
+    },
+    {
+      "purpose": "label-byte-helper",
+      "virtual_address": 3589712,
+      "size_bytes": 344,
+      "sha256": "c19bff8f9e086d2bf9866183b1c810a5b91ec5af8481d61f380cb9f72fcbe292"
+    },
+    {
+      "purpose": "local-loader",
+      "virtual_address": 3604288,
+      "size_bytes": 528,
+      "sha256": "76177eb1d4b33afd582360a2fd3f99ecfe2cc5c935bb49c2862e90729fb17f4b"
+    },
+    {
+      "purpose": "local-preload",
+      "virtual_address": 2585600,
+      "size_bytes": 100,
+      "sha256": "a3fe384a233f537792820b991a180a86971a0f88a0d1871274f343c6bc1ff0ba"
+    },
+    {
+      "purpose": "local-filenames",
+      "virtual_address": 4523632,
+      "size_bytes": 64,
+      "sha256": "74d21124290074b3221337d83158fff2778b7b791fed0a74b71e5a5875f74f34"
+    },
+    {
+      "purpose": "name-frame",
+      "virtual_address": 2184576,
+      "size_bytes": 1604,
+      "sha256": "182ed6fa793b12557f1e6c79ccee4df52118122fafa3313e34a04a289ec77f5f"
+    },
+    {
+      "purpose": "adjacent-highlight-call",
+      "virtual_address": 2186340,
+      "size_bytes": 80,
+      "sha256": "5f9e7d74bb520a316c929e19de22f0637ec22acc1a4830ad3bf2d96e0cdf33ec"
+    },
+    {
+      "purpose": "name-slots",
+      "virtual_address": 4901904,
+      "size_bytes": 572,
+      "sha256": "3d31efcc95bde72dc05fdc560158274dc4b3c87db6ce1636968515ba5c99a0ac"
+    },
+    {
+      "purpose": "name-to-character-map",
+      "virtual_address": 4418624,
+      "size_bytes": 26,
+      "sha256": "997f13d106034d20f454542d591f4a02e05862a3b1dd17aa15762932a53044b9"
+    },
+    {
+      "purpose": "frame-layout",
+      "virtual_address": 4418544,
+      "size_bytes": 68,
+      "sha256": "4b294b7a5fc29d6a8c8685a237b3e59ad39c24af02bf9d52809011d7068504ca"
+    },
+    {
+      "purpose": "frame-dispatch",
+      "virtual_address": 4902480,
+      "size_bytes": 24,
+      "sha256": "df8d524c3899690aaa4212df9ecf829e71dece0312d3607327df061cf57f8f45"
+    },
+    {
+      "purpose": "local-name-index-writes",
+      "virtual_address": 2187408,
+      "size_bytes": 76,
+      "sha256": "6acee619e06d007b2c5be28ac03c5fe5f2d5b234fc3a6daeb5add47f7917959c"
+    },
+    {
+      "purpose": "local-name-index-cycle",
+      "virtual_address": 2188172,
+      "size_bytes": 340,
+      "sha256": "3a39ecbd43449754f24bc5f5d7197947c4f8caf4bed5fde4b2339f2ce784fbef"
+    },
+    {
+      "purpose": "local-name-index-init",
+      "virtual_address": 2188864,
+      "size_bytes": 96,
+      "sha256": "5e2004dd2e481a73f58cbc942d178dae2a497fda0d98b5761c90de206345a783"
+    },
+    {
+      "purpose": "five-bit-component-writer",
+      "virtual_address": 2189664,
+      "size_bytes": 304,
+      "sha256": "d3c01f2bc0c770bc078951f793185501b8572de2fb5b95de4b9c35c7edadb4d0"
+    }
+  ],
+  "entries": [
+    {
+      "file_id": "kof94.disc-file.387",
+      "compiled_index": 387,
+      "iso_path": "/DATA/SUB/MENU_S2.GRC;1",
+      "selector_namespace": "local-atlas",
+      "filename_table_va": 4523632,
+      "selector_index": 1,
+      "stored_size_bytes": 15548,
+      "stored_sha256": "81f148eccbd8be17aefc5182e04ab837fa9df942a5b3ab97127fab84c6b6cba1",
+      "decoded_size_bytes": 132096,
+      "decoded_sha256": "15c6d77f1f25c14f6648506205970688f46cba7a5aa2d710c486a18cd3d01296",
+      "stored_tail_bytes": 0,
+      "format_state": "static_consumer_defined_atlas",
+      "format": {
+        "format": "surface-tiles8",
+        "width_cells": 16,
+        "height_cells": 32,
+        "tile_size": 16,
+        "storage_order": "rows",
+        "pixel_start": 1024,
+        "palette_start": 0,
+        "palette_bytes": 1024,
+        "tail_bytes": 0,
+        "size_bytes": 132096
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-21",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 74,
+      "width": 16,
+      "height": 32,
+      "source_code": 33,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-2e",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 75,
+      "width": 16,
+      "height": 32,
+      "source_code": 46,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-41",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 32,
+      "width": 16,
+      "height": 32,
+      "source_code": 65,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-42",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 33,
+      "width": 16,
+      "height": 32,
+      "source_code": 66,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-43",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 34,
+      "width": 16,
+      "height": 32,
+      "source_code": 67,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-44",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 35,
+      "width": 16,
+      "height": 32,
+      "source_code": 68,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-45",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 36,
+      "width": 16,
+      "height": 32,
+      "source_code": 69,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-46",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 37,
+      "width": 16,
+      "height": 32,
+      "source_code": 70,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-47",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 38,
+      "width": 16,
+      "height": 32,
+      "source_code": 71,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-48",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 39,
+      "width": 16,
+      "height": 32,
+      "source_code": 72,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-49",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 40,
+      "width": 16,
+      "height": 32,
+      "source_code": 73,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4a",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 41,
+      "width": 16,
+      "height": 32,
+      "source_code": 74,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4b",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 42,
+      "width": 16,
+      "height": 32,
+      "source_code": 75,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4c",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 43,
+      "width": 16,
+      "height": 32,
+      "source_code": 76,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4d",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 44,
+      "width": 16,
+      "height": 32,
+      "source_code": 77,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4e",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 45,
+      "width": 16,
+      "height": 32,
+      "source_code": 78,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-4f",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 46,
+      "width": 16,
+      "height": 32,
+      "source_code": 79,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-50",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 47,
+      "width": 16,
+      "height": 32,
+      "source_code": 80,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-52",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 65,
+      "width": 16,
+      "height": 32,
+      "source_code": 82,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-53",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 66,
+      "width": 16,
+      "height": 32,
+      "source_code": 83,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-54",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 67,
+      "width": 16,
+      "height": 32,
+      "source_code": 84,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-55",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 68,
+      "width": 16,
+      "height": 32,
+      "source_code": 85,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-56",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 69,
+      "width": 16,
+      "height": 32,
+      "source_code": 86,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-57",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 70,
+      "width": 16,
+      "height": 32,
+      "source_code": 87,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-59",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 72,
+      "width": 16,
+      "height": 32,
+      "source_code": 89,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.glyph-5a",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 73,
+      "width": 16,
+      "height": 32,
+      "source_code": 90,
+      "helper_va": 3589712,
+      "role": "observed-name-byte-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.left-arrow",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 193,
+      "width": 32,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.right-arrow",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 195,
+      "width": 32,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.triangle",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 226,
+      "width": 32,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.s1",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 228,
+      "width": 32,
+      "height": 32,
+      "role": "slot-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.square",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 224,
+      "width": 32,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.s2",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 230,
+      "width": 32,
+      "height": 32,
+      "role": "slot-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.segmented-strip",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 96,
+      "width": 240,
+      "height": 32,
+      "role": "protected-ui-geometry"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.select-button-to",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 288,
+      "width": 224,
+      "height": 16,
+      "role": "inspected-instruction-label"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.default-color",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 304,
+      "width": 208,
+      "height": 16,
+      "role": "inspected-instruction-label"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.outline-cursor",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 192,
+      "width": 16,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.gauge-marker",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 197,
+      "width": 16,
+      "height": 32,
+      "role": "control-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.s1-variant",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 232,
+      "width": 32,
+      "height": 32,
+      "role": "slot-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.s2-variant",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 234,
+      "width": 32,
+      "height": 32,
+      "role": "slot-symbol"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.label.outlined-background",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 128,
+      "width": 176,
+      "height": 32,
+      "role": "protected-ui-geometry"
+    }
+  ],
+  "sequence_table": {
+    "virtual_address": 4901904,
+    "entries": 26,
+    "slot_stride": 22,
+    "field_bytes_before_terminator": 21,
+    "index_slot_va": 11728144,
+    "index_representation": "unsigned byte; inspected init and cycle paths cover 0..25, full writers/reachability unresolved",
+    "index_to_character_table_va": 4418624
+  },
+  "label_call": {
+    "call_va": 2184872,
+    "helper_va": 3589712,
+    "source_base_va": 29909760,
+    "x": 312,
+    "y": 56,
+    "style": 65522,
+    "source_file_id": "kof94.disc-file.387",
+    "observed_pre_call_mode_skip_values": [
+      1,
+      2,
+      13
+    ]
+  },
+  "frame_tables": {
+    "coordinate_window_va": 4418544,
+    "coordinate_window_size": 68,
+    "slot_rows_va": 4418560,
+    "slot_rows": 4,
+    "slot_row_stride": 6,
+    "dispatch_va": 4902480,
+    "dispatch_rows": 6,
+    "choice_slot_va": 22164480,
+    "choice_unsigned_guard": 6
+  },
+  "direct_builder_calls": [
+    {
+      "call_va": 2185008,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.left-arrow"
+      ],
+      "context": "Choice state 1"
+    },
+    {
+      "call_va": 2185056,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.right-arrow"
+      ],
+      "context": "Choice state 1"
+    },
+    {
+      "call_va": 2185164,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.triangle",
+        "kof94.disc-file.387.block.label.s1",
+        "kof94.disc-file.387.block.label.square",
+        "kof94.disc-file.387.block.label.s2"
+      ],
+      "context": "Choice states 2..5; one six-byte table row per state"
+    },
+    {
+      "call_va": 2185212,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.segmented-strip"
+      ],
+      "context": "Choice states 2..5"
+    },
+    {
+      "call_va": 2185264,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.select-button-to"
+      ],
+      "context": "Choice states 2..5"
+    },
+    {
+      "call_va": 2185316,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.default-color"
+      ],
+      "context": "Choice states 2..5"
+    },
+    {
+      "call_va": 2185380,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.outline-cursor"
+      ],
+      "context": "Choice states 2..5; dynamic x from 0x015233F8"
+    },
+    {
+      "call_va": 2185892,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.gauge-marker"
+      ],
+      "context": "Choice states 2..5; dynamic x from 0x00B2F530"
+    },
+    {
+      "call_va": 2185960,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.gauge-marker"
+      ],
+      "context": "Choice states 2..5; dynamic x from 0x00B2F531"
+    },
+    {
+      "call_va": 2186028,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.gauge-marker"
+      ],
+      "context": "Choice states 2..5; dynamic x from 0x00B2F532"
+    },
+    {
+      "call_va": 2186092,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.s1-variant"
+      ],
+      "context": "Mode guards 1/2/13 skip the name helper"
+    },
+    {
+      "call_va": 2186148,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.s2-variant"
+      ],
+      "context": "Mode guards 1/2/13 skip the name helper"
+    },
+    {
+      "call_va": 2186412,
+      "helper_va": 3588704,
+      "source_base_va": 29909760,
+      "source_block_ids": [
+        "kof94.disc-file.387.block.label.outlined-background"
+      ],
+      "context": "Adjacent handler 0x00215BD0; signed coordinate index domain unresolved"
+    }
+  ],
+  "claim_limit": "One reused MENU_S2 source atlas, 26 physical name slots, one inspected direct label-helper call and this bounded rectangle/byte-glyph subset. Source files, cells, blocks, slots, characters and bindings are not a whole-game translation-unit denominator. Source/output palettes, other source providers, complete writers/state domains, normal-play reachability and buffer lifetime remain unresolved. No product patch, OCR or adopted translation units."
+}

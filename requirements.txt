@@ -1,0 +1,6 @@
+pycdlib==1.22.0
+Pillow==13.0.0
+fonttools==4.68.0
+capstone==5.0.9
+pyelftools==0.33
+rabbitizer==1.16.2

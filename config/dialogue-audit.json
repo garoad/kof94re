@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "purpose": "adopted-candidate-review",
+  "catalog_id": "slps25448-dialogue-tables-v1",
+  "executable_sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08",
+  "disc_file_count": 483,
+  "grc_file_count": 80,
+  "evidence_ranges": [
+    {
+      "id": "prose-code-00100e48",
+      "start": 1052224,
+      "end_exclusive": 1052252,
+      "sha256": "7de8b1aab7d277a21aba04db9231c1237a77ec510f8cf087586f882073aec615",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00101950",
+      "start": 1055048,
+      "end_exclusive": 1055076,
+      "sha256": "313620bf7eee5aa96851b2468961858e40665b34b770ef3b6d1f9e71b16e3273",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-001019f4",
+      "start": 1055212,
+      "end_exclusive": 1055240,
+      "sha256": "40ebde825e9686d782c8eba02a7c544199ba94ad6cdf17cecab547ed13d9a63e",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00101ce4",
+      "start": 1055964,
+      "end_exclusive": 1055992,
+      "sha256": "9c28c1cc688c8124ca336e5b8ed085c79e0622ff91142e587a32376a4117b431",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00101de8",
+      "start": 1056224,
+      "end_exclusive": 1056252,
+      "sha256": "a111038342b43a9a6460d2e1bbbc6c74e8ca0863b7b4d428af3786896f517f94",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00102604",
+      "start": 1058300,
+      "end_exclusive": 1058328,
+      "sha256": "73884a0b0805c297a10bfda497f71684eca4e1324e1c147b8fbbf2cccc7f6230",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00107fc4",
+      "start": 1081276,
+      "end_exclusive": 1081304,
+      "sha256": "43cbde48ad424d43b402befc747338b27fe70b03694d479b542b6038ac5c68c3",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00206508",
+      "start": 2123008,
+      "end_exclusive": 2123044,
+      "sha256": "12e18159c3edbd19c545c2b4569eb8f843bd587a0e2a0299dc515610f03472cc",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00255ce4",
+      "start": 2448604,
+      "end_exclusive": 2448632,
+      "sha256": "e28afda9222e619485330aef69e5ad73cfb9825c172dd7ab5f1a56d069bd0e77",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002621bc",
+      "start": 2498996,
+      "end_exclusive": 2499024,
+      "sha256": "aeb54cb1f60c4c53b0a29358adc06f17c4ac152fcca42cd658ec9d9ca0f9d289",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00272d50",
+      "start": 2567496,
+      "end_exclusive": 2567524,
+      "sha256": "c554bd0f438d6eaa2c6b5d0899d71c6f45e4a89ddf058f9e5dd4737a65a5f4e4",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002732ec",
+      "start": 2568932,
+      "end_exclusive": 2568960,
+      "sha256": "c554bd0f438d6eaa2c6b5d0899d71c6f45e4a89ddf058f9e5dd4737a65a5f4e4",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00273360",
+      "start": 2569048,
+      "end_exclusive": 2569076,
+      "sha256": "c554bd0f438d6eaa2c6b5d0899d71c6f45e4a89ddf058f9e5dd4737a65a5f4e4",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00291a58",
+      "start": 2693712,
+      "end_exclusive": 2693740,
+      "sha256": "52db2be7ded16c7f96a54d0a4e92297b62704caa10de24fe5a3e3eaa3408a1d1",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00291c98",
+      "start": 2694288,
+      "end_exclusive": 2694316,
+      "sha256": "52db2be7ded16c7f96a54d0a4e92297b62704caa10de24fe5a3e3eaa3408a1d1",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0029e114",
+      "start": 2744588,
+      "end_exclusive": 2744616,
+      "sha256": "949e89652038b362accab87556c6e7895c21fff0ef870d617731fe72484bc563",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002a3348",
+      "start": 2765632,
+      "end_exclusive": 2765660,
+      "sha256": "e5b02271fdadf39cd8d3ad4cb5b23217cdf3bc01cf8ae8829b9fe041074da3ff",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002cdcdc",
+      "start": 2940116,
+      "end_exclusive": 2940144,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002cf938",
+      "start": 2947376,
+      "end_exclusive": 2947404,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002cfa1c",
+      "start": 2947604,
+      "end_exclusive": 2947632,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002d8468",
+      "start": 2983008,
+      "end_exclusive": 2983036,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002d854c",
+      "start": 2983236,
+      "end_exclusive": 2983264,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002dd290",
+      "start": 3003016,
+      "end_exclusive": 3003044,
+      "sha256": "7e5d058d87a9a5d3437a1c1128f53387fba1ca9b0400d60ce2c83726f9b4619d",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002dd508",
+      "start": 3003648,
+      "end_exclusive": 3003676,
+      "sha256": "7e5d058d87a9a5d3437a1c1128f53387fba1ca9b0400d60ce2c83726f9b4619d",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002e4ba8",
+      "start": 3034016,
+      "end_exclusive": 3034044,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002e4c8c",
+      "start": 3034244,
+      "end_exclusive": 3034272,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002ecab8",
+      "start": 3066544,
+      "end_exclusive": 3066572,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-002ecb9c",
+      "start": 3066772,
+      "end_exclusive": 3066800,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0030c5f8",
+      "start": 3196400,
+      "end_exclusive": 3196428,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0030c6dc",
+      "start": 3196628,
+      "end_exclusive": 3196656,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0031f078",
+      "start": 3272816,
+      "end_exclusive": 3272844,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0031f15c",
+      "start": 3273044,
+      "end_exclusive": 3273072,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003229c0",
+      "start": 3287480,
+      "end_exclusive": 3287508,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-00322ab8",
+      "start": 3287728,
+      "end_exclusive": 3287756,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0032b4d8",
+      "start": 3323088,
+      "end_exclusive": 3323116,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-0032b5bc",
+      "start": 3323316,
+      "end_exclusive": 3323344,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003554f8",
+      "start": 3495152,
+      "end_exclusive": 3495180,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003555dc",
+      "start": 3495380,
+      "end_exclusive": 3495408,
+      "sha256": "75c687f85b40c3962a13237035d860ac14946cb7bc9737c89ce7070a2d8c2ad2",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003747d4",
+      "start": 3622860,
+      "end_exclusive": 3622888,
+      "sha256": "b41b735357929639048685a633c0a43c3a9b0f4fd111ec9e1e1211ab51f1f3aa",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003749a0",
+      "start": 3623320,
+      "end_exclusive": 3623348,
+      "sha256": "b41b735357929639048685a633c0a43c3a9b0f4fd111ec9e1e1211ab51f1f3aa",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003c0fc8",
+      "start": 3936192,
+      "end_exclusive": 3936220,
+      "sha256": "d8e1b4ddfa20a5bc78d5bdc33be2fc4a1394af77536d116e13c74bc9b710ab4d",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "prose-code-003f3088",
+      "start": 4141184,
+      "end_exclusive": 4141212,
+      "sha256": "84a05a3fce9746856b1f982886f8590cffb56545ad3e8624566305f610d3fe96",
+      "basis": "R5900 instruction context reviewed with Rabbitizer: paired LUI plus ORI FFFF/decrement, or a branch/decrement block. FFFF is an instruction immediate, not a dialogue terminator."
+    },
+    {
+      "id": "palette-channel-reader",
+      "start": 2700608,
+      "end_exclusive": 2701016,
+      "sha256": "6097e5b39df37d78fedd73b2d7ca510197f0f29fb3c5d8c4b39d7afac788ebe5",
+      "basis": "21B56C supplies the palette records to job +0C. The callback reads LE halfwords and calls 2936E0; 2937F0..2938B8 unpack 5-bit color channels."
+    },
+    {
+      "id": "palette-5bit-channels",
+      "start": 2701288,
+      "end_exclusive": 2701504,
+      "sha256": "0f15a06005472c312168ba097f6f63b9d0434dbd34933b13440f05e347c5d0ce",
+      "basis": "LE color words are split into bit ranges 0..4, 5..9 and 10..14, not mapped to font glyphs."
+    },
+    {
+      "id": "palette-record-initializer",
+      "start": 2209072,
+      "end_exclusive": 2209240,
+      "sha256": "9fc4006bc070b6b27fbdb7380711f6d92cd6afa110d687bdfdae9bd641ae2edc",
+      "basis": "Palette block 4ACF00 and RAM 548ED0 are assigned to the graphics child; callback 293540."
+    },
+    {
+      "id": "palette-004acf00",
+      "start": 4902656,
+      "end_exclusive": 4902788,
+      "sha256": "c451c5bd43bc6571d275c07fa370dd8f312d90a6e415e26da5669d2e67e9e652",
+      "basis": "Palette-group index followed by 15 LE 15-bit color words; FFFF closes the table. FC00 is a packed color value, not Japanese code 00FC."
+    },
+    {
+      "id": "palette-004acf90",
+      "start": 4902800,
+      "end_exclusive": 4902866,
+      "sha256": "9c1b2ae38c8cc7451cb3976eb420b8df559b094940461a3bdfd5a40eb00e3377",
+      "basis": "Palette-group index followed by 15 LE 15-bit color words; FFFF closes the table. FC00 is a packed color value, not Japanese code 00FC."
+    },
+    {
+      "id": "palette-004ad030",
+      "start": 4902960,
+      "end_exclusive": 4903026,
+      "sha256": "3b12c51b7e08942770df8fed531e0b8097d0b0dd90a17f397f99c32b4d2a6ed4",
+      "basis": "Palette-group index followed by 15 LE 15-bit color words; FFFF closes the table. FC00 is a packed color value, not Japanese code 00FC."
+    },
+    {
+      "id": "ending-palette-initializer",
+      "start": 2461828,
+      "end_exclusive": 2461916,
+      "sha256": "5f35a198ddccfdb4a4482b928c44f66436f3714e487a93fbeee2dbe78cb76f9c",
+      "basis": "Callback 299D90 selects either job +0C (4B4750) or +10 (4B47A0). The subsequent separately created job uses 263FC0."
+    },
+    {
+      "id": "ending-palette-selector",
+      "start": 2727312,
+      "end_exclusive": 2727492,
+      "sha256": "d418d1f6460f790cb0b32f358730d9136074371884e8d8454aef6f3998807d75",
+      "basis": "Alternates between the two palette tables and passes each to 295990."
+    },
+    {
+      "id": "ending-palette-copy",
+      "start": 2710268,
+      "end_exclusive": 2710624,
+      "sha256": "4e544281d1f5bc05e46ca237a279c0ab86e6b19e47b5e7c7f4262dee42cc5b91",
+      "basis": "Reads a LE palette-group ID and copies LE halfwords/words to the palette-command output; no character parser."
+    },
+    {
+      "id": "palette-004b47a0",
+      "start": 4933536,
+      "end_exclusive": 4933602,
+      "sha256": "5742792ec7048516389b4078b9c56deff53b44307780439a77b12e625fd7397f",
+      "basis": "Two palette groups, each with 15 LE color values, closed by FFFF. The residual is a suffix of group 0008."
+    },
+    {
+      "id": "preceding-HUD-data",
+      "start": 4868928,
+      "end_exclusive": 4868992,
+      "sha256": "703f6116991a74ede94eee3368a955d4c1c8f264c7540112015866351a65e3d9",
+      "basis": "The previous 8-bit HUD data ends with S C O R E and FF at 4A4B7C, followed by three zero alignment bytes. Victory table entry 0 starts at 4A4B80."
+    },
+    {
+      "id": "sprite-record-initializer",
+      "start": 3138320,
+      "end_exclusive": 3138348,
+      "sha256": "d6bb553a6d3cfc14dd1bceda3cb684fc8ef5553c3502f243959734e7ee43aa1e",
+      "basis": "4C3F90 is the sprite-frame descriptor pointer table passed to 2CA780; it selects records such as 4C3C90."
+    },
+    {
+      "id": "sprite-record-lookup",
+      "start": 2926584,
+      "end_exclusive": 2926620,
+      "sha256": "e2e6d18fc9b0ac3044ab92a16bf8b5f34a4dea52edea1cb9932d2efc0f5f890c",
+      "basis": "Selects a descriptor pointer from the supplied table using job +182; this is separate from dialogue roots."
+    },
+    {
+      "id": "sprite-byte-fields",
+      "start": 2927076,
+      "end_exclusive": 2927684,
+      "sha256": "b4bdcdffe41454a4dd81ec30d27975a01bcc2d87b190f94cb81dcb024807e7ca",
+      "basis": "Descriptor bytes 0,1,2,3 are consumed separately: frame ID to job +72, signed position adjustments and a flag. Four bytes such as CA F8 4C 00 are not a u32 pointer."
+    },
+    {
+      "id": "sprite-coordinate-initializer",
+      "start": 3158148,
+      "end_exclusive": 3158300,
+      "sha256": "424c10c32adaaf02bfa35945d702821a502a5fe31d8a2d429e84d7b3fff559ac",
+      "basis": "4C54D0/4C54F0 are assigned to child job +C4 with callback 2CC390."
+    },
+    {
+      "id": "sprite-coordinate-callback",
+      "start": 2933648,
+      "end_exclusive": 2933808,
+      "sha256": "2d2d3a09f9e5984352e752b120d4604a074913b2352d2c0d15dc763962d8732c",
+      "basis": "Animation callback reaches 2CC010 for the coordinate adjustment."
+    },
+    {
+      "id": "sprite-coordinate-reader",
+      "start": 2932924,
+      "end_exclusive": 2933136,
+      "sha256": "c61635993460aa1e54c8aa88d995f909980a190d97d0c20a33c00f04daaf9f9c",
+      "basis": "Reads two LE halfwords from job +C4 plus frame*4; updates position fields. E2 FF 4C 00 represents -30 and 76."
+    },
+    {
+      "id": "debug-string-004d4354",
+      "start": 5063484,
+      "end_exclusive": 5063524,
+      "sha256": "04e299ef64f6fd1bbde8211c61a89aa4ebf1a5fa4f60471a57f222fcd6a9720c",
+      "basis": "These bytes are the tail of the debug string AddInfSJ, including its NUL terminator. The coincidental word is not a pointer."
+    },
+    {
+      "id": "debug-string-004d4b50",
+      "start": 5065528,
+      "end_exclusive": 5065568,
+      "sha256": "da8664d35a9c7e3244f968a5e977e84ad1431b451cdef3e87ec19177aacdd5d5",
+      "basis": "These bytes are the tail of the debug string AddInfSJ, including its NUL terminator. The coincidental word is not a pointer."
+    },
+    {
+      "id": "reference-code-00129388",
+      "start": 1217404,
+      "end_exclusive": 1217432,
+      "sha256": "7969b30eca36cac9f54880bfb86492b86b027edcd6c87eec551514f8d8e0f737",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-001a8be8",
+      "start": 1739740,
+      "end_exclusive": 1739768,
+      "sha256": "deddba839bf566a025811e005d65865a0130cf222a8fe14029703897f85b1fd4",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-003bd7d0",
+      "start": 3921860,
+      "end_exclusive": 3921888,
+      "sha256": "558f59acf93056ad245e04377adafaa63f8d2b147328ee74dd6029845b0adb48",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "sprite-record-004c3ca0",
+      "start": 4996240,
+      "end_exclusive": 4996272,
+      "sha256": "2c4b51c0c05c958716ab0f9bf42cee5d6dd17f39c226652787616b0ff2443931",
+      "basis": "A record of u8 frame ID, signed x/y offsets and a flag, consumed by the sprite descriptor reader; no character pointer."
+    },
+    {
+      "id": "sprite-record-004c431c",
+      "start": 4997904,
+      "end_exclusive": 4997936,
+      "sha256": "0a33d2f55802ed4fe36980c99036e65edb9db6b9cd103b382e4477720e4116de",
+      "basis": "A record of u8 frame ID, signed x/y offsets and a flag, consumed by the sprite descriptor reader; no character pointer."
+    },
+    {
+      "id": "sprite-coordinates-004c54d0",
+      "start": 5002448,
+      "end_exclusive": 5002480,
+      "sha256": "63c69f9f09f260f50a3f09378d022e0b249f9034dcc0b3a9a5d9e888276ec1ef",
+      "basis": "Signed LE coordinate pairs for the sprite child; E2 FF 4C 00 is (-30,76)."
+    },
+    {
+      "id": "overwritten-branch-constant",
+      "start": 3983088,
+      "end_exclusive": 3983228,
+      "sha256": "eb5cbb56c30fb13770a0e55ed57e409fc7b9e7f537d30734007879133282a7e5",
+      "basis": "LUI a2,4D at 3CC704 is in a BNEL delay slot. The fall-through path overwrites a2 with s0 at 3CC708 before ADDIU a2,2 at 3CC734. The taken path uses low 6CB0 at 3CC750; the heuristic paired incompatible paths."
+    },
+    {
+      "id": "consecutive-indices-004a4898",
+      "start": 4868224,
+      "end_exclusive": 4868272,
+      "sha256": "29cc8e404ca83cd3d19541d6540112fcee8e95e21ff9ea69c1b062a88e6816c6",
+      "basis": "Consecutive LE u16 indices 0040..0057. The fields 004C,004D happen to form u32 004D004C."
+    },
+    {
+      "id": "sprite-record-004c39e0",
+      "start": 4995536,
+      "end_exclusive": 4995568,
+      "sha256": "353cc5c6c44f7c2b7494eb451207a92a04b6bee746cf7a698b06bfecf23a2cce",
+      "basis": "A record of u8 frame ID, signed x/y offsets and a flag, consumed by the sprite descriptor reader; no character pointer."
+    },
+    {
+      "id": "reference-code-001aed6c",
+      "start": 1764704,
+      "end_exclusive": 1764732,
+      "sha256": "57c769f496474e2f0c290bf4c6e380459c5748c389d38acdd1ad1e1f25644591",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-003a970c",
+      "start": 3839744,
+      "end_exclusive": 3839772,
+      "sha256": "d449f3e83060d2efdd86adbc5014f4ca2c47fc88de18a87c3b0ca7a380594804",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-002606a0",
+      "start": 2492052,
+      "end_exclusive": 2492080,
+      "sha256": "30c68be2a623180045a519dbd193f03a7a1d8f7cd540083d4b89afb46f1cab0a",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-004146c0",
+      "start": 4277940,
+      "end_exclusive": 4277968,
+      "sha256": "acfd72ddf344183ebe7491498219819eea402bc2a90860a9cad80ea36990fcc0",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-00414700",
+      "start": 4278004,
+      "end_exclusive": 4278032,
+      "sha256": "f3b67ebbc1016edac0abb0f53dbaa3c58e3986a50ba4dbb3f2db41c947dd1323",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-00414940",
+      "start": 4278580,
+      "end_exclusive": 4278608,
+      "sha256": "c8611546de03853c8eaac098eb84863832bec184b921ef6f9223fccfeafb43c5",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-00414978",
+      "start": 4278636,
+      "end_exclusive": 4278664,
+      "sha256": "80435beebf262d5d3b6d10a6678a794d826c3b38dede98f6f1bf0ead3b526b4a",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "reference-code-003c1304",
+      "start": 3937016,
+      "end_exclusive": 3937044,
+      "sha256": "2da654d0f78986fed5d43e375dc41223ff6138891b33d60533ecd3b2b3dd7190",
+      "basis": "R5900 instruction in reviewed context (SLT, MULT, DSLLV, AND or XOR). Its encoding happens to equal an interior text address; the instruction does not load that address."
+    },
+    {
+      "id": "win-art-loader",
+      "start": 3596704,
+      "end_exclusive": 3597036,
+      "sha256": "907cf2944cf422afdce6be3179894881a304f951c7a5d50be0d4645b49b968df",
+      "basis": "Uses the character lookup at 4B4900, formats SUB\\WIN_DEM\\WDEM%d.GRC, loads/decompresses through 21E350, and stores pointers in 1B66E40. Common selector/transform for this population."
+    },
+    {
+      "id": "win-art-load-trigger",
+      "start": 2027372,
+      "end_exclusive": 2027448,
+      "sha256": "2e92c6b6d3c0bda831f417aa609d2ea721b11035a6ed0a97c2c7c568b6f10d9e",
+      "basis": "Battle result setup loads the selected fighters via 36E1A0; this is independent of the victory dialogue leaf table."
+    },
+    {
+      "id": "win-art-character-map",
+      "start": 4933888,
+      "end_exclusive": 4933920,
+      "sha256": "022b7899685c5635f87a136394d0c941d23c66646a19e27bbad32c12ba97fe57",
+      "basis": "u8 character-to-WDEM filename index map used by the loader."
+    }
+  ],
+  "prose_reviews": [
+    {
+      "id": "prose-code-00100e48",
+      "start": 1052232,
+      "end_exclusive": 1052244,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00100e48"
+      ]
+    },
+    {
+      "id": "prose-code-00101950",
+      "start": 1055056,
+      "end_exclusive": 1055068,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00101950"
+      ]
+    },
+    {
+      "id": "prose-code-001019f4",
+      "start": 1055220,
+      "end_exclusive": 1055232,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-001019f4"
+      ]
+    },
+    {
+      "id": "prose-code-00101ce4",
+      "start": 1055972,
+      "end_exclusive": 1055984,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00101ce4"
+      ]
+    },
+    {
+      "id": "prose-code-00101de8",
+      "start": 1056232,
+      "end_exclusive": 1056244,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00101de8"
+      ]
+    },
+    {
+      "id": "prose-code-00102604",
+      "start": 1058308,
+      "end_exclusive": 1058320,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00102604"
+      ]
+    },
+    {
+      "id": "prose-code-00107fc4",
+      "start": 1081284,
+      "end_exclusive": 1081296,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00107fc4"
+      ]
+    },
+    {
+      "id": "prose-code-00206508",
+      "start": 2123016,
+      "end_exclusive": 2123036,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00206508"
+      ]
+    },
+    {
+      "id": "prose-code-00255ce4",
+      "start": 2448612,
+      "end_exclusive": 2448624,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00255ce4"
+      ]
+    },
+    {
+      "id": "prose-code-002621bc",
+      "start": 2499004,
+      "end_exclusive": 2499016,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002621bc"
+      ]
+    },
+    {
+      "id": "prose-code-00272d50",
+      "start": 2567504,
+      "end_exclusive": 2567516,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00272d50"
+      ]
+    },
+    {
+      "id": "prose-code-002732ec",
+      "start": 2568940,
+      "end_exclusive": 2568952,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002732ec"
+      ]
+    },
+    {
+      "id": "prose-code-00273360",
+      "start": 2569056,
+      "end_exclusive": 2569068,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00273360"
+      ]
+    },
+    {
+      "id": "prose-code-00291a58",
+      "start": 2693720,
+      "end_exclusive": 2693732,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00291a58"
+      ]
+    },
+    {
+      "id": "prose-code-00291c98",
+      "start": 2694296,
+      "end_exclusive": 2694308,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00291c98"
+      ]
+    },
+    {
+      "id": "prose-code-0029e114",
+      "start": 2744596,
+      "end_exclusive": 2744608,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0029e114"
+      ]
+    },
+    {
+      "id": "prose-code-002a3348",
+      "start": 2765640,
+      "end_exclusive": 2765652,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002a3348"
+      ]
+    },
+    {
+      "id": "prose-code-002cdcdc",
+      "start": 2940124,
+      "end_exclusive": 2940136,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002cdcdc"
+      ]
+    },
+    {
+      "id": "prose-code-002cf938",
+      "start": 2947384,
+      "end_exclusive": 2947396,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002cf938"
+      ]
+    },
+    {
+      "id": "prose-code-002cfa1c",
+      "start": 2947612,
+      "end_exclusive": 2947624,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002cfa1c"
+      ]
+    },
+    {
+      "id": "prose-code-002d8468",
+      "start": 2983016,
+      "end_exclusive": 2983028,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002d8468"
+      ]
+    },
+    {
+      "id": "prose-code-002d854c",
+      "start": 2983244,
+      "end_exclusive": 2983256,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002d854c"
+      ]
+    },
+    {
+      "id": "prose-code-002dd290",
+      "start": 3003024,
+      "end_exclusive": 3003036,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002dd290"
+      ]
+    },
+    {
+      "id": "prose-code-002dd508",
+      "start": 3003656,
+      "end_exclusive": 3003668,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002dd508"
+      ]
+    },
+    {
+      "id": "prose-code-002e4ba8",
+      "start": 3034024,
+      "end_exclusive": 3034036,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002e4ba8"
+      ]
+    },
+    {
+      "id": "prose-code-002e4c8c",
+      "start": 3034252,
+      "end_exclusive": 3034264,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002e4c8c"
+      ]
+    },
+    {
+      "id": "prose-code-002ecab8",
+      "start": 3066552,
+      "end_exclusive": 3066564,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002ecab8"
+      ]
+    },
+    {
+      "id": "prose-code-002ecb9c",
+      "start": 3066780,
+      "end_exclusive": 3066792,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-002ecb9c"
+      ]
+    },
+    {
+      "id": "prose-code-0030c5f8",
+      "start": 3196408,
+      "end_exclusive": 3196420,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0030c5f8"
+      ]
+    },
+    {
+      "id": "prose-code-0030c6dc",
+      "start": 3196636,
+      "end_exclusive": 3196648,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0030c6dc"
+      ]
+    },
+    {
+      "id": "prose-code-0031f078",
+      "start": 3272824,
+      "end_exclusive": 3272836,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0031f078"
+      ]
+    },
+    {
+      "id": "prose-code-0031f15c",
+      "start": 3273052,
+      "end_exclusive": 3273064,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0031f15c"
+      ]
+    },
+    {
+      "id": "prose-code-003229c0",
+      "start": 3287488,
+      "end_exclusive": 3287500,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003229c0"
+      ]
+    },
+    {
+      "id": "prose-code-00322ab8",
+      "start": 3287736,
+      "end_exclusive": 3287748,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-00322ab8"
+      ]
+    },
+    {
+      "id": "prose-code-0032b4d8",
+      "start": 3323096,
+      "end_exclusive": 3323108,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0032b4d8"
+      ]
+    },
+    {
+      "id": "prose-code-0032b5bc",
+      "start": 3323324,
+      "end_exclusive": 3323336,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-0032b5bc"
+      ]
+    },
+    {
+      "id": "prose-code-003554f8",
+      "start": 3495160,
+      "end_exclusive": 3495172,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003554f8"
+      ]
+    },
+    {
+      "id": "prose-code-003555dc",
+      "start": 3495388,
+      "end_exclusive": 3495400,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003555dc"
+      ]
+    },
+    {
+      "id": "prose-code-003747d4",
+      "start": 3622868,
+      "end_exclusive": 3622880,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003747d4"
+      ]
+    },
+    {
+      "id": "prose-code-003749a0",
+      "start": 3623328,
+      "end_exclusive": 3623340,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003749a0"
+      ]
+    },
+    {
+      "id": "prose-code-003c0fc8",
+      "start": 3936200,
+      "end_exclusive": 3936212,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003c0fc8"
+      ]
+    },
+    {
+      "id": "prose-code-003f3088",
+      "start": 4141192,
+      "end_exclusive": 4141204,
+      "classification": "instruction-bytes",
+      "evidence_ids": [
+        "prose-code-003f3088"
+      ]
+    },
+    {
+      "id": "palette-004acf00",
+      "start": 4902656,
+      "end_exclusive": 4902788,
+      "classification": "palette-data",
+      "evidence_ids": [
+        "palette-004acf00",
+        "palette-channel-reader",
+        "palette-5bit-channels",
+        "palette-record-initializer"
+      ]
+    },
+    {
+      "id": "palette-004acf90",
+      "start": 4902800,
+      "end_exclusive": 4902866,
+      "classification": "palette-data",
+      "evidence_ids": [
+        "palette-004acf90",
+        "palette-channel-reader",
+        "palette-5bit-channels",
+        "palette-record-initializer"
+      ]
+    },
+    {
+      "id": "palette-004ad030",
+      "start": 4902960,
+      "end_exclusive": 4903026,
+      "classification": "palette-data",
+      "evidence_ids": [
+        "palette-004ad030",
+        "palette-channel-reader",
+        "palette-5bit-channels",
+        "palette-record-initializer"
+      ]
+    },
+    {
+      "id": "palette-004b47a0",
+      "start": 4933584,
+      "end_exclusive": 4933602,
+      "classification": "palette-data",
+      "evidence_ids": [
+        "palette-004b47a0",
+        "ending-palette-initializer",
+        "ending-palette-selector",
+        "ending-palette-copy"
+      ]
+    },
+    {
+      "id": "preceding-HUD-data",
+      "start": 4868988,
+      "end_exclusive": 4869040,
+      "classification": "preceding-HUD-data-prefix",
+      "evidence_ids": [
+        "preceding-HUD-data"
+      ]
+    }
+  ],
+  "reference_reviews": [
+    {
+      "id": "ref-004d4354",
+      "target_address": 4871014,
+      "storage_address": 5063508,
+      "kind": "u32-candidate",
+      "classification": "debug-ASCII-bytes",
+      "evidence_ids": [
+        "debug-string-004d4354"
+      ]
+    },
+    {
+      "id": "ref-004d4b50",
+      "target_address": 4871014,
+      "storage_address": 5065552,
+      "kind": "u32-candidate",
+      "classification": "debug-ASCII-bytes",
+      "evidence_ids": [
+        "debug-string-004d4b50"
+      ]
+    },
+    {
+      "id": "ref-00129388",
+      "target_address": 4880426,
+      "storage_address": 1217416,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-00129388"
+      ]
+    },
+    {
+      "id": "ref-001a8be8",
+      "target_address": 4923416,
+      "storage_address": 1739752,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-001a8be8"
+      ]
+    },
+    {
+      "id": "ref-003bd7d0",
+      "target_address": 4923416,
+      "storage_address": 3921872,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-003bd7d0"
+      ]
+    },
+    {
+      "id": "ref-004c3ca0",
+      "target_address": 5044426,
+      "storage_address": 4996256,
+      "kind": "u32-candidate",
+      "classification": "sprite-frame-record",
+      "evidence_ids": [
+        "sprite-record-004c3ca0",
+        "sprite-record-initializer",
+        "sprite-record-lookup",
+        "sprite-byte-fields"
+      ]
+    },
+    {
+      "id": "ref-004c431c",
+      "target_address": 5044426,
+      "storage_address": 4997916,
+      "kind": "u32-candidate",
+      "classification": "sprite-frame-record",
+      "evidence_ids": [
+        "sprite-record-004c431c",
+        "sprite-record-initializer",
+        "sprite-record-lookup",
+        "sprite-byte-fields"
+      ]
+    },
+    {
+      "id": "ref-004c54e4",
+      "target_address": 5046242,
+      "storage_address": 5002468,
+      "kind": "u32-candidate",
+      "classification": "sprite-coordinate-pair",
+      "evidence_ids": [
+        "sprite-coordinates-004c54d0",
+        "sprite-coordinate-initializer",
+        "sprite-coordinate-callback",
+        "sprite-coordinate-reader"
+      ]
+    },
+    {
+      "id": "ref-003cc704",
+      "target_address": 5046274,
+      "storage_address": 3983108,
+      "kind": "lui-addiu-candidate",
+      "classification": "invalid-high-low-pair",
+      "evidence_ids": [
+        "overwritten-branch-constant"
+      ],
+      "low_instruction_address": 3983156
+    },
+    {
+      "id": "ref-004a4898",
+      "target_address": 5046348,
+      "storage_address": 4868248,
+      "kind": "u32-candidate",
+      "classification": "consecutive-u16-indices",
+      "evidence_ids": [
+        "consecutive-indices-004a4898"
+      ]
+    },
+    {
+      "id": "ref-004c39e0",
+      "target_address": 5047776,
+      "storage_address": 4995552,
+      "kind": "u32-candidate",
+      "classification": "sprite-frame-record",
+      "evidence_ids": [
+        "sprite-record-004c39e0",
+        "sprite-record-initializer",
+        "sprite-record-lookup",
+        "sprite-byte-fields"
+      ]
+    },
+    {
+      "id": "ref-001aed6c",
+      "target_address": 5050388,
+      "storage_address": 1764716,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-001aed6c"
+      ]
+    },
+    {
+      "id": "ref-003a970c",
+      "target_address": 5050392,
+      "storage_address": 3839756,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-003a970c"
+      ]
+    },
+    {
+      "id": "ref-002606a0",
+      "target_address": 5050404,
+      "storage_address": 2492064,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-002606a0"
+      ]
+    },
+    {
+      "id": "ref-004146c0",
+      "target_address": 5050406,
+      "storage_address": 4277952,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-004146c0"
+      ]
+    },
+    {
+      "id": "ref-00414700",
+      "target_address": 5050406,
+      "storage_address": 4278016,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-00414700"
+      ]
+    },
+    {
+      "id": "ref-00414940",
+      "target_address": 5050406,
+      "storage_address": 4278592,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-00414940"
+      ]
+    },
+    {
+      "id": "ref-00414978",
+      "target_address": 5050406,
+      "storage_address": 4278648,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-00414978"
+      ]
+    },
+    {
+      "id": "ref-003c1304",
+      "target_address": 5050410,
+      "storage_address": 3937028,
+      "kind": "u32-candidate",
+      "classification": "instruction-word",
+      "evidence_ids": [
+        "reference-code-003c1304"
+      ]
+    }
+  ],
+  "win_demo_review": {
+    "id": "win-demo-27-art-review",
+    "classification": "excluded-non-dialogue-art",
+    "geometry": {
+      "header_bytes": 1,
+      "header_meaning": "page-count-minus-one",
+      "page_width": 512,
+      "page_height": 448,
+      "pixel_format": "linear-4bpp-low-nibble-first",
+      "page_bytes": 114688
+    },
+    "evidence_ids": [
+      "win-art-loader",
+      "win-art-load-trigger",
+      "win-art-character-map"
+    ],
+    "visual_review": {
+      "image": "work/probes/win-demo-contact.png",
+      "sha256": "a263a638b1d1b9d51c0cfe4e2efabfe175f1bc237b6bbf7b0ef8296ecb3d231b",
+      "pages": 32,
+      "result": "All bytes of the 27 assets are accounted for by the header and 32 complete image pages. They contain character portraits/body parts/props; no additional dialogue prose is baked into these images."
+    },
+    "runtime_match": {
+      "source_image_sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade",
+      "ee_memory": "work/states/victory-lucky-original/eeMemory.bin",
+      "ee_memory_sha256": "308f0a484576ea96af65b04d9e1b3325b31c144803ed177da2f7e917742ddbf1",
+      "asset": "/DATA/SUB/WIN_DEM/WDEM10.GRC;1",
+      "decoded_bytes": 229377,
+      "decoded_sha256": "97fba9f355740080311feed78d4f88386a26e3d521562673cefaab6fb3a233bc",
+      "addresses": [
+        29185792,
+        29448000,
+        30461696
+      ],
+      "claim_limit": "Original Lucky result-screen residency. Not Korean body runtime verification or a whole-game provider audit."
+    },
+    "assets": [
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM0.GRC;1",
+        "stored_sha256": "719040c114bde33bb714f29efd01bd24ef5c6bf1ed6d930fc7d1756d33e35e5e",
+        "decoded_sha256": "cb6d9d4839426fced150e794b3a3f210afaecaed1c5edb414b39fbe28b09b7b1",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM1.GRC;1",
+        "stored_sha256": "b536685abbacf6252ef27e541e24b7bf13da01bec298f0e1405a589cc835bf70",
+        "decoded_sha256": "adf3451d0c334cce739416b9afbd583a093a48afc9b392e25a5f3249191caf84",
+        "decoded_bytes": 229377,
+        "pages": 2
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM10.GRC;1",
+        "stored_sha256": "4c10f600ade820f53614dff87047115eb9f07492118b53d743cfbb21e5b5bd47",
+        "decoded_sha256": "97fba9f355740080311feed78d4f88386a26e3d521562673cefaab6fb3a233bc",
+        "decoded_bytes": 229377,
+        "pages": 2
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM11.GRC;1",
+        "stored_sha256": "cfc194bbeca64008dfaa3d184d063c25d234d65b063543912cd63fb64c4c482f",
+        "decoded_sha256": "04bd5b89ea616965157ed5cafee1558f01933e3c8757630b9eaba1caeb105d32",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM12.GRC;1",
+        "stored_sha256": "3e903d6de7ac916a543bb2cc259a47381758d1939cbeff8a9838fd03c7ad2d06",
+        "decoded_sha256": "0e24a13187a63ab03a1b5c391573737d8ab95d8fc301342ccaad587d3afa4e9c",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM13.GRC;1",
+        "stored_sha256": "b682093f83e32bcd82d29fb8c0eed656a6c9ca29bcc4a099bd0c2e5bb5482297",
+        "decoded_sha256": "23b546a77e65dd936b57c011301f5266bf47f40e635a6ca06ec7196e370cdb20",
+        "decoded_bytes": 229377,
+        "pages": 2
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM14.GRC;1",
+        "stored_sha256": "28487b133ea25d0d02f1dea4baf39682e4ef788d89a7d77ee2f4e623a4086017",
+        "decoded_sha256": "e0a41318fe6031a06535148a17ac234b691833942427e56637f47aa338787991",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM15.GRC;1",
+        "stored_sha256": "954e2cfbcefd89d18abd2e1066686c10374b5dccb6a595212581c4a58f2d1d86",
+        "decoded_sha256": "0fa45b358cb35cbeee6a4e1210c60d9d19f238bdfe6fcbf68e10876a25a5345f",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM16.GRC;1",
+        "stored_sha256": "fc9f4460be242ef695f8638ab18deff88ab4e1e256df46f2dba8fea1c4ab5300",
+        "decoded_sha256": "6943838e5a88b3a1ae811da52be01d58e8b9c70a138fbd027fd38a0f4deb134a",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM17.GRC;1",
+        "stored_sha256": "4e5d2ba965fbda58d24d007f202a806a3eabd599dd63f97dc31fa567385af4c7",
+        "decoded_sha256": "90e369e84b8e39d160a5a7b06d2c028e43c9b7701170119bea9e01810d2ea404",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM18.GRC;1",
+        "stored_sha256": "4328d94b3f33b1b1c905c45b539223f5a8e7813fb113afb8122d924c8192ed35",
+        "decoded_sha256": "f96a26bd04199461256ad68ac7a6aca96ff2d683144f4d99713d48fd4cca4cfb",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM19.GRC;1",
+        "stored_sha256": "0d7f053e4195322c39329a05ff7e9f454399810fc48214570ab9b5fa922583d0",
+        "decoded_sha256": "f9b19716ed8a17b4b4f11d816564ee2d3046376fd0735dabab82efecbe319005",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM2.GRC;1",
+        "stored_sha256": "d7e090df4fe2de1f67b2ad2050dde0eb7792e0a0c2d1ac7cb51a7aefda4f8b29",
+        "decoded_sha256": "88fe26c951483e5f10a59ecb1e4f702f931e6725facfac55ed132528ff4cde99",
+        "decoded_bytes": 229377,
+        "pages": 2
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM20.GRC;1",
+        "stored_sha256": "078db1188f9f7732ee0e4dd2949b51a37064819389c94f8552b3125acd8f0333",
+        "decoded_sha256": "8296c7841d41a62a0d618afd7b140fb70822aac68b54d61c9c533029a856b8d3",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM21.GRC;1",
+        "stored_sha256": "067f032674cd546ad19ced5d685fc3b1a5c883293f8d5ce851e3b6740cff9596",
+        "decoded_sha256": "ace842f4d231919aeb2605acbaeb8d73ba54d89e450589bbf0fc26354f881424",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM22.GRC;1",
+        "stored_sha256": "2b210c2de7f391357722b9cc1d5a1fd16d5e145577a0ba3c30e09dfac440f25d",
+        "decoded_sha256": "0d3ae223538f97559c2118d4e66612d7e44e6d886fff4e8ab98233b80a6a96b2",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM23.GRC;1",
+        "stored_sha256": "4f1135409fc703cfe7e8fd537abd6d711fc1f3fc856c1cecae90e3b9cd86ca23",
+        "decoded_sha256": "02d2439b99fce77c65f2efe2cf8269de6e7c4e1278e216ec9716bd9f2b93a32c",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM24.GRC;1",
+        "stored_sha256": "25e1f1be6da926901bb7902f02a1ddebc636f64d5242b54d9047c6c6556e645e",
+        "decoded_sha256": "72d86c2cf17a7dda7f48108d3c866c505aedcea08984d6583cbc94c84d1051d4",
+        "decoded_bytes": 229377,
+        "pages": 2
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM25.GRC;1",
+        "stored_sha256": "83c3de89be877b95051d5ecf5ee268801bdf483389f9b312d49c5f30d7d392e6",
+        "decoded_sha256": "91cb2b60bc887c9999f75eb4a0259242ce608ab7600db651b07e33ba88d23e76",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM26.GRC;1",
+        "stored_sha256": "0ff3e7260ce369b3e517eccdfed60ad91153a4cd5bba1ff9169e2cb37a5937da",
+        "decoded_sha256": "9f95582d6d01b22604a87d2d699ad6a98bcd91ddfde9ce4c38949b8eafaf7ecd",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM3.GRC;1",
+        "stored_sha256": "9de13b7ebc4ee394d3b0916c913cfd19f0cff48a9b6df2cf7c674a41991cad4d",
+        "decoded_sha256": "5aa5d75a32c214198f304c9b99a1bd4361efc302e11174187fb19695bdcf5a9b",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM4.GRC;1",
+        "stored_sha256": "ecad86c760fc1f4152a4e8362bc7ae10e94f5efdaac78a9702b4537ea400a022",
+        "decoded_sha256": "5045db78738d97f1c707adb671565d5e5336584b023709a521e5f909f1b5d23a",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM5.GRC;1",
+        "stored_sha256": "52a148b4452a57d9b088522614d2df38b91c7754aac37b544a715189afce63f6",
+        "decoded_sha256": "0220942848e4ca2d1dd2c906a26fb3eb031a97879dd03f4847b28d2269fc9d88",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM6.GRC;1",
+        "stored_sha256": "44d761d932051443090a9d125039e670688e69fb8655834836a5d686cc1a7b27",
+        "decoded_sha256": "ec18a4efc6cb782b99db1191391e356462885c0b1258a578a54304df88738280",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM7.GRC;1",
+        "stored_sha256": "a2206ed6b6d3d2314f45585ec65880e3db59be6c6d5174d26c6baabb2bdbab1f",
+        "decoded_sha256": "0ca6481b6ad73d78223229d7a072fbd5c5cee71655e4ab79ceb1632091e8e444",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM8.GRC;1",
+        "stored_sha256": "1ee97768677215d7e85edbfd3b615ff2474236f99a94ca497f31139c8cfcf28e",
+        "decoded_sha256": "c84f8a734a81205c5c0623bf1720463afd74f4e2cd8e1d27dc0b5c593ecc2bff",
+        "decoded_bytes": 114689,
+        "pages": 1
+      },
+      {
+        "iso_path": "/DATA/SUB/WIN_DEM/WDEM9.GRC;1",
+        "stored_sha256": "4408684fd58b52817f355b8c55d7818523e9c74c9a8c53d367bd5096ef78861e",
+        "decoded_sha256": "fe1763a8ed0a9fb4520ba87da05c65e012dfe6961fdabb5aebf087933f4f6617",
+        "decoded_bytes": 114689,
+        "pages": 1
+      }
+    ]
+  },
+  "claim_limit": "Fixed reviewed false positives and 27 win-demo graphics only. Prefix classification does not prove alignment bytes globally unused. Other font providers, arbitrary encodings, containers, indirect consumers and graphic/movie dialogue remain unresolved; no relocation or space reclamation is authorized by this review."
+}

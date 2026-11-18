@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "record_id": "kof94.checkpoint-helpers.2026-11-13",
+  "purpose": "Byte-identical project-authored investigation helpers; restore into work/ before execution. Raw source/evidence and rejected draft tools are excluded.",
+  "files": [
+    {
+      "path": "probes/discover_dialogue.py",
+      "sha256": "2523984c3a24dc782263b91ec54fbb8a0b0de7b804cdb45ed1884fed0aad7c9f"
+    },
+    {
+      "path": "probes/media_review.py",
+      "sha256": "3c93078c4410b94ebb128dd93f19f5817a83703830ba168f4d0cde942ab28c04"
+    },
+    {
+      "path": "probes/movie_ocr.py",
+      "sha256": "bce5e1419c72a5a938d3f8b769c0b0b5719dc1f8a0f12ac8415e1509da0cc4d6"
+    },
+    {
+      "path": "probes/scope_probe.py",
+      "sha256": "3d94dbbfdc6d8adfba829f3a294018961e2e0f8d6620975e224223c7dffedfa1"
+    },
+    {
+      "path": "probes/sprite_review.py",
+      "sha256": "210b7e53ec7a1ad9de662b6fba971d91f3ee3d341846304dd5bd45913444a489"
+    },
+    {
+      "path": "probes/ocr_font.swift",
+      "sha256": "3be36aadaef282b361b5666352f4c566513dd6858acf361d3e0f0cf94c2c7a78"
+    },
+    {
+      "path": "probes/vision_ocr.swift",
+      "sha256": "83b24197e5f96a1ed2207ae1dddab38c74ec2cfdb7431f8f4b498b8be34e9857"
+    },
+    {
+      "path": "scope/consumers/grc-label-caller-slices.py",
+      "sha256": "3ca5f44411674dacc834454244bde9e47d00d61d1ed62253c9627278f7e85901"
+    },
+    {
+      "path": "scope/consumers/grc-label-helper-machine.py",
+      "sha256": "a2d3ee1a6bcac756a132504b85cb927131f093ae8a31f3234f13e3aba91a93f6"
+    },
+    {
+      "path": "scope/consumers/make-grc-label-review.py",
+      "sha256": "1d0de16f213a3f67f9d84dd83827d8080f95be59457e76d2778a08cd42dff4f2"
+    },
+    {
+      "path": "scope/consumers/probe-grc-label-index-discovery.py",
+      "sha256": "0c1082d133b462f32d6f658df224e749d79e5c8149bfc204a31f45cd4a8a8ddc"
+    },
+    {
+      "path": "scope/consumers/probe-grc-label-tables.py",
+      "sha256": "fbbaebdae2765d4dcda7a402065d6c7bad3ef040102493afff44d682b324cf71"
+    },
+    {
+      "path": "scope/consumers/probe-grc-ui.py",
+      "sha256": "f7f390ed4fc9436dad64f9c4830e5f98e6d91b7be8e623a5b7d5e7c43f91bb54"
+    },
+    {
+      "path": "scope/consumers/verify-grc-aux-consumers.py",
+      "sha256": "4d6017773f7f08f0b14ca54221444c3631e9c8f3e836a44aa59ef1f286b15e62"
+    },
+    {
+      "path": "scope/consumers/verify-grc-label-consumers.py",
+      "sha256": "50af4e0b2440e05a6b72d4941ebefea5320aed22ec5dc9cb8124cf484e9237b5"
+    },
+    {
+      "path": "scope/consumers/verify-grc-label-docs.py",
+      "sha256": "af76a3aebb5b8f490c9bff1e180965493aaf040fa3e62b179ee7fd4697d9833c"
+    },
+    {
+      "path": "scope/consumers/verify-grc-menu-special.py",
+      "sha256": "d608148ebe9144a645842461199cba65a729dff7cccd870c9696631e150bcfaa"
+    },
+    {
+      "path": "scope/consumers/verify-grc-ui-consumers.py",
+      "sha256": "e5887702fdfbca233a5b2c14d73452228aee4ba93173c9697c2289cddcc93760"
+    }
+  ]
+}

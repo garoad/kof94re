@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "profile_id": "kof94-grc-byte-ui-1",
+  "purpose": "analysis-grc-ui-source-catalog",
+  "analysis_only": true,
+  "family_id": "grc-ui",
+  "source_profile": "config/source-profile.json",
+  "executable": {
+    "iso_path": "/SLPS_254.48;1",
+    "size_bytes": 4052056,
+    "sha256": "3ad96d47556cfb32982e7fa04413d93316133f86de402c9550a41653e9daad08"
+  },
+  "compiled_file_table": {
+    "virtual_address": 4484272,
+    "record_stride": 32,
+    "count": 483
+  },
+  "consumer_guards": [
+    {
+      "purpose": "atlas-builder",
+      "virtual_address": 3588704,
+      "size_bytes": 384,
+      "sha256": "b7e5407196d5cb4f5f168af718cbd58f539fd9832aa20527b3c587af6137f480"
+    },
+    {
+      "purpose": "byte32-helper",
+      "virtual_address": 3589088,
+      "size_bytes": 336,
+      "sha256": "75e247b7b5a740ae8d248692fd71a6af839ec8e2b735013a9e626100cfdccc8e"
+    },
+    {
+      "purpose": "byte16-helper",
+      "virtual_address": 3589424,
+      "size_bytes": 288,
+      "sha256": "e93eb2a1a32c2c9560f007c0e190fa8d192867983c734115498d7c507137871c"
+    },
+    {
+      "purpose": "local-loader",
+      "virtual_address": 3604288,
+      "size_bytes": 528,
+      "sha256": "76177eb1d4b33afd582360a2fd3f99ecfe2cc5c935bb49c2862e90729fb17f4b"
+    },
+    {
+      "purpose": "local-preload",
+      "virtual_address": 2585600,
+      "size_bytes": 100,
+      "sha256": "a3fe384a233f537792820b991a180a86971a0f88a0d1871274f343c6bc1ff0ba"
+    },
+    {
+      "purpose": "choice-frame",
+      "virtual_address": 2584112,
+      "size_bytes": 368,
+      "sha256": "641b5a4f8d34c84c3d2d5f2b50931f9e01bdc68e789d5bab93c95da59935e60f"
+    },
+    {
+      "purpose": "choice-input",
+      "virtual_address": 2569632,
+      "size_bytes": 480,
+      "sha256": "3572ea14eb32b06c25ac1cc7a623c74ea6ea83f1db5b6b85b9e38800c0f1869b"
+    },
+    {
+      "purpose": "choice-input-call",
+      "virtual_address": 2585184,
+      "size_bytes": 36,
+      "sha256": "22bf7fb0edea3e0e8a46940e65261a1eeb528902685847cf9b115be945b79ed0"
+    },
+    {
+      "purpose": "local-filenames",
+      "virtual_address": 4523632,
+      "size_bytes": 64,
+      "sha256": "74d21124290074b3221337d83158fff2778b7b791fed0a74b71e5a5875f74f34"
+    },
+    {
+      "purpose": "number-pointers",
+      "virtual_address": 4505008,
+      "size_bytes": 40,
+      "sha256": "f8a8e268ad54734c70bc9e8fdf088dcadfa866aeb29ca715efdafd74d5ad1a16"
+    },
+    {
+      "purpose": "number-slots",
+      "virtual_address": 4941416,
+      "size_bytes": 80,
+      "sha256": "583607970d448e65b5564cfacb80e4adc731a200b517d6a44d8c1dd95ded0342"
+    },
+    {
+      "purpose": "choice-rectangles",
+      "virtual_address": 4504176,
+      "size_bytes": 88,
+      "sha256": "6ed78a27041e7e9aa593d92a252d7d703d2bff7042a8579608a075e9fee6a9c0"
+    },
+    {
+      "purpose": "choice-flags",
+      "virtual_address": 4941312,
+      "size_bytes": 22,
+      "sha256": "757b47ac0bb3c5eb4bd65f5889fa8471e0babd4fc187a29a488764df18136c7e"
+    }
+  ],
+  "entries": [
+    {
+      "file_id": "kof94.disc-file.386",
+      "compiled_index": 386,
+      "iso_path": "/DATA/SUB/MENU_S.GRC;1",
+      "selector_namespace": "local-atlas",
+      "filename_table_va": 4523632,
+      "selector_index": 0,
+      "stored_size_bytes": 42278,
+      "stored_sha256": "c42d927a89e80b610c91f393d9ccccb7f977c99f6263246b09f5fa93a0d7fd7e",
+      "decoded_size_bytes": 132096,
+      "decoded_sha256": "af8e7bc019adfb42a8de3070e2c4589ba9f547d3e3e7e75d1bb05acb6e24c5d7",
+      "stored_tail_bytes": 0,
+      "format_state": "static_consumer_defined_atlas",
+      "format": {
+        "format": "surface-tiles8",
+        "width_cells": 16,
+        "height_cells": 32,
+        "tile_size": 16,
+        "storage_order": "rows",
+        "pixel_start": 1024,
+        "palette_start": 0,
+        "palette_bytes": 1024,
+        "tail_bytes": 0,
+        "size_bytes": 132096
+      }
+    },
+    {
+      "file_id": "kof94.disc-file.387",
+      "compiled_index": 387,
+      "iso_path": "/DATA/SUB/MENU_S2.GRC;1",
+      "selector_namespace": "local-atlas",
+      "filename_table_va": 4523632,
+      "selector_index": 1,
+      "stored_size_bytes": 15548,
+      "stored_sha256": "81f148eccbd8be17aefc5182e04ab837fa9df942a5b3ab97127fab84c6b6cba1",
+      "decoded_size_bytes": 132096,
+      "decoded_sha256": "15c6d77f1f25c14f6648506205970688f46cba7a5aa2d710c486a18cd3d01296",
+      "stored_tail_bytes": 0,
+      "format_state": "static_consumer_defined_atlas",
+      "format": {
+        "format": "surface-tiles8",
+        "width_cells": 16,
+        "height_cells": 32,
+        "tile_size": 16,
+        "storage_order": "rows",
+        "pixel_start": 1024,
+        "palette_start": 0,
+        "palette_bytes": 1024,
+        "tail_bytes": 0,
+        "size_bytes": 132096
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "block_id": "kof94.disc-file.386.block.ui.team-vs",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 0,
+      "width": 256,
+      "height": 32,
+      "call_va": 2584248,
+      "choice_index": 6,
+      "role": "inspected-choice-label"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.edit-vs",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 32,
+      "width": 256,
+      "height": 32,
+      "call_va": 2584296,
+      "choice_index": 7,
+      "role": "inspected-choice-label"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.single-vs",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 64,
+      "width": 256,
+      "height": 32,
+      "call_va": 2584344,
+      "choice_index": 8,
+      "role": "inspected-choice-label"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.network-match.first",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 485,
+      "width": 176,
+      "height": 32,
+      "call_va": 2584400,
+      "choice_index": 5,
+      "role": "inspected-choice-label",
+      "piece_index": 0
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.network-match.second",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 360,
+      "width": 128,
+      "height": 32,
+      "call_va": 2584440,
+      "choice_index": 5,
+      "role": "inspected-choice-label",
+      "piece_index": 1
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-0",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 256,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 48,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-1",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 258,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 49,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-2",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 260,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 50,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-3",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 262,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 51,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-4",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 264,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 52,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-5",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 266,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 53,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-6",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 268,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 54,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-7",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 270,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 55,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-8",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 236,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 56,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.386.block.ui.digit-9",
+      "file_id": "kof94.disc-file.386",
+      "first_cell": 238,
+      "width": 32,
+      "height": 32,
+      "helper_va": 3589088,
+      "source_code": 57,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-0",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 256,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 48,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-1",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 257,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 49,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-2",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 258,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 50,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-3",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 259,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 51,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-4",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 260,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 52,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-5",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 261,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 53,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-6",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 262,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 54,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-7",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 263,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 55,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-8",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 264,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 56,
+      "role": "numeric-selector-glyph"
+    },
+    {
+      "block_id": "kof94.disc-file.387.block.ui.digit-9",
+      "file_id": "kof94.disc-file.387",
+      "first_cell": 265,
+      "width": 16,
+      "height": 32,
+      "helper_va": 3589424,
+      "source_code": 57,
+      "role": "numeric-selector-glyph"
+    }
+  ],
+  "byte_callers": [
+    {
+      "call_va": 2185464,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728176,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2185528,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728176,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2185612,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728177,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2185676,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728177,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2185760,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728178,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2185824,
+      "helper_va": 3589424,
+      "file_id": "kof94.disc-file.387",
+      "atlas_base_va": 29909760,
+      "state_va": 11728178,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2572424,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308481,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2572492,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308481,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2572664,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308482,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2572732,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308482,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2573132,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308481,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "negated-quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2573204,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308481,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "negated-remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2573420,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308482,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "negated-quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2573492,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308482,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "negated-remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2575036,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308480,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "value+1",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2575172,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 22164384,
+      "state_read_width": "signed-word",
+      "pointer_index_expression": "quotient10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2575240,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 22164384,
+      "state_read_width": "signed-word",
+      "pointer_index_expression": "remainder10",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2580136,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308490,
+      "state_read_width": "unsigned-byte",
+      "pointer_index_expression": "value+1",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2580396,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308484,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "value+1",
+      "state_domain": "unresolved; observed expression only"
+    },
+    {
+      "call_va": 2580472,
+      "helper_va": 3589088,
+      "file_id": "kof94.disc-file.386",
+      "atlas_base_va": 29777664,
+      "state_va": 5308485,
+      "state_read_width": "signed-byte",
+      "pointer_index_expression": "value+1",
+      "state_domain": "unresolved; observed expression only"
+    }
+  ],
+  "sequence_table": {
+    "virtual_address": 4505008,
+    "entries": 10,
+    "pointer_width": 4,
+    "pointer_endianness": "little",
+    "first_slot_va": 4941416,
+    "slot_stride": 8,
+    "boundary": "First byte is processed; after advancing, a zero next byte terminates."
+  },
+  "choice_tables": {
+    "rectangles_va": 4504176,
+    "rectangle_stride": 8,
+    "flags_va": 4941312,
+    "flag_width": 2,
+    "rows": 11,
+    "state_va": 22164480,
+    "navigation_helper_va": 2569632,
+    "configured_upper_inclusive": 10,
+    "configured_column_split": 6,
+    "normal_play_and_other_writers": "unresolved"
+  },
+  "claim_limit": "Two source atlases and this bounded numeric/choice-consumer subset only. Files, cells, blocks, numeric arrays, bindings and choice rows are not a whole-game translation-unit denominator. Other helpers/callers, sequence domains, source text/state classification, normal-play reachability and lifetime remain unresolved."
+}

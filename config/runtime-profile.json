@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile_id": "pcsx2-2.8.2-jp200-survey",
+  "emulator": {
+    "name": "PCSX2",
+    "version": "2.8.2",
+    "source": "https://github.com/PCSX2/pcsx2/releases/tag/v2.8.2"
+  },
+  "bios": {
+    "size_bytes": 4194304,
+    "sha256": "3b377ce5f7bb8d880260851867a5452b59149aeb8bb189c5df41e3bace7b8e09",
+    "romver": "0200JC20040614",
+    "description": "Japan v2.00, console, 2004-06-14",
+    "evidence": "ROMDIR at byte offset 10048; ROMVER read through aligned file entries"
+  }
+}
