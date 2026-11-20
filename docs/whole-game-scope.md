@@ -1,9 +1,13 @@
 # 전체 텍스트 범위 조사
 
-현재 방향은 [사용자 결정](../work/scope/japanese-scope-2026-11-17/decision.json)의 **일본어 중심·영어 원문 보존**이다.
-[현재 목록](translation-targets.md)과 [새 인계](session-handoff-2026-11-18-consumer-followup.md)가 활성 상태다.
+2026-11-20 현재 초안 결과: 승인된 UI 말투와 마침표 수정으로 브라우저 **493개 한국어 후보를 작성하고 독립 검토**했다. 미작성 0개, 고유 한글 315개·8,281회이며 [현재 초안 인계](session-handoff-2026-11-20-browser-draft.md), [CSV 검토표](../work/browser-draft-20261120-160706/browser-draft.csv), [현재 체크포인트](../work/browser-draft-20261120-160706/integration/checkpoint.json)를 따른다. 원문 목록은 그대로이고 최종 문구·글꼴·레이아웃·전체 삽입·배포 승인은 남아 있다.
 
-영상 원문 2곳을 독립 판독해 부분 전사를 보완했다. OROCHI 전반은 완전 62·부분 1·미판독 0, 후반은 완전 65·부분 6·보호 기호 1이며 NESTS는 완전 99·부분 3·보호 기호 1을 유지한다. GRC 52파일의 정적 경계와 KOF 두 컨테이너의 selector 후보를 더 좁혔고, 원본 새 부팅 2회에서 로컬 메뉴·MC17 원본 상주를 확인했다. 전체 소비·번역 분모는 계속 미확정이다.
+이전 개발용 PoC의 37글리프·5문구 적재, 실제 3문구 표시·선택·게임 메뉴 복귀는 [PoC 인계](session-handoff-2026-11-20-browser-hangul.md)와 [독립 화면 검토](../work/browser-hangul-20261120-144137/integration/runtime-review/review.json)에 보존했다. 이번 초안 단계의 새 ISO 빌드·PCSX2 실행은 0이다.
+
+현재 방향은 [사용자 결정](../work/scope/japanese-scope-2026-11-17/decision.json)의 **일본어 중심·영어 원문 보존**이다.
+[현재 목록](translation-targets.md)과 [현재 인계](session-handoff-2026-11-20-browser-draft.md)가 활성 상태다.
+
+2026-11-18 조사에서는 영상 원문 2곳을 독립 판독해 부분 전사를 보완했다. OROCHI 전반은 완전 62·부분 1·미판독 0, 후반은 완전 65·부분 6·보호 기호 1이며 NESTS는 완전 99·부분 3·보호 기호 1을 유지한다. GRC 52파일의 정적 경계와 KOF 두 컨테이너의 selector 후보를 더 좁혔고, 당시 원본 새 부팅 2회에서 로컬 메뉴·MC17 원본 상주를 확인했다. 전체 소비·번역 분모는 계속 미확정이다.
 
 | 조사군 | 확인한 원문 단위 | 원문·검증 기록과 한계 |
 |---|---:|---|
@@ -26,25 +30,25 @@
 
 | 후속 조사 | 확인된 근거 | 남은 경계 |
 |---|---|---|
-| [GRC](../work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json) | 52파일·기존 backlog25·영어146블록·일본어1블록 보존; 새 일본어0 | BG278 base map/36,267슬롯 중 밖18,764; portrait78; COMMAND74/tail62; NEWPAL64/2,048색. 전체 소비52·간판7 미확정 |
+| [GRC](../work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json) | 52파일·기존 backlog25·영어146블록·일본어1블록 보존; 새 일본어0 | BG278 base map; 2026-11-19 정정: 타일 슬롯 수와 '기본 참조 밖 18,764'는 철회(89·90은 512바이트 단위를 128로 센 유령 슬롯 13,826 포함), 도달 불가능 3·미확정 1,419; portrait78; COMMAND74/tail62; NEWPAL64/2,048색. 전체 소비52·간판7 미확정 |
 | [KOF selector](../work/scope/japanese-consumer-followup-2026-11-18/kof-selectors/findings.json) | 세 scratch 후보 반증; FIRST row57의 각31초기화 슬롯 확인 | 실제47/48 publisher/read·변환·언어·내부 분모 |
 | [영상 원문](../work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json) | 후속10부분 기록 중 변경2·불변8; 원본 index/PTS/RGB와 native crop 대조 | 가려진 원문·전체 시간 범위·실제 영상 소비 |
 | [한글 공급·예산](../work/scope/japanese-consumer-followup-2026-11-18/font-feasibility/final-v1/catalog.json) | 원본380문자열·678글리프; 272–304의33개 ○셀은 알려진 대사 사용0·원본 비공백 | 전역 여유 셀·채택 한글 요구량·실제 활성 작업집합은 null |
-| [DAT 로컬 런타임](../work/scope/japanese-consumer-followup-2026-11-18/dat-runtime/catalog.json) | 원본2부팅·13스냅샷·MC17 전체323,584바이트의3화면 상주; checked error callback은 body-only | 실제 NET_MESS choice·CLUT·편집; hide27·입력기 관측1 원인 |
+| [2026-11-18 DAT 로컬 런타임](../work/scope/japanese-consumer-followup-2026-11-18/dat-runtime/catalog.json) | 원본2부팅·13스냅샷·MC17 전체323,584바이트의3화면 상주; checked error callback은 body-only | 실제 NET_MESS choice·CLUT·편집; 당시 hide27·입력기 관측1 원인 |
 
-[글리프 예산](../work/scope/japanese-consumer-followup-2026-11-18/font-feasibility/final-v1/catalog.json)은 NEW_MESS 32×32/1,024셀, SK_PV 24×24/700배치 슬롯, MOZI16 16×16/512셀과 S_JIS 1,168맵 슬롯을 분리한다. 272–304는 알려진 380대사에서 사용0회인 원본 비공백 ○셀 33개이며 보호·공유 소비자 검증 전에는 여유 공간이 아니다. 전역 재할당 수·채택된 한글 요구량·실제 상태별 동시 작업집합은 null이다. 새 한글 글리프·매핑·번역·삽입·제품 빌드는 0이다.
+[글리프 예산](../work/scope/japanese-consumer-followup-2026-11-18/font-feasibility/final-v1/catalog.json)은 NEW_MESS 32×32/1,024셀, SK_PV 24×24/700배치 슬롯, MOZI16 16×16/512셀과 S_JIS 1,168맵 슬롯을 분리한다. 272–304는 알려진 380대사에서 사용0회인 원본 비공백 ○셀 33개이며 보호·공유 소비자 검증 전에는 여유 공간이 아니다. 전역 재할당 수·채택된 한글 요구량·실제 상태별 동시 작업집합은 null이다. 본체 대사·기술표의 새 한글 글리프·삽입은 0이다. 브라우저 개발용 글리프·문구는 위 현재 PoC를 따른다. 2026-11-19 추가: 브라우저 블롭은 아웃라인 폰트로 해독됐고(504레코드, 7,896셀) 한글은 미사용 셀 재활용·85~94구 추가·제자리 재포장 후보가 있으나 모두 미적용이다. NEW_MESS는 EE 정적 상주라 한글 상한은 고유 글리프 총수이며 이전 동시 N개 상한은 참고용이다. 간판 7개의 정확한 원문은 모두 null이다. 2026-11-20 사용자 결정: 브라우저 메시지 493건은 번역 범위에 두고 한글은 **미사용 셀 재활용**으로 넣는다(85~94구 추가·제자리 재포장은 채택하지 않음). 후속 PoC에서 셀 명세·개발용 37글리프/5문구 삽입·로더 수용·3문구 표시·선택·복귀를 확인했다. 최종 승인 문구와 런타임 변수까지 포함한 한글 요구량·다른 소비자/flag의 안전한 재활용 증명은 미확정이다. 전체 초안의 315음절 수요는 현재 초안 인계를 따른다.
 
 [로컬 런타임 근거](../work/scope/japanese-consumer-followup-2026-11-18/dat-runtime/catalog.json)를 DAT tail 원문 2개/116위치와 별도로 기록한다. MC17 원본의 상주는 기존 main의 선택 안내이며 NET_MESS 꼬리의 소비를 증명하지 않는다. NTMESS01/0D의 평평한 choice 팔레트는 원본 코드에서 확인한 에러 callback이 body bit1만 요청하는 경로와 연결됐다. 다른 호출자·선택 bit4/8·실제 GS CLUT·출력은 미확정이므로 보이는 선택창 결함이나 전역 미사용으로 판정하지 않는다.
 
-원본 cold boot 2회·스냅샷 13개, 저장 상태 적재·메모리 개입 0회다. 첫 실행은 어댑터 미연결 안내, 두 번째는 새 DEV9 설정과 OS 소켓 차단 아래 로컬 네트워크/설정 메뉴까지 관찰했다. 온라인 접속·정상 플레이의 검증은 아니다. 두 감독·에뮬레이터를 모두 종료했다. 포커스 표본 33,483회 중 PCSX2 침범 0회, 입력 직전 숨김·불활성 guard 26개 통과를 확인했다. hide() 실패 27회와 입력기 관측 변화 1건은 원인 미확정으로 남겨 전 실행 연속 숨김이나 입력기 불변을 통과했다고 주장하지 않는다. 후속 실행 전에 이 원인을 조사한다.
+2026-11-18 런타임 이력은 원본 cold boot 2회·스냅샷 13개, 저장 상태 적재·메모리 개입 0회다. 첫 실행은 어댑터 미연결 안내, 두 번째는 새 DEV9 설정과 OS 소켓 차단 아래 로컬 네트워크/설정 메뉴까지 관찰했다. 온라인 접속·정상 플레이의 검증은 아니다. 두 감독·에뮬레이터를 모두 종료했다. 포커스 표본 33,483회 중 PCSX2 침범 0회, 입력 직전 숨김·불활성 guard 26개 통과를 확인했다. 당시 hide() 실패 27회와 입력기 관측 변화 1건은 원인 미확정으로 보존한다. 2026-11-20의 별도 실행·숨김 후 창 관측과 남은 입력기 한계는 [현재 인계](session-handoff-2026-11-20-browser-hangul.md)를 따른다.
 
 남은 범위는 GRC 전체 소비·상태 52파일과 기존 언어/표현 후보 25파일, 그 파일들과 겹치는 간판/표식 7crop, KOF 컨테이너 2개의 실제 publisher/read·변환·내용·언어, DAT tail 58atlas의 실제 선택 상태·CLUT·편집 경계, DAT main 작은 표식 6관찰, 오프닝 표식 8관찰, TITLE 미판독 조각 1개와 영상 표본 사이 시간·소비 경로다. OROCHI 전반 부분 1·후반 부분 6·NESTS 부분 3을 유지하며 연결 issue·부재 관찰을 더해 세지 않는다. 스페인어 초대장 1참조는 실제 사용자 답변이 없는 보류 상태다. 채택할 한글 요구량·보호 셀·활성 작업집합과 삽입·정상 플레이·제품 자격도 미확정이다.
 
-[동결 체크포인트](../work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json)와 [최종 검증](../work/scope/japanese-consumer-followup-2026-11-18/integration/validation.json)에 현재 원문·출처·남은 경계를 연결한다.
+[원문 범위 동결 체크포인트](../work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json)와 [당시 최종 검증](../work/scope/japanese-consumer-followup-2026-11-18/integration/validation.json)에 원문·출처·범위의 남은 경계를 연결한다. 현재 개발용 PoC 결과·한계는 [2026-11-20 체크포인트](../work/browser-hangul-20261120-144137/integration/checkpoint.json)를 따른다.
 활성 source-index 1,776기록·11조사군은 목록의 수이며 서로 다른 측정 단위를 최종 번역량으로 합산하지 않는다.
-전체 게임 번역 분모는 null, 모든 translation은 null·product_build_input은 false다.
+전체 게임 번역 분모는 null, 원문 목록의 translation은 null·product_build_input은 false다. 별도 생성 파생물의 493개 후보는 현재 초안 인계를 따른다.
 원문 판독·정적 소비 경계·로컬 새 부팅·정상 플레이·번역·제품 자격을 구분한다.
-새 번역·한글 글리프·삽입·제품 빌드는 0이다. 일본어·영어 보호 방향과 스페인어 보류는 유지한다.
+정식 제품에 채택한 새 번역·글리프·제품 빌드는 0이다. 개발용 PoC는 위 현재 인계의 37글리프·5문구다. 일본어·영어 보호 방향과 스페인어 보류는 유지한다.
 현재 작업 기준은 [AGENTS.md](../AGENTS.md)이며 이전 현재 문서의 바이트는
 [후속 조사 전 아카이브](../work/scope/japanese-consumer-followup-2026-11-18/baseline-documents/manifest.json)에 보존한다.
 
@@ -53,7 +57,7 @@
 ## 2026-11-17까지의 이전 조사 이력
 
 아래 내용은 당시의 원문·소비·런타임 체크포인트 기록이다. 여기서 사용한 현재·다음·보류 표현은
-각 기록 당시 상태다. 활성 방향과 다음 작업은 위 2026-11-18 체크포인트를 따른다.
+각 기록 당시 상태다. 활성 방향과 다음 작업은 위 2026-11-20 인계와 체크포인트를 따른다.
 이전 서두를 포함한 정확한 파일은 [원본 문서 아카이브](../work/scope/japanese-parallel-resume-2026-11-18/baseline-documents/docs/whole-game-scope.md)에 있다.
 
 ## 영상 후보 체크포인트

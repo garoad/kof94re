@@ -4,8 +4,8 @@
   "source_profile": "config/source-profile.json",
   "objective": "일본어 원문과 소비·표시 모집단을 조사하고 영어 원문을 보존하는 범위를 확정한다.",
   "state": "in_progress",
-  "last_checkpoint": "2026-11-18-consumer-followup",
-  "last_established_result": "영상 원문 2곳을 독립 판독해 부분 전사를 보완했다. OROCHI 전반은 완전 62·부분 1·미판독 0, 후반은 완전 65·부분 6·보호 기호 1이며 NESTS는 완전 99·부분 3·보호 기호 1을 유지한다. GRC 52파일의 정적 경계와 KOF 두 컨테이너의 selector 후보를 더 좁혔고, 원본 새 부팅 2회에서 로컬 메뉴·MC17 원본 상주를 확인했다. 전체 소비·번역 분모는 계속 미확정이다.",
+  "last_checkpoint": "2026-11-20-browser493-first-draft",
+  "last_established_result": "승인된 UI 말투·일본어 마침표 수정으로493개 한국어 후보 작성/null0·독립리뷰493최신SHA연결. 5키 문구 문제 수정·재검토,31용어/문맥 질문 보존. 고유한글315/8281회·전체315윤곽/실제ELF명령생성 일치. 원문493/byte/ID/control/Roman/numeric 보존. PoC개별extent 초과146(현재CP932가정에서정의된항목),가운뎃점 U00B7 4키 별도인코딩 필요. 전체 삽입/출력/제품/배포는 미완료.",
   "current_direction": {
     "decision_record": "work/scope/japanese-scope-2026-11-17/decision.json",
     "decision_id": "kof94.direction.japanese-focused-english-excluded.2026-11-17",
@@ -300,7 +300,8 @@
         "size_bytes": 5266,
         "sha256": "d53d386e012aad7ee992098f91e79264f6d84bce34c01828fcc5c8c19986aa9b"
       },
-      "limits": "Language membership is complete for the 580 stored MESSAGE.INI records. The 493 Japanese records are a source scope, not proof of all normal-play browser states, translation control semantics or a whole-game denominator."
+      "limits": "Language membership is complete for the 580 stored MESSAGE.INI records. The 493 Japanese records are a source scope, not proof of all normal-play browser states, translation control semantics or a whole-game denominator.",
+      "development_poc_record": "work/browser-hangul-20261120-144137/integration/checkpoint.json"
     },
     {
       "id": "dat",
@@ -926,11 +927,11 @@
     "preservation": "work/scope/japanese-consumer-followup-2026-11-18/integration/final-preservation.json",
     "final": "work/scope/japanese-consumer-followup-2026-11-18/integration/validation.json"
   },
-  "new_runtime_sessions": 2,
+  "new_runtime_sessions": 4,
   "new_translations": 0,
   "new_product_builds": 0,
-  "next_action": "추가 PCSX2 실행 전에 hide() 실패 27회와 입력기 관측 변화 1건의 원인을 새 격리 도우미에서 확인한다. 병렬로 GRC 동적 소비·간판 7개, KOF47/48의 실제 publisher/read, 경로별 한글 요구량·보호 셀·활성 작업집합을 조사한다.",
-  "claim_limit": "Two reviewed partial-source deltas and bounded static/local runtime evidence only. No whole-game denominator, full video/consumer closure, continuous hiding/input-source invariance, online play, adopted translation, new glyphs, reinsertion, product build or release eligibility.",
+  "next_action": "전체 후보의315한글+비CP932가운뎃점1개를 포함하는 인코딩·기존셀 공급과consumer/flag 안전성을 구체화하고 문자열 배치/직렬화·창별 레이아웃·실제 출력 검증을 진행. 구점용어/31문맥질문·전체문구 인간검토와 최종글꼴/레이아웃 판단 연결. 후보를 자동으로 의미축약하거나 기호치환하지 않음. 커밋·정식제품 채택 없음.",
+  "claim_limit": "493 first-draft candidates and independent review, source/protected-token checks, complete candidate Hangul repertoire315 and static glyph geometry/byte-fit. Existing PoC is limited to37residentglyphs/5residentstrings/3visibleunits with choice/return. No full493 insertion/rendering, distribution-safe unused cells, final wording/font/layout approval, whole-game denominator or normal-play/release certification.",
   "source_population_investigations": [
     {
       "scope_id": "grc",
@@ -1380,7 +1381,85 @@
       "candidate_original_nonempty_cells": 33,
       "globally_free_slots": null,
       "adopted_Hangul_demand": null,
-      "actual_active_working_sets": null
+      "actual_active_working_sets": null,
+      "update_2026_11_19": {
+        "evidence": "work/scope/japanese-next-2026-11-19/font-consumers/findings.json",
+        "NEW_MESS_consumers": "21곳=17개 함수. 대사 글리프를 그리는 곳은 0x211390(함수 0x2110c0) 1곳. 나머지 20곳은 0x82F440 슬롯을 다른 용도로 사용. +0x120000을 쓰는 4곳은 아틀라스 밖 BG 영역을 읽는 것으로 보이는 추론.",
+        "NEW_MESS_bound_semantics": "EE 쪽은 정적(대사 장면 동안 1,024셀 전체 상주), GS 쪽은 동적. 따라서 한글 총량 상한은 동시 글자 수가 아니라 고유 글리프 총수(1,024셀 − 보호셀). 이전 동시 N개 상한(N=1:85 등)은 이 경로에서 의미가 약해졌고 폐기 대신 참고용으로만 남긴다.",
+        "SK_PV": "목록을 열 때마다 7쪽 전체를 GS에 올리는 정적 상주. 상한은 26개 스트림 고유 ID 합집합. 동시 스트림 수는 null.",
+        "MOZI16_correction": "호출자의 1회 그리기는 이름 8 + 숫자 2 = 10셀. 이전 보고의 18은 가정이었으므로 정정. GS 업로드 방식은 미확정. 0x36e644의 0x0FFF 비교와 S_JIS 표(0xFFFF 888개, 0x0FFF 0개)가 맞지 않아 'FFFF 건너뜀'은 미확인.",
+        "dialogue_box_maxima": {
+          "victory": {
+            "lines": 2,
+            "per_line": 17,
+            "positions_per_page": 31
+          },
+          "ending": {
+            "lines": 3,
+            "per_line": 16,
+            "positions_per_page": 45
+          },
+          "story": {
+            "lines": 3,
+            "per_line": 16,
+            "positions_per_page": 41
+          },
+          "invitation": {
+            "lines": 3,
+            "per_line": 16,
+            "positions_per_page": 22
+          },
+          "basis": "자료 확인, 글리프+공백 위치 기준. 코드상 줄 수·글자 수 한계 비교 명령은 못 찾음(null)."
+        },
+        "remaining_null": [
+          "다른 화면의 NEW_MESS 출력 경로 전수",
+          "0x211c20/0x212470이 읽는 자료",
+          "SK_PV 동시 스트림 수",
+          "MOZI16 업로드 방식",
+          "0x20e300/0x210f44 용도",
+          "경로별 한글 요구량"
+        ],
+        "claim_limit": "부분 완료. verify.py 96개 검사는 명령어 워드·입력 해시·통계 재계산이며 소비 경로 전체를 증명하지 않는다."
+      }
+    },
+    "browser_font_blob_2026_11_19": {
+      "evidence": "work/scope/japanese-next-2026-11-19/browser-blob/findings.json",
+      "format": "NF25_CD.ELF 내장 블롭(VA 0x324070). 비트맵이 아닌 아웃라인(선·3차 베지어, 좌표 0..255), 압축 없음. 84구×6레코드×0x22바이트, 7,896셀 전부 파싱·재인코딩 비트 동일, 게임 루틴 0x2250d0 에뮬레이션 일치.",
+      "lookup": "SJIS 2바이트 → 0x107c98 → 94×94 인덱스 → 레코드. 85~94구 주소 지정은 이미 가능.",
+      "message_usage": "493건: 고유 2바이트 412, 1바이트 44, 고유 셀 455. 2바이트는 1~5구·16~47구만 사용, 48구 이상 0.",
+      "Hangul_insertion_options": {
+        "reuse_unused_cells": "추정. 48~84구 레벨2 한자 3,478칸(비어 있지 않은 3,390)과 빈 레코드 746개. 코드 변경 없음.",
+        "add_rows_85_94": "추정. 최대 +940칸, 헤더 재포장 필요, 블롭 뒤 데이터가 막혀 제자리 확장 불가.",
+        "repack_in_place": "KS X 1001 2,350자 탐침이 867,416바이트로 원본 1,434,984바이트 안에 들어가고 한계 위반 0.",
+        "lookup_change": "null. SJIS 판별 함수 4개 패치 필요, .text 여유 공간 없음."
+      },
+      "capacity": "인덱스 공간 8,836칸이라 현대 한글 11,172자 전체는 불가. 필요량은 번역이 없어 null.",
+      "remaining_null": [
+        "최종 래스터라이저 화면 픽셀",
+        "곡선 피연산자 128조합 중 9조합 데이터 검증 불가",
+        "웹 페이지 렌더링 사용 여부",
+        "변경 ELF의 로더 수용·체크섬",
+        "블롭 이동 시 확장 세그먼트 수용"
+      ],
+      "user_decision_2026_11_20": {
+        "scope": "브라우저 메시지 493건을 번역 범위에 둔다.",
+        "insertion_method": "미사용 셀 재활용(48~84구 레벨2 한자 칸과 빈 레코드). 85~94구 추가와 제자리 재포장은 채택하지 않는다.",
+        "status": "결정만 기록. 재활용 셀 목록·한글 필요량·글리프 산출물·삽입은 모두 0/null.",
+        "open_checks": [
+          "재활용 대상 칸이 다른 소비자(웹 렌더링 등)에서 쓰이지 않는지",
+          "변경 ELF의 로더 수용·체크섬",
+          "SJIS 2바이트 48구 이상 코드를 번역문이 내보낼 수 있는 경로(조회 변환 변경 여부)"
+        ],
+        "user_statement": "1번은 미사용셀 재활용쪽으로, 4번도 결과반영하고 커밋은 패스"
+      },
+      "claim_limit": "렌더 대조와 한글 탐침은 이 Mac의 로컬 폰트에 의존(없으면 verify.py가 건너뜀). 한글 글리프 산출물 0, 실기 동작 미확인."
+    },
+    "signage_2026_11_19": {
+      "evidence": "work/scope/japanese-next-2026-11-19/signage/findings.json",
+      "exact_text_confirmed": 0,
+      "summary": "7 crop 모두 정확한 원문 null. BG81 map2 네온 후보 通/行/止/め(1·4번 불확실, ゆ 배제 못 함), 안내판 후보 上石神井/五反田은 채택하지 않음. BG80 map3·map8은 한자만이라 중·일 구분 불가. BG81 map1·map3, BG88 map52·map43은 판독 불가 또는 글자 없음.",
+      "stage_mapping": "BG80=BG01.GRC, BG81=BG02.GRC, BG88=BG09.GRC. 선택은 가변 바이트 0x54CEF8이라 실제 스테이지·레이어는 정적으로 미확정.",
+      "claim_limit": "verify.py 89개 검사는 동일성·재렌더·bit4 개수만 확인. 글자 판독은 기계 검증이 아님. 번역 분모에 넣지 않음."
     },
     "GRC_source_boundaries": {
       "stored_source_bytes": 3692158,
@@ -1388,8 +1467,22 @@
       "BG_files": 12,
       "BG_header_selected_maps": 278,
       "BG_base_map_sheets_reviewed": 14,
-      "BG_physical_tile_slots": 36267,
-      "BG_source_slots_outside_base_references": 18764,
+      "BG_physical_tile_slots": null,
+      "BG_source_slots_outside_base_references": null,
+      "BG_slot_counts_retraction_2026_11_19": {
+        "retracted": {
+          "BG_physical_tile_slots": 36267,
+          "BG_source_slots_outside_base_references": 18764
+        },
+        "reason": "BG0C/BG0D(파일 89·90)는 타일이 512바이트인데 128바이트로 세어 유령 슬롯 13,826개가 포함됐다.",
+        "reclassification": {
+          "reachable": 21507,
+          "undetermined": 1419,
+          "unreachable": 3
+        },
+        "evidence": "work/scope/japanese-next-2026-11-19/grc-bit4/findings.json",
+        "claim_limit": "도달 불가능 3은 BG09 공백 슬롯이며 분석한 생산자 기준이다. 전체 프로그램 증명이 아니다. 미확정 1,419와 BG88 912개는 여유 공간이 아니다."
+      },
       "portrait_pages_reviewed": 78,
       "COMMAND_physical_records": 74,
       "COMMAND_original_duration_pairs": 5171,
@@ -1444,5 +1537,118 @@
       }
     }
   ],
-  "runtime_observation_limits": "원본 cold boot 2회·스냅샷 13개, 저장 상태 적재·메모리 개입 0회다. 첫 실행은 어댑터 미연결 안내, 두 번째는 새 DEV9 설정과 OS 소켓 차단 아래 로컬 네트워크/설정 메뉴까지 관찰했다. 온라인 접속·정상 플레이의 검증은 아니다. 두 감독·에뮬레이터를 모두 종료했다. 포커스 표본 33,483회 중 PCSX2 침범 0회, 입력 직전 숨김·불활성 guard 26개 통과를 확인했다. hide() 실패 27회와 입력기 관측 변화 1건은 원인 미확정으로 남겨 전 실행 연속 숨김이나 입력기 불변을 통과했다고 주장하지 않는다. 후속 실행 전에 이 원인을 조사한다."
+  "runtime_observation_limits": "원본 cold boot 2회·스냅샷 13개, 저장 상태 적재·메모리 개입 0회다. 첫 실행은 어댑터 미연결 안내, 두 번째는 새 DEV9 설정과 OS 소켓 차단 아래 로컬 네트워크/설정 메뉴까지 관찰했다. 온라인 접속·정상 플레이의 검증은 아니다. 두 감독·에뮬레이터를 모두 종료했다. 포커스 표본 33,483회 중 PCSX2 침범 0회, 입력 직전 숨김·불활성 guard 26개 통과를 확인했다. hide() 실패 27회와 입력기 관측 변화 1건은 원인 미확정으로 남겨 전 실행 연속 숨김이나 입력기 불변을 통과했다고 주장하지 않는다. 후속 실행 전에 이 원인을 조사한다. [2026-11-19 갱신] hide() false 반환은 창 노출을 뜻하지 않음이 새 도우미 6건 관측으로 확인됐다(과거 27회는 isHidden 미기록으로 사후 증명 불가). 새 부팅 1회(478초)에서 PINE 읽기 전용 폴링으로 TITLE~승리 대사까지 도달했고 KOF 요청 변수 index/destination/callback/gate는 한 번도 게시되지 않았다. 해당 경로 한정이며 KOF 미사용의 증거가 아니다. 입력기 ABC→Korean 변화는 1건 더 관측됐고 포그라운드는 Chrome이었으며 원인은 미확정이다. 상세: docs/session-handoff-2026-11-19-static-and-runtime.md",
+  "previous_browser_checkpoint_status": {
+    "path": "work/browser-hangul-20261120-144137/baseline/scope-status.json",
+    "sha256": "054f47c155c5c86886b5f737ea96ffdf389e75df88666bdaa8dc46bd9fcdd47e"
+  },
+  "new_runtime_sessions_basis": "Previous 2026-11-20 PoC phase only: original1 + development3 cold boots; subsequent493draft phase performed0new runs/builds/images.",
+  "new_development_poc_iso_builds": 3,
+  "new_development_poc_translation_candidates": 5,
+  "new_translations_basis": "new_translations=0 counts adopted product translations; 5 development PoC candidates are separately counted",
+  "new_product_builds_basis": "new_product_builds=0 counts adopted cumulative product builds; 3 local non-release PoC images are separately counted",
+  "current_development_artifact": {
+    "path": "work/browser-hangul-20261120-144137/build/normal-v3/browser-poc.iso",
+    "size_bytes": 2719744000,
+    "sha256": "4da36f8586b051ab2c848a79323483eeaa2c60f4313ac7df750ed126b007611c",
+    "changed_bytes": 4420,
+    "build_report": "work/browser-hangul-20261120-144137/build/normal-v3/build-report.json",
+    "input_policy": "development-poc-only",
+    "release_eligible": false
+  },
+  "browser_hangul_poc": {
+    "checkpoint": "work/browser-hangul-20261120-144137/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-20-browser-hangul.md",
+    "selected_development_unit_ids": [
+      "kof94.ui.netfront.message-777",
+      "kof94.ui.netfront.message-778",
+      "kof94.ui.netfront.message-5600",
+      "kof94.ui.netfront.message-5700",
+      "kof94.ui.netfront.message-5701"
+    ],
+    "observed_unit_keys": [
+      5600,
+      5700,
+      5701
+    ],
+    "unobserved_selected_unit_keys": [
+      777,
+      778
+    ],
+    "generated_and_loaded_Hangul": 37,
+    "visually_observed_unique_Hangul": 10,
+    "reader_and_INI_static_validation": "passed",
+    "visibility_selection_return": "passed for declared3unit PoC",
+    "normal_route": "MAIN MENU > NETWORK MATCH > NETWORK MENU third MMBB Browser > NF25 > missing-file Abort > SLPS NETWORK MENU",
+    "outline_issue": "runtime/outline-issue.json; fixed87closingedges and verified v3",
+    "code_candidate_cells": 4115,
+    "distribution_safe_unused_cells": null,
+    "whole_493_Hangul_demand": 315,
+    "full_493_draft": "work/browser-draft-20261120-160706/translations.json",
+    "human_sample_evaluation": "accepted with fullstop correction; later decision recorded separately",
+    "sample_evaluation_request": "work/browser-hangul-20261120-144137/integration/sample-evaluation-request.json",
+    "distribution_eligible": false,
+    "human_evaluation_decision": "work/browser-draft-20261120-160706/inputs/human-decision.json",
+    "demand_basis": "subsequent493candidate texts only; final approved/runtime-variable demand remains unconfirmed"
+  },
+  "runtime_observation_2026_11_20": {
+    "path": "work/browser-hangul-20261120-144137/runtime/summary.json",
+    "cold_boots": 4,
+    "captures": 28,
+    "focus_samples": 41755,
+    "focus_violations": 0,
+    "PID_input_batches": 73,
+    "guard_all_hidden_inactive": true,
+    "savestate_loads": 0,
+    "memory_interventions": 0,
+    "all_processes_terminated": true,
+    "hide_return_false": 20,
+    "post_hide_on_screen_windows": 0,
+    "input_source_changes_observed_in_batches": 1,
+    "continuous_input_source_invariance_proved": false,
+    "activation_or_input_source_selection_API_calls": false
+  },
+  "dialogue_budget_2026_11_20": {
+    "path": "work/browser-hangul-20261120-144137/dialogue-budget/demand.json",
+    "source_units": 378,
+    "EE_static_slots": 1024,
+    "known_protection_current": 712,
+    "conditional_minimum_protection_after_complete_Japanese_replacement": 78,
+    "conditional_candidate_ceiling": 946,
+    "confirmed_available_cells": 0,
+    "full_Korean_demand": null,
+    "translation_skeleton_units": 378
+  },
+  "browser_first_draft": {
+    "checkpoint": "work/browser-draft-20261120-160706/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-20-browser-draft.md",
+    "table": "work/browser-draft-20261120-160706/browser-draft.csv",
+    "source_units": 493,
+    "drafted_candidates": 493,
+    "untranslated_null": 0,
+    "independently_reviewed": 493,
+    "candidate_Hangul_unique": 315,
+    "candidate_Hangul_occurrences": 8281,
+    "context_or_term_question_units": 31,
+    "known_original_extent_overflows": 146,
+    "non_CP932_U00B7_keys": [
+      521,
+      5120,
+      5121,
+      5122
+    ],
+    "new_ISO_builds": 0,
+    "new_PCSX2_runs": 0,
+    "product_build_input": false,
+    "distribution_eligible": false,
+    "explicit_316_custom_code_hypothesis": {
+      "Hangul": 315,
+      "non_CP932_U00B7": 1,
+      "symbol_occurrences": 7,
+      "encoded_total_bytes": 23879,
+      "original_extent_overflows": 147,
+      "mapping_adopted": false,
+      "evidence": "work/browser-draft-20261120-160706/codec-symbol-review/findings.json"
+    }
+  }
 }
