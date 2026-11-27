@@ -2,15 +2,15 @@
   "schema_version": 4,
   "record_id": "whole-game-text-scope",
   "source_profile": "config/source-profile.json",
-  "objective": "일본어 원문과 소비·표시 모집단을 조사하고 영어 원문을 보존하는 범위를 확정한다.",
+  "objective": "온라인·영상을 제외한 오프라인 텍스트·이미지의 일본어 원문과 소비 경계를 확정하고 한글화한다. 영어와 Roman 이름은 보존한다.",
   "state": "in_progress",
-  "last_checkpoint": "2026-11-20-browser493-first-draft",
-  "last_established_result": "승인된 UI 말투·일본어 마침표 수정으로493개 한국어 후보 작성/null0·독립리뷰493최신SHA연결. 5키 문구 문제 수정·재검토,31용어/문맥 질문 보존. 고유한글315/8281회·전체315윤곽/실제ELF명령생성 일치. 원문493/byte/ID/control/Roman/numeric 보존. PoC개별extent 초과146(현재CP932가정에서정의된항목),가운뎃점 U00B7 4키 별도인코딩 필요. 전체 삽입/출력/제품/배포는 미완료.",
+  "last_checkpoint": "2026-11-27-neogeo-font-runtime-readability-open",
+  "last_established_result": "네오지오BG09/16픽셀 한글42음절 출력·두페이지/FFFE/원문복원 확인. GS41/42·안미확정·원시5실패 보존, 일부받침 가독성미합격. 후보2ISO/5실행 모두종료·포커스침범0. 전체분모/H/loader/제품 미완료.",
   "current_direction": {
-    "decision_record": "work/scope/japanese-scope-2026-11-17/decision.json",
-    "decision_id": "kof94.direction.japanese-focused-english-excluded.2026-11-17",
-    "user_statement": "일본어 위주의 번역으로 전환하고 영어는 번역대상에서 제외하자 범위 확정하도록 조사 계속해",
-    "current_application_record": "work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json"
+    "decision_record": "config/localization-scope.json",
+    "decision_id": "kof94.direction.offline-text-image-video-excluded.2026-11-26",
+    "user_statement": "일단 텍스트와 이미지만 대상으로하자",
+    "current_application_record": "work/text-image-scope-20261126-132119/checkpoint.json"
   },
   "evidence_baseline": {
     "checkpoint": {
@@ -505,50 +505,58 @@
     }
   ],
   "population": {
-    "unit": "final whole-game Japanese translation units",
+    "unit": "final in-scope offline text/image Japanese translation units",
     "value": null,
     "status": "unresolved",
     "whole_game_translation_unit_denominator": null,
-    "aggregation_policy": "References, fields, messages, physical graphics blocks and video pages are distinct measurements. No cross-cohort total, OCR-derived unit denominator or runtime completeness claim."
+    "aggregation_policy": "Distinct references/fields/graphics blocks; exclude stored-video records and do not sum heterogeneous units as final workload"
   },
   "unresolved_populations": [
     {
       "population_id": "dat-source-marks",
       "unit": "unresolved source observations",
-      "value": 6,
+      "value": 4,
       "catalog": {
-        "path": "work/scope/japanese-parallel-resume-2026-11-18/dat-catalog/catalog.json",
-        "size_bytes": 2970548,
-        "sha256": "d6e37d702dccde3737005dd076e2d2ce4e66cbd08a8ce3f14c87652db096b545"
+        "path": "work/scope-batches-20261126-103028/marks-batch01/catalog.json",
+        "size_bytes": 56204,
+        "sha256": "1aaa15f698219fc8cc11b2ad0762465889af7fae143fdc5d48a6df37c7d08be7"
       },
       "member_key": "unresolved_observations",
-      "next_action": "Identify CHAR prefixes, festival signs and temple plaque from original pixels/consumers."
-    },
-    {
-      "population_id": "opening-source-marks",
-      "unit": "unresolved source observations",
-      "value": 8,
-      "catalog": {
-        "path": "work/scope/japanese-parallel-resume-2026-11-18/opening-final/catalog.json",
-        "size_bytes": 32638,
-        "sha256": "4d181b21e01388db011164a3caa8afad13500493e3c9f844db3ac95d0016126f"
+      "next_action": "더 큰 원본 대응 자료 또는 실제 소비 경계로 축제3·사원1을 판별한다. CHAR2의 판독과 소비 귀속은 분리한다.",
+      "previous_batch_observation": {
+        "population_id": "dat-source-marks",
+        "unit": "unresolved source observations",
+        "value": 6,
+        "catalog": {
+          "path": "work/scope/japanese-parallel-resume-2026-11-18/dat-catalog/catalog.json",
+          "size_bytes": 2970548,
+          "sha256": "d6e37d702dccde3737005dd076e2d2ce4e66cbd08a8ce3f14c87652db096b545"
+        },
+        "member_key": "unresolved_observations",
+        "next_action": "Identify CHAR prefixes, festival signs and temple plaque from original pixels/consumers."
       },
-      "member_key": "unresolved_observations",
-      "next_action": "Resolve each video’s plaque, held invitation, clipped hat mark and jacket linework separately."
+      "previous_full_source_unresolved": 6,
+      "resolved_source_readings": 2,
+      "reading_resolved_but_consumer_pending": 2,
+      "active_member_ids": [
+        "kof94.graphics-japanese.unresolved.scene-signage.festival-storage-variant-a",
+        "kof94.graphics-japanese.unresolved.scene-signage.festival-storage-variant-b",
+        "kof94.graphics-japanese.unresolved.scene-signage.festival-storage-variant-c",
+        "kof94.graphics-japanese.unresolved.scene-signage.temple-plaque"
+      ]
     },
     {
       "population_id": "grc-content-consumer",
       "unit": "GRC physical files with incomplete consumer/state coverage",
       "value": 52,
       "catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json",
-        "size_bytes": 1653135,
-        "sha256": "e6d5f775f3fae4e96f7276210bd0a70b73c14d47c74c25cb28f6c162217dcc91"
+        "path": "work/scope-followup-20261127-083636/grc-selectors/catalog.json",
+        "size_bytes": 349949,
+        "sha256": "895177d2499a676c19f4411bf21ea70a4a94a6895f72ca20a42f4a3189342cd2"
       },
       "member_key": "source_items",
-      "recorded_source_observation_language_or_interpretation_unresolved_files": 25,
-      "observation_count_limit": "25 counts unresolved recorded source observations/candidates. False flags do not establish full-file language/layout closure.",
-      "next_action": "Resolve native candidate wording/language and dynamic BG/palette/font-bank/tail/strip consumers.",
+      "observation_count_limit": "Historical25 flags are not a current unread-file count. Current six native source candidates overlap the GRC52 file population; no additional translation-unit denominator.",
+      "next_action": "오프라인 selector/consumer 미귀속32와 전체state52를 별도로 조사한다. 실제BG캐시는0x82f418/410이며 이번TEAM PLAY는classic raw stage경로다.",
       "baseline_record_catalog": {
         "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
         "size_bytes": 2006538,
@@ -559,23 +567,120 @@
         "size_bytes": 2607,
         "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
       },
-      "native_source_candidates_still_unresolved": 7,
-      "candidate_overlap_rule": "Seven crops overlap existing files/flags; no new Japanese units or disjoint backlog."
+      "native_source_candidates_still_unresolved": 6,
+      "candidate_overlap_rule": "Original seven crops overlap existing files/flags; six remain unread and one bounded ROI is nontext. They are not new files or translation units.",
+      "previous_batch_observation": {
+        "population_id": "grc-content-consumer",
+        "unit": "GRC physical files with incomplete consumer/state coverage",
+        "value": 52,
+        "catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json",
+          "size_bytes": 1653135,
+          "sha256": "e6d5f775f3fae4e96f7276210bd0a70b73c14d47c74c25cb28f6c162217dcc91"
+        },
+        "member_key": "source_items",
+        "recorded_source_observation_language_or_interpretation_unresolved_files": 25,
+        "observation_count_limit": "25 counts unresolved recorded source observations/candidates. False flags do not establish full-file language/layout closure.",
+        "next_action": "Resolve native candidate wording/language and dynamic BG/palette/font-bank/tail/strip consumers.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "consumer_followup_validation": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/validation.json",
+          "size_bytes": 2607,
+          "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
+        },
+        "native_source_candidates_still_unresolved": 7,
+        "candidate_overlap_rule": "Seven crops overlap existing files/flags; no new Japanese units or disjoint backlog."
+      },
+      "scope_assignment": {
+        "shared": 5,
+        "unresolved": 32,
+        "offline": 15
+      },
+      "full_consumer_state_closed_files": 0,
+      "native_bounded_nontext_exclusions": 1,
+      "historical_source_flag_count": 25,
+      "historical_source_flags_are_not_current_unread_file_count": true,
+      "historical_recorded_source_observation_flag_files": 25,
+      "previous_selector_followup_observation": {
+        "population_id": "grc-content-consumer",
+        "unit": "GRC physical files with incomplete consumer/state coverage",
+        "value": 52,
+        "catalog": {
+          "path": "work/scope-batches-20261126-103028/consumers-batch01/catalog.json",
+          "size_bytes": 308705,
+          "sha256": "dfcb736323febf7a54c5ab759573f1fd0c88a4b47fa9d26156be50576b479e33"
+        },
+        "member_key": "source_items",
+        "observation_count_limit": "Historical25 flags are not a current unread-file count. Current six native source candidates overlap the GRC52 file population; no additional translation-unit denominator.",
+        "next_action": "오프라인 selector/consumer 미귀속35와 전체 state coverage52를 별도로 조사한다. HATUDOU372 및 TGS selector 예외를 유지한다.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "consumer_followup_validation": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/validation.json",
+          "size_bytes": 2607,
+          "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
+        },
+        "native_source_candidates_still_unresolved": 6,
+        "candidate_overlap_rule": "Original seven crops overlap existing files/flags; six remain unread and one bounded ROI is nontext. They are not new files or translation units.",
+        "previous_batch_observation": {
+          "population_id": "grc-content-consumer",
+          "unit": "GRC physical files with incomplete consumer/state coverage",
+          "value": 52,
+          "catalog": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json",
+            "size_bytes": 1653135,
+            "sha256": "e6d5f775f3fae4e96f7276210bd0a70b73c14d47c74c25cb28f6c162217dcc91"
+          },
+          "member_key": "source_items",
+          "recorded_source_observation_language_or_interpretation_unresolved_files": 25,
+          "observation_count_limit": "25 counts unresolved recorded source observations/candidates. False flags do not establish full-file language/layout closure.",
+          "next_action": "Resolve native candidate wording/language and dynamic BG/palette/font-bank/tail/strip consumers.",
+          "baseline_record_catalog": {
+            "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+            "size_bytes": 2006538,
+            "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+          },
+          "consumer_followup_validation": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/validation.json",
+            "size_bytes": 2607,
+            "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
+          },
+          "native_source_candidates_still_unresolved": 7,
+          "candidate_overlap_rule": "Seven crops overlap existing files/flags; no new Japanese units or disjoint backlog."
+        },
+        "scope_assignment": {
+          "offline": 12,
+          "shared": 5,
+          "unresolved": 35
+        },
+        "full_consumer_state_closed_files": 0,
+        "native_bounded_nontext_exclusions": 1,
+        "historical_source_flag_count": 25,
+        "historical_source_flags_are_not_current_unread_file_count": true,
+        "historical_recorded_source_observation_flag_files": 25
+      }
     },
     {
       "population_id": "menu-source-scope-rows",
-      "unit": "historical menu source rows with incomplete consumer/state coverage",
+      "unit": "historical menu rows with incomplete full state/CLUT/lifetime coverage",
       "value": 10,
       "catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json",
-        "size_bytes": 1653135,
-        "sha256": "e6d5f775f3fae4e96f7276210bd0a70b73c14d47c74c25cb28f6c162217dcc91"
+        "path": "work/scope-batches-20261126-103028/consumers-batch01/catalog.json",
+        "size_bytes": 308705,
+        "sha256": "dfcb736323febf7a54c5ab759573f1fd0c88a4b47fa9d26156be50576b479e33"
       },
       "member_key": "menu_source_rows",
       "GRC_file_overlap": 10,
       "reviewed_protected_English_physical_blocks": 88,
       "overlap": "Every row overlaps the historical52 GRC population. These are not additional files or Japanese source units.",
-      "next_action": "Resolve native candidate wording/language and dynamic BG/palette/font-bank/tail/strip consumers.",
+      "next_action": "영어 판독/selector 귀속은 완료. 전체 상태·보호 자원 lifetime 검증은 별도이며 GRC52에 겹치는10행이다.",
       "baseline_record_catalog": {
         "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
         "size_bytes": 2006538,
@@ -586,17 +691,47 @@
         "size_bytes": 2607,
         "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
       },
-      "native_source_candidates_still_unresolved": 7,
-      "candidate_overlap_rule": "Seven crops overlap existing files/flags; no new Japanese units or disjoint backlog."
+      "previous_batch_observation": {
+        "population_id": "menu-source-scope-rows",
+        "unit": "historical menu source rows with incomplete consumer/state coverage",
+        "value": 10,
+        "catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/catalog.json",
+          "size_bytes": 1653135,
+          "sha256": "e6d5f775f3fae4e96f7276210bd0a70b73c14d47c74c25cb28f6c162217dcc91"
+        },
+        "member_key": "menu_source_rows",
+        "GRC_file_overlap": 10,
+        "reviewed_protected_English_physical_blocks": 88,
+        "overlap": "Every row overlaps the historical52 GRC population. These are not additional files or Japanese source units.",
+        "next_action": "Resolve native candidate wording/language and dynamic BG/palette/font-bank/tail/strip consumers.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "consumer_followup_validation": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/grc-consumers/validation.json",
+          "size_bytes": 2607,
+          "sha256": "c8fdeaed43eac578ac098478d2fdfe45be1fa746b9b27726d0a9832d6a6fa12b"
+        },
+        "native_source_candidates_still_unresolved": 7,
+        "candidate_overlap_rule": "Seven crops overlap existing files/flags; no new Japanese units or disjoint backlog."
+      },
+      "source_language_rows_unresolved": 0,
+      "source_language_rows_resolved": 10,
+      "offline_selector_scope_rows_unresolved": 0,
+      "historical_native_source_candidate_count": 7,
+      "historical_candidate_overlap_rule": "The old seven-candidate flag is not a current menu unread count; current GRC candidate readings are tracked separately."
     },
     {
       "population_id": "opaque-kof-dats",
       "unit": "opaque disc containers",
       "value": 2,
       "catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/kof-selectors/findings.json",
-        "size_bytes": 20806,
-        "sha256": "b7ad4396f962dab6e35b0e7df3a3fb6bd8c9c8fdfc6fccd2d30d96e5317622d6"
+        "path": "work/scope-batches-20261126-103028/containers-batch01/catalog.json",
+        "size_bytes": 14636,
+        "sha256": "ea9018ea6fbfee7ae01c071467234d771d26bdff1d43fc25ca0882da559c33c8"
       },
       "member_key": "containers",
       "size_bytes": 1259602843,
@@ -605,7 +740,7 @@
         "kof94.disc-file.048"
       ],
       "internal_entry_denominator": null,
-      "next_action": "A reachable producer publishes index47/48 (or a KOF-internal LBA) together with an actual read request and valid destination/lifetime.",
+      "next_action": "유효한 목적지·수명과 함께 KOF row47/48 또는 내부LBA를 실제 선택하는 positive publisher/read를 확인한다. FE0 high-byte 확대 가설은 반증됐다.",
       "baseline_record_catalog": {
         "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
         "size_bytes": 2006538,
@@ -615,6 +750,44 @@
         "path": "work/scope/japanese-consumer-followup-2026-11-18/kof-selectors/validation.json",
         "size_bytes": 2146,
         "sha256": "3b5a7488cde0118fd952acf15cf9a461e7bbe45cf1423957898534fc5e52aeba"
+      },
+      "previous_batch_observation": {
+        "population_id": "opaque-kof-dats",
+        "unit": "opaque disc containers",
+        "value": 2,
+        "catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/kof-selectors/findings.json",
+          "size_bytes": 20806,
+          "sha256": "b7ad4396f962dab6e35b0e7df3a3fb6bd8c9c8fdfc6fccd2d30d96e5317622d6"
+        },
+        "member_key": "containers",
+        "size_bytes": 1259602843,
+        "file_ids": [
+          "kof94.disc-file.047",
+          "kof94.disc-file.048"
+        ],
+        "internal_entry_denominator": null,
+        "next_action": "A reachable producer publishes index47/48 (or a KOF-internal LBA) together with an actual read request and valid destination/lifetime.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "consumer_followup_validation": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/kof-selectors/validation.json",
+          "size_bytes": 2146,
+          "sha256": "3b5a7488cde0118fd952acf15cf9a461e7bbe45cf1423957898534fc5e52aeba"
+        }
+      },
+      "current_followup": {
+        "path": "work/scope-followup-20261127-083636/kof-read-path/checkpoint.json",
+        "size_bytes": 2247,
+        "sha256": "78efec12d24d154b557dd2835ba450800cc2d1ce1f1fb4d0ea036e1e45daab43"
+      },
+      "classic_counterevidence": {
+        "path": "work/scope-followup-20261127-083636/kof-classic-02/checkpoint-v2.json",
+        "size_bytes": 1668,
+        "sha256": "e804e84d1c29fd88c079dd6d9e8da939d0fb53244aeeedbde9c98c743d5cdeb1"
       }
     },
     {
@@ -637,39 +810,29 @@
     },
     {
       "population_id": "title-logo-source-piece",
-      "unit": "unresolved language/full-source observation",
+      "unit": "incomplete full-source/placement observation with English language resolved",
       "value": 1,
       "catalog": {
-        "path": "work/scope/japanese-scope-2026-11-17/English-exclusions.json",
-        "size_bytes": 173702,
-        "sha256": "7774268774879dc63a02ec6a9208a066061c1bf0efbf65fc9b786527386b7027"
+        "path": "work/scope-batches-20261126-103028/marks-batch01/catalog.json",
+        "size_bytes": 56204,
+        "sha256": "1aaa15f698219fc8cc11b2ad0762465889af7fae143fdc5d48a6df37c7d08be7"
       },
       "member_key": "unresolved_observations",
-      "next_action": "Connect adjacent/common logo pieces before language/transcription adoption; preserve the existing null observation."
-    },
-    {
-      "population_id": "video-between-sample-coverage",
-      "unit": "unreviewed temporal/display population",
-      "value": null,
-      "evidence": {
-        "path": "work/scope/japanese-scope-resume-2026-11-18/video/verified-samples.json",
-        "size_bytes": 1512445,
-        "sha256": "be2755f41d8d471794293764a05d0247c31520a6fda435e0b2b6af5b68057831"
+      "next_action": "영어 원문보존을 유지하며 조각의 실제 placement와 완전 원문은 별도 미확정으로 남긴다.",
+      "previous_batch_observation": {
+        "population_id": "title-logo-source-piece",
+        "unit": "unresolved language/full-source observation",
+        "value": 1,
+        "catalog": {
+          "path": "work/scope/japanese-scope-2026-11-17/English-exclusions.json",
+          "size_bytes": 173702,
+          "sha256": "7774268774879dc63a02ec6a9208a066061c1bf0efbf65fc9b786527386b7027"
+        },
+        "member_key": "unresolved_observations",
+        "next_action": "Connect adjacent/common logo pieces before language/transcription adoption; preserve the existing null observation."
       },
-      "verified_cached_samples": 1472,
-      "decoded_frame_records": 44070,
-      "next_action": "Use source-asset or unobscured caption evidence for partial text; static filename paths do not establish runtime movie consumption.",
-      "baseline_record_catalog": {
-        "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
-        "size_bytes": 2006538,
-        "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
-      },
-      "source_followup_catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
-        "size_bytes": 84761,
-        "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
-      },
-      "full_temporal_review_complete": false
+      "language_resolved_English": true,
+      "full_source_text": null
     },
     {
       "population_id": "consumer-reinsertion-runtime-eligibility",
@@ -693,151 +856,6 @@
       }
     },
     {
-      "population_id": "orochi-first-source-reading",
-      "unit": "partial Japanese-bearing source members",
-      "value": 1,
-      "unread_null_source_members": 0,
-      "explicit_source_observation_record_sets": [],
-      "linked_issue_or_follow_up_record_sets": [
-        {
-          "source_record_key": "remaining_source_issue",
-          "record_kind": "linked-partial-source-follow-up",
-          "record_count": 1,
-          "source_catalog": {
-            "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
-            "size_bytes": 84761,
-            "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
-          },
-          "source_json_pointer": "/units/0/remaining_source_issue",
-          "source_record_container": "singleton-scalar",
-          "active": true,
-          "counts_as_active_record_set": true,
-          "counts_as_additional_source_units": false,
-          "related_unit_ids": [
-            "kof94.orochi.first.montage.iori-utterance"
-          ]
-        }
-      ],
-      "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
-      "catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/current-membership-v2/orochi-first.json",
-        "size_bytes": 42929,
-        "sha256": "6ba64216325c74944e42aa938459ad36dc8e28fa0d749ecc8b5c715dcfb0674b"
-      },
-      "next_action": "Preserve partial text; recover only unoccluded source wording/quote from discriminating evidence.",
-      "baseline_record_catalog": {
-        "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
-        "size_bytes": 2006538,
-        "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
-      },
-      "source_followup_catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
-        "size_bytes": 84761,
-        "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
-      },
-      "independent_source_review": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
-        "size_bytes": 13846,
-        "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
-        "mtime_ns": 1794985407533848850
-      },
-      "historical_linked_issue_or_follow_up_record_sets": [
-        {
-          "source_record_key": "unresolved_work",
-          "record_kind": "follow-up-work-records",
-          "record_count": 1,
-          "source_catalog": {
-            "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-first/catalog.json",
-            "size_bytes": 307453,
-            "sha256": "45198928e3b021ff3f3a32c842dee63f88d4b14614f1348b3a9589f279db4f4d"
-          },
-          "source_json_pointer": "/unresolved_work",
-          "source_record_container": "array",
-          "active": false,
-          "counts_as_active_record_set": false,
-          "counts_as_additional_source_units": false
-        }
-      ]
-    },
-    {
-      "population_id": "orochi-last-source-reading",
-      "unit": "partial Japanese-bearing source members",
-      "value": 6,
-      "unread_null_source_members": 0,
-      "explicit_source_observation_record_sets": [
-        {
-          "source_record_key": "unresolved_observations",
-          "record_kind": "explicit-source-observation-records",
-          "record_count": 0,
-          "source_catalog": {
-            "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
-            "size_bytes": 318860,
-            "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
-          },
-          "source_json_pointer": "/unresolved_observations",
-          "source_record_container": "array",
-          "active": true,
-          "counts_as_active_record_set": true,
-          "counts_as_additional_source_units": false
-        }
-      ],
-      "linked_issue_or_follow_up_record_sets": [
-        {
-          "source_record_key": "unresolved",
-          "record_kind": "issue-records",
-          "record_count": 4,
-          "source_catalog": {
-            "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
-            "size_bytes": 318860,
-            "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
-          },
-          "source_json_pointer": "/unresolved",
-          "source_record_container": "array",
-          "active": true,
-          "counts_as_active_record_set": true,
-          "counts_as_additional_source_units": false
-        }
-      ],
-      "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
-      "catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/current-membership-v2/orochi-last.json",
-        "size_bytes": 50163,
-        "sha256": "d133a4a631bc3d20ec65660d705837f97fa663f049e8bc79d135e2b44e87ce9b"
-      },
-      "next_action": "Preserve partial text; recover only unoccluded source wording/quote from discriminating evidence.",
-      "baseline_record_catalog": {
-        "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
-        "size_bytes": 2006538,
-        "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
-      },
-      "source_followup_catalog": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
-        "size_bytes": 84761,
-        "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
-      },
-      "independent_source_review": {
-        "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
-        "size_bytes": 13846,
-        "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
-        "mtime_ns": 1794985407533848850
-      }
-    },
-    {
-      "population_id": "nests-source-reading",
-      "unit": "partial Japanese-bearing source members",
-      "value": 3,
-      "unread_null_source_members": 0,
-      "explicit_source_observation_record_sets": [],
-      "linked_issue_or_follow_up_record_sets": [],
-      "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
-      "catalog": {
-        "path": "work/scope/japanese-parallel-resume-2026-11-18/nests-terminal/catalog.json",
-        "size_bytes": 764064,
-        "sha256": "13b13a0e22d7b059d19a3c65e877b6a83d47d94e894601a456847a6af633ca46"
-      },
-      "next_action": "Resolve exact remaining glyphs/endings using preserved native or selected decoded source frames."
-    },
-    {
       "population_id": "dat-tail-consumer-and-edit-constraints",
       "unit": "linked follow-up issue records for interpreted DAT tails",
       "value": 3,
@@ -851,7 +869,7 @@
       "structurally_uninterpreted_tails": 0,
       "flat_source_palette_tail_assets": 2,
       "count_relationship": "Issues can overlap the same109tails,58atlases and116block locations; they are not extra source units.",
-      "next_action": "Investigate hide failures and input-source observation before new runtime; then establish actual NET_MESS choice consumers, CLUT and masks.",
+      "next_action": "MC17 상주와 NET_MESS tail 실제 소비는 별개다. DNAS/KDDI 전체root/branchguard 및 loader뒤 공유 render 소비를 연결하기 전에는 추가 제외하지 않는다.",
       "baseline_record_catalog": {
         "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
         "size_bytes": 2006538,
@@ -867,7 +885,82 @@
         "size_bytes": 957,
         "sha256": "357d8a9b02a66694eedf0e14fd6a59bdb90eef37d1f56b68618b4ecab686b845"
       },
-      "checked_flat_palette_error_callbacks": "body-only; stored choice atlas is not yet a visible defect"
+      "checked_flat_palette_error_callbacks": "body-only; stored choice atlas is not yet a visible defect",
+      "previous_batch_observation": {
+        "population_id": "dat-tail-consumer-and-edit-constraints",
+        "unit": "linked follow-up issue records for interpreted DAT tails",
+        "value": 3,
+        "catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/dat-tails/catalog.json",
+          "size_bytes": 1254178,
+          "sha256": "653f2a7ee8cd07e47172ed2a182fb7fc6569616ac7da2443996b0925e5370d94",
+          "mtime_ns": 1794975905293482924
+        },
+        "member_key": "remaining_constraints",
+        "structurally_uninterpreted_tails": 0,
+        "flat_source_palette_tail_assets": 2,
+        "count_relationship": "Issues can overlap the same109tails,58atlases and116block locations; they are not extra source units.",
+        "next_action": "Investigate hide failures and input-source observation before new runtime; then establish actual NET_MESS choice consumers, CLUT and masks.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "consumer_followup_catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/dat-runtime/catalog.json",
+          "size_bytes": 14350,
+          "sha256": "f6157235f78fd44c18b1615c6315704e92c315714c601a453fd8d297e8479ca1"
+        },
+        "consumer_followup_validation": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/dat-runtime/validation.json",
+          "size_bytes": 957,
+          "sha256": "357d8a9b02a66694eedf0e14fd6a59bdb90eef37d1f56b68618b4ecab686b845"
+        },
+        "checked_flat_palette_error_callbacks": "body-only; stored choice atlas is not yet a visible defect"
+      },
+      "consumer_scope_batch": {
+        "path": "work/scope-batches-20261126-103028/dat-routes-batch02/catalog.json",
+        "size_bytes": 153676,
+        "sha256": "06129a3e0eef35ddb0dfa3949005cfc437626dbfc1a3e64daa30b103aaad6431"
+      },
+      "scope_index_records_pending": 339
+    },
+    {
+      "population_id": "bg-bin-language-and-consumer-coverage",
+      "unit": "BG_BIN physical files with incomplete full language/palette/consumer coverage",
+      "value": 30,
+      "inventory": {
+        "path": "work/scope-followup-20261127-083636/integration/bg-bin-storage-population.json",
+        "size_bytes": 4519,
+        "sha256": "21479f0e16a44f6ed213b5bd486fcba4abdbb22eba11dafa41ff5efa4f195710"
+      },
+      "Japanese_translation_units": null,
+      "next_action": "Han language/exact microtext, palette1, polygon/UV and mode/variant visibility",
+      "count_relationship": "Storage files, not extra source-index records. No addition to retained1043 or Japanese translation denominator.",
+      "previous_observation": {
+        "population_id": "bg-bin-language-and-consumer-coverage",
+        "unit": "physical raw-stage BG_BIN files with incomplete language/pixel coverage",
+        "value": 30,
+        "inventory": {
+          "path": "work/scope-followup-20261127-083636/integration/bg-bin-storage-population.json",
+          "size_bytes": 4519,
+          "sha256": "21479f0e16a44f6ed213b5bd486fcba4abdbb22eba11dafa41ff5efa4f195710"
+        },
+        "Japanese_translation_units": null,
+        "next_action": "PAOPAO1의 source→raw-bank→record relocation 연결을 기준으로 30파일의 픽셀/표식 모집단과 실제 소비를 판별한다.",
+        "count_relationship": "Storage files, not extra source-index records. No addition to retained1043 or Japanese translation denominator."
+      },
+      "catalog": {
+        "path": "work/remaining-find-20261127-091144/bg-bin/catalog-v2.json",
+        "size_bytes": 4542815,
+        "sha256": "fedef50b8ccb9424b8198754f7368f14af0d8005ec4fcb282c96c4ffa64c12d6"
+      },
+      "visual_coverage": {
+        "path": "work/remaining-followup-20261127-02/bg-visual/coverage.json",
+        "size_bytes": 232883,
+        "sha256": "03911d99afbfc9fd1968ae579f3b526a7474f5755b98e4930b43e8739ffd62aa"
+      },
+      "confirmed_additional_Japanese_source_observations": 2
     }
   ],
   "work_policy": {
@@ -876,7 +969,8 @@
     "image_batches": "Plan <=20 attached images/session; persist after each small batch and hand off fresh before30; count images separately from bytes.",
     "PCSX2": "One operator; hidden background process, fresh folder, PID input, savestate screenshot and final focus-log verification.",
     "source_assets": "Preserve original bytes, hashes, mtimes, source evidence and helpers. Use new work/ copies.",
-    "completion": "Finite stored source populations do not close all consumers/states or whole-game translation workload."
+    "completion": "Finite stored source populations do not close all consumers/states or whole-game translation workload.",
+    "active_scope": "Follow config/localization-scope.json; online browser/NTGUI/DNAS/HTML/input QA excluded; preserve shared offline resources by consumer"
   },
   "interruption_history": [
     {
@@ -893,6 +987,15 @@
       "symptom": "Both image-heavy video sessions exceeded50 attached images; HTTP413 body-size limits are separate.",
       "recovery": "Persisted NESTS readings reused; OROCHI split into two fresh sessions; parent attaches no new images.",
       "instructions": "AGENTS.md"
+    },
+    {
+      "stage": "kof94.offline-story.original.2026-11-25",
+      "details": {
+        "path": "work/offline-story-20261125-133803/integration/stage-result.json",
+        "size_bytes": 6717,
+        "sha256": "f23b3e65a7aea9decbe53ab44e3d7a1fdd199480046c201ac5bb7c78c4a4b1fd"
+      },
+      "state": "resumed-and-evidence-sealed; core story runtime remains pending"
     }
   ],
   "historical_status_archive": {
@@ -925,13 +1028,39 @@
     "source": "work/scope/japanese-consumer-followup-2026-11-18/integration/source-validation.json",
     "documents": "work/scope/japanese-consumer-followup-2026-11-18/integration/documents-validation.json",
     "preservation": "work/scope/japanese-consumer-followup-2026-11-18/integration/final-preservation.json",
-    "final": "work/scope/japanese-consumer-followup-2026-11-18/integration/validation.json"
+    "final": "work/scope/japanese-consumer-followup-2026-11-18/integration/validation.json",
+    "browser_native_checkpoint": "work/browser-consumers-20261124-125737/integration/checkpoint.json",
+    "browser_native_runtime": "work/browser-consumers-20261124-125737/runtime-final-review/report.json",
+    "browser_offline_checkpoint": {
+      "path": "work/browser-offline-20261125-075601/integration/checkpoint.json",
+      "size_bytes": 26541,
+      "sha256": "34e445158bcd30da25d86b6f627a8115c00114aa07463a170db0d6882e3dbece"
+    },
+    "offline_scope_checkpoint": {
+      "path": "work/offline-scope-20261125-131612/integration/checkpoint.json",
+      "size_bytes": 81470,
+      "sha256": "914f72e5edd5a24d3f1829603297a3110aeab7867f42a501dffe12f3abe74a3b"
+    },
+    "offline_story": {
+      "runtime": {
+        "path": "work/offline-story-20261125-133803/runtime-review/root-final/final-02.json",
+        "size_bytes": 492400,
+        "sha256": "0a5fc7a7ffd424c5a528eacdf4911a35f9d79a71d722292bf2464ce579c6912d"
+      },
+      "skill": {
+        "path": "work/offline-story-20261125-133803/runtime-review/resume-01/skill-38-audit.json",
+        "size_bytes": 10070,
+        "sha256": "1e588ea92efbee022a15202d186939259efe5865f5625e509d7b3623a2d1c2b4"
+      },
+      "integration": "work/offline-story-20261125-133803/integration/verification-final.json",
+      "scope": "bounded original observations; full story and offline runtime remain pending"
+    }
   },
-  "new_runtime_sessions": 4,
+  "new_runtime_sessions": 5,
   "new_translations": 0,
   "new_product_builds": 0,
-  "next_action": "전체 후보의315한글+비CP932가운뎃점1개를 포함하는 인코딩·기존셀 공급과consumer/flag 안전성을 구체화하고 문자열 배치/직렬화·창별 레이아웃·실제 출력 검증을 진행. 구점용어/31문맥질문·전체문구 인간검토와 최종글꼴/레이아웃 판단 연결. 후보를 자동으로 의미축약하거나 기호치환하지 않음. 커밋·정식제품 채택 없음.",
-  "claim_limit": "493 first-draft candidates and independent review, source/protected-token checks, complete candidate Hangul repertoire315 and static glyph geometry/byte-fit. Existing PoC is limited to37residentglyphs/5residentstrings/3visibleunits with choice/return. No full493 insertion/rendering, distribution-safe unused cells, final wording/font/layout approval, whole-game denominator or normal-play/release certification.",
+  "next_action": "Resolve NeoGeo16 compound vowel/final-consonant readability and source/TTF22 pixel differences; connect adopted offline translations/H/working sets to loader/cache, while remaining KOF/GRC/DAT source investigations stay open.",
+  "claim_limit": "오프라인 텍스트·이미지 범위 유지. 원문1776/11 보존·제외733·잠정잔여1043·최종분모null. GRC boundedoffline15/shared5/미귀속32, 전체소비52미완료. DAT339·KOF2·BG_BIN30 언어/소비 미확정. 새원본부팅2/적재0/RAM쓰기0, 캡처7·포커스12798/침범0·hide실패20; PINE동시poll timeout/종료13 보존. 번역·ISO·제품0.",
   "source_population_investigations": [
     {
       "scope_id": "grc",
@@ -1542,55 +1671,11 @@
     "path": "work/browser-hangul-20261120-144137/baseline/scope-status.json",
     "sha256": "054f47c155c5c86886b5f737ea96ffdf389e75df88666bdaa8dc46bd9fcdd47e"
   },
-  "new_runtime_sessions_basis": "Previous 2026-11-20 PoC phase only: original1 + development3 cold boots; subsequent493draft phase performed0new runs/builds/images.",
-  "new_development_poc_iso_builds": 3,
-  "new_development_poc_translation_candidates": 5,
-  "new_translations_basis": "new_translations=0 counts adopted product translations; 5 development PoC candidates are separately counted",
-  "new_product_builds_basis": "new_product_builds=0 counts adopted cumulative product builds; 3 local non-release PoC images are separately counted",
-  "current_development_artifact": {
-    "path": "work/browser-hangul-20261120-144137/build/normal-v3/browser-poc.iso",
-    "size_bytes": 2719744000,
-    "sha256": "4da36f8586b051ab2c848a79323483eeaa2c60f4313ac7df750ed126b007611c",
-    "changed_bytes": 4420,
-    "build_report": "work/browser-hangul-20261120-144137/build/normal-v3/build-report.json",
-    "input_policy": "development-poc-only",
-    "release_eligible": false
-  },
-  "browser_hangul_poc": {
-    "checkpoint": "work/browser-hangul-20261120-144137/integration/checkpoint.json",
-    "handoff": "docs/session-handoff-2026-11-20-browser-hangul.md",
-    "selected_development_unit_ids": [
-      "kof94.ui.netfront.message-777",
-      "kof94.ui.netfront.message-778",
-      "kof94.ui.netfront.message-5600",
-      "kof94.ui.netfront.message-5700",
-      "kof94.ui.netfront.message-5701"
-    ],
-    "observed_unit_keys": [
-      5600,
-      5700,
-      5701
-    ],
-    "unobserved_selected_unit_keys": [
-      777,
-      778
-    ],
-    "generated_and_loaded_Hangul": 37,
-    "visually_observed_unique_Hangul": 10,
-    "reader_and_INI_static_validation": "passed",
-    "visibility_selection_return": "passed for declared3unit PoC",
-    "normal_route": "MAIN MENU > NETWORK MATCH > NETWORK MENU third MMBB Browser > NF25 > missing-file Abort > SLPS NETWORK MENU",
-    "outline_issue": "runtime/outline-issue.json; fixed87closingedges and verified v3",
-    "code_candidate_cells": 4115,
-    "distribution_safe_unused_cells": null,
-    "whole_493_Hangul_demand": 315,
-    "full_493_draft": "work/browser-draft-20261120-160706/translations.json",
-    "human_sample_evaluation": "accepted with fullstop correction; later decision recorded separately",
-    "sample_evaluation_request": "work/browser-hangul-20261120-144137/integration/sample-evaluation-request.json",
-    "distribution_eligible": false,
-    "human_evaluation_decision": "work/browser-draft-20261120-160706/inputs/human-decision.json",
-    "demand_basis": "subsequent493candidate texts only; final approved/runtime-variable demand remains unconfirmed"
-  },
+  "new_runtime_sessions_basis": "This NeoGeo font stage:4fresh boots and1same-ISO saved-state resume. Safe precondition aborts preserved separately.",
+  "new_development_poc_iso_builds": 2,
+  "new_development_poc_translation_candidates": 0,
+  "new_translations_basis": "Current source investigation; no source wording or translated text changed.",
+  "new_product_builds_basis": "Original ISO observed; no new ISO or product builds.",
   "runtime_observation_2026_11_20": {
     "path": "work/browser-hangul-20261120-144137/runtime/summary.json",
     "cold_boots": 4,
@@ -1619,36 +1704,1755 @@
     "full_Korean_demand": null,
     "translation_skeleton_units": 378
   },
-  "browser_first_draft": {
-    "checkpoint": "work/browser-draft-20261120-160706/integration/checkpoint.json",
-    "handoff": "docs/session-handoff-2026-11-20-browser-draft.md",
-    "table": "work/browser-draft-20261120-160706/browser-draft.csv",
-    "source_units": 493,
-    "drafted_candidates": 493,
-    "untranslated_null": 0,
-    "independently_reviewed": 493,
-    "candidate_Hangul_unique": 315,
-    "candidate_Hangul_occurrences": 8281,
-    "context_or_term_question_units": 31,
-    "known_original_extent_overflows": 146,
-    "non_CP932_U00B7_keys": [
-      521,
-      5120,
-      5121,
-      5122
-    ],
-    "new_ISO_builds": 0,
-    "new_PCSX2_runs": 0,
-    "product_build_input": false,
-    "distribution_eligible": false,
-    "explicit_316_custom_code_hypothesis": {
-      "Hangul": 315,
-      "non_CP932_U00B7": 1,
-      "symbol_occurrences": 7,
-      "encoded_total_bytes": 23879,
-      "original_extent_overflows": 147,
-      "mapping_adopted": false,
-      "evidence": "work/browser-draft-20261120-160706/codec-symbol-review/findings.json"
+  "previous_browser_full_insertion_baseline": {
+    "path": "work/browser-full-20261124-105140/baseline/scope-status.json",
+    "size_bytes": 83287,
+    "sha256": "4b323f1464b8489ff86ab81f5867c69fde77ed10db35ee9dc5dabdec0e649a3b"
+  },
+  "previous_browser_native_bank_baseline": {
+    "path": "work/browser-consumers-20261124-125737/baseline/scope-status.json",
+    "size_bytes": 85249,
+    "sha256": "5cfd25180a8de7ecfad658f242bfdfb72f4627fb070890257155d188b94eff9a"
+  },
+  "new_development_poc_iso_builds_basis": "New16px adapter plus glyph-only readability variant, both from immutable source; earlier general-mode ISO preserved.",
+  "reused_development_poc_translation_candidates": 0,
+  "previous_browser_offline_stage_baseline": {
+    "path": "work/browser-offline-20261125-075601/baseline/scope-status.json",
+    "size_bytes": 91645,
+    "sha256": "65808cec27430ac37fc9d64d2c110970afa201ef37ca86ff0c397a9e700a4fe8"
+  },
+  "historical_online_localization_before_exclusion": {
+    "current_development_artifact": {
+      "path": "work/browser-consumers-20261124-125737/build/native-bank-v2/browser-private-bank.iso",
+      "size_bytes": 2719744000,
+      "sha256": "a3a4b2d9df62793c9431d222c30805a296a2eaea057cb24954a50032b67a40d5",
+      "changed_bytes": 3837911,
+      "build_report": "work/browser-consumers-20261124-125737/build/native-bank-v2/build-report.json",
+      "input_policy": "development-poc-only",
+      "release_eligible": false
+    },
+    "browser_hangul_poc": {
+      "checkpoint": "work/browser-hangul-20261120-144137/integration/checkpoint.json",
+      "handoff": "docs/session-handoff-2026-11-20-browser-hangul.md",
+      "selected_development_unit_ids": [
+        "kof94.ui.netfront.message-777",
+        "kof94.ui.netfront.message-778",
+        "kof94.ui.netfront.message-5600",
+        "kof94.ui.netfront.message-5700",
+        "kof94.ui.netfront.message-5701"
+      ],
+      "observed_unit_keys": [
+        5600,
+        5700,
+        5701
+      ],
+      "unobserved_selected_unit_keys": [
+        777,
+        778
+      ],
+      "generated_and_loaded_Hangul": 37,
+      "visually_observed_unique_Hangul": 10,
+      "reader_and_INI_static_validation": "passed",
+      "visibility_selection_return": "passed for declared3unit PoC",
+      "normal_route": "MAIN MENU > NETWORK MATCH > NETWORK MENU third MMBB Browser > NF25 > missing-file Abort > SLPS NETWORK MENU",
+      "outline_issue": "runtime/outline-issue.json; fixed87closingedges and verified v3",
+      "code_candidate_cells": 4115,
+      "distribution_safe_unused_cells": null,
+      "whole_493_Hangul_demand": 315,
+      "full_493_draft": "work/browser-draft-20261120-160706/translations.json",
+      "human_sample_evaluation": "accepted with fullstop correction; later decision recorded separately",
+      "sample_evaluation_request": "work/browser-hangul-20261120-144137/integration/sample-evaluation-request.json",
+      "distribution_eligible": false,
+      "human_evaluation_decision": "work/browser-draft-20261120-160706/inputs/human-decision.json",
+      "demand_basis": "subsequent493candidate texts only; final approved/runtime-variable demand remains unconfirmed"
+    },
+    "browser_first_draft": {
+      "checkpoint": "work/browser-draft-20261120-160706/integration/checkpoint.json",
+      "handoff": "docs/session-handoff-2026-11-20-browser-draft.md",
+      "table": "work/browser-draft-20261120-160706/browser-draft.csv",
+      "source_units": 493,
+      "drafted_candidates": 493,
+      "untranslated_null": 0,
+      "independently_reviewed": 493,
+      "candidate_Hangul_unique": 315,
+      "candidate_Hangul_occurrences": 8281,
+      "context_or_term_question_units": 31,
+      "known_original_extent_overflows": 146,
+      "non_CP932_U00B7_keys": [
+        521,
+        5120,
+        5121,
+        5122
+      ],
+      "new_ISO_builds": 0,
+      "new_PCSX2_runs": 0,
+      "product_build_input": false,
+      "distribution_eligible": false,
+      "explicit_316_custom_code_hypothesis": {
+        "Hangul": 315,
+        "non_CP932_U00B7": 1,
+        "symbol_occurrences": 7,
+        "encoded_total_bytes": 23879,
+        "original_extent_overflows": 147,
+        "mapping_adopted": false,
+        "evidence": "work/browser-draft-20261120-160706/codec-symbol-review/findings.json"
+      }
+    },
+    "browser_full_insertion": {
+      "checkpoint": {
+        "path": "work/browser-offline-20261125-075601/integration/checkpoint.json",
+        "size_bytes": 26541,
+        "sha256": "34e445158bcd30da25d86b6f627a8115c00114aa07463a170db0d6882e3dbece"
+      },
+      "handoff": "docs/session-handoff-2026-11-25-browser-offline.md",
+      "artifact_build_checkpoint": {
+        "path": "work/browser-consumers-20261124-125737/build/native-bank-v2/build-report.json",
+        "size_bytes": 653701,
+        "sha256": "eb5831bc0d41d079cfab4dac443112cc88b15298810f2e48b5f38f329c3d312f"
+      },
+      "counts": {
+        "runtime_sessions": 3,
+        "fresh_boots": 3,
+        "statefile_loads": 0,
+        "data_intervention_records": 0,
+        "captures": 57,
+        "input_batches": 131,
+        "input_keycodes": 152,
+        "input_focus_samples": 4024,
+        "supervisor_focus_samples": 126761,
+        "focus_samples_total": 130785,
+        "focus_violations": 0,
+        "hide_false_returns": 16,
+        "terminated_PIDs": 6,
+        "ISO_builds": 0,
+        "new_drafts": 0,
+        "wording_changes": 0,
+        "adopted_product_translations": 0,
+        "new_source_catalog_targets": 0,
+        "product_builds": 0,
+        "distribution_patches": 0
+      },
+      "unchanged_inserted_drafts": 493,
+      "remaining": [
+        "Editable-field owner/caller and natural UI entry conditions; ku-ten input, edit, cancel, commit, redisplay and persistence not reached",
+        "All493 actual states and variable/layout QA; 50 formatted final bounds unresolved",
+        "Nonzero font-flag pixels and remaining consumers/lifetimes",
+        "15 terminology/context items and final wording/font/layout human review",
+        "Unadopted NTGUI table and NF inline/failure-HTML physical source candidates; whole-game population remains unresolved",
+        "Core dialogue/movelist/graphics/video localization, adopted product build and distributable patch"
+      ],
+      "claim_limit": "Unchanged native-bank-v2 development artifact. Normal fresh boot verified NTGUI offline configuration save, NF saved-profile load/usable redisplay and generated DNAS failure HTML under external-network denial. Separate existing boot-alias fresh runs displayed actual SAMPLE1. R2 delivery/request edge observed; source and saved-state consumer analysis explains lack of a supported menu binding without a live consumer-PC trace. No editable field, ku-ten/Hangul input QA, online success, all493-screen, all-flag, full-game, native-hardware or release claim.",
+      "native_fix": {
+        "original_4808": {
+          "character": "丿",
+          "sjis_hex": "98a6",
+          "original_stream": true
+        },
+        "private_dot": {
+          "character": "·",
+          "ku": 2,
+          "ten": 15,
+          "sjis_hex": "81ad"
+        },
+        "new_rows85_94": 0,
+        "original_blob_repacked": false,
+        "undefined_input_behavior_changed": true,
+        "heap_lower_bound": "0x1584000",
+        "heap_protection_basis": "patched libc sbrk initial break; BIOS SetupHeap(-1) ignores a0"
+      }
+    },
+    "historical_browser_full_insertion": {
+      "checkpoint": {
+        "path": "work/browser-full-20261124-105140/integration/checkpoint.json",
+        "size_bytes": 4996,
+        "sha256": "1f3e428f8f34e439f567e53d0072f33eb9aa9065e9d33d5f6d7ff2c7657e75ef"
+      },
+      "handoff": "docs/session-handoff-2026-11-24-browser-full.md",
+      "counts": {
+        "translated_draft_inserted": 493,
+        "original_numeric_keys": 580,
+        "unselected_raw_preserved": 87,
+        "RAM_table_records_including_key0": 585,
+        "Hangul_glyphs": 315,
+        "extra_symbol_glyphs": 1,
+        "protected_cells": 1841,
+        "mapping_protected_collisions": 0,
+        "individual_slot_overflows_resolved": 147,
+        "INI_payload_bytes": 28739,
+        "INI_NUL_padding_bytes": 1425,
+        "ISO_changed_bytes": 65979,
+        "technical_builds": 3,
+        "actual_runtime_sessions": 2,
+        "fresh_boots": 1,
+        "statefile_loads": 1,
+        "memory_interventions": 0,
+        "captures": 13,
+        "focus_samples": 11945,
+        "focus_violations": 0,
+        "initial_questions": 31,
+        "concerns_resolved_static": 12,
+        "remaining_questions": 19,
+        "wording_changes": 0,
+        "adopted_product_translations": 0,
+        "product_builds": 0,
+        "distribution_patches": 0
+      },
+      "remaining": [
+        "Global shared font-cell/flag/input safety and all Hangul real pixel/consumer coverage",
+        "493 complete actual state/layout/variables/play QA",
+        "19 terminology/context decisions and final full wording/font/layout review",
+        "Core dialogue/movelist/graphics/video translation and unresolved source scope",
+        "Product/distribution qualification and reproducible distributable patch"
+      ],
+      "claim_limit": "All493 draft data inserted and actual resident580key values/316glyphs verified; visible offline dialogs, fresh boot→SLPS prompt then separately recorded resume→network/main menu; no all-route, online/fullgame play or release claim",
+      "superseded_reason": "Confirmed native4808/SJIS98a6 丿→· collision; preserved historical development evidence"
+    },
+    "browser_native_font_preservation": {
+      "checkpoint": {
+        "path": "work/browser-consumers-20261124-125737/integration/checkpoint.json",
+        "size_bytes": 10520,
+        "sha256": "16206a69d17b2fe10ad1856bb3ae002dd2bc016c483b780743228b6575fe7e3b"
+      },
+      "runtime": {
+        "path": "work/browser-consumers-20261124-125737/runtime-final-review/report.json",
+        "size_bytes": 65567,
+        "sha256": "3663cf930e4ff4d2ace3bbd52b55a7dd28472e9c5381fc211716b341b6e13fb5"
+      },
+      "visual_review": {
+        "path": "work/browser-consumers-20261124-125737/runtime-image-review/sealed-result.json",
+        "size_bytes": 3340,
+        "sha256": "554ae8aeb06c0062ed99dc3b59feb4f90bdacca94366bfc5dd9171f4b94dc04f"
+      },
+      "layout": {
+        "path": "work/browser-consumers-20261124-125737/layout/layout-catalog.json",
+        "size_bytes": 1151418,
+        "sha256": "1f203b2ac6db16f2bef15bc3b31c4db8fac44c5f61fc1523bb6f246d7c2d799c"
+      },
+      "terms": {
+        "path": "work/browser-consumers-20261124-125737/terms/report.json",
+        "size_bytes": 32707,
+        "sha256": "a276939f15d77209f034232bae68cf08eaddc55d5bfdf624baefe7c054842029"
+      },
+      "offline_configuration": {
+        "path": "work/browser-consumers-20261124-125737/offline-config/findings.json",
+        "size_bytes": 5005,
+        "sha256": "fcdf1d9baf5057a970ba9f6c0f83181d7d2c18e6943567c837eefce969926139"
+      },
+      "corrections": {
+        "pixel_crop": "Y181..200 complete20=74 native pixels; oldY180..199=71 partial pixels",
+        "default_A": "advance18/9px,line20px,requested raster18x18;16x18 is another explicit request",
+        "value40": "default required card blocks, not font flag",
+        "FTMN128": "skip image with failure return, not process termination",
+        "5601_next": "joins network configuration-file load, not directly local browser"
+      }
+    },
+    "historical_browser_native_stage": {
+      "checkpoint": {
+        "path": "work/browser-consumers-20261124-125737/integration/checkpoint.json",
+        "size_bytes": 10520,
+        "sha256": "16206a69d17b2fe10ad1856bb3ae002dd2bc016c483b780743228b6575fe7e3b"
+      },
+      "handoff": "docs/session-handoff-2026-11-24-browser-native-bank.md",
+      "counts": {
+        "translated_draft_inserted": 493,
+        "original_numeric_keys": 580,
+        "unselected_raw_preserved": 87,
+        "RAM_table_records_including_key0": 585,
+        "Hangul_glyphs": 315,
+        "extra_symbol_glyphs": 1,
+        "undefined_codes_changed": 316,
+        "original_font_blob_bytes": 1434984,
+        "original_font_streams_preserved": 7896,
+        "private_bank_bytes": 32768,
+        "private_bank_stream_bytes": 24854,
+        "individual_slot_overflows_resolved": 147,
+        "INI_payload_bytes": 28739,
+        "INI_NUL_padding_bytes": 1425,
+        "ISO_changed_bytes": 3837911,
+        "technical_ISO_build_attempts": 5,
+        "validated_ISO_builds": 4,
+        "failed_ISO_builds": 1,
+        "actual_runtime_sessions": 4,
+        "successful_capture_sessions": 3,
+        "failed_diagnostic_sessions": 1,
+        "fresh_boots": 4,
+        "statefile_loads": 0,
+        "memory_interventions": 2,
+        "normal_memory_interventions": 0,
+        "captures": 15,
+        "normal_captures": 11,
+        "normal_NF_memory_samples": 7,
+        "input_batches": 52,
+        "input_key_count": 62,
+        "focus_samples": 37115,
+        "focus_violations": 0,
+        "hide_call_false_returns": 19,
+        "terminated_PIDs": 8,
+        "native_complete20_comparisons": 2,
+        "native_foreground_pixels_each": 74,
+        "native_RGBA_differing_pixels": 0,
+        "fixed_layout_units": 436,
+        "formatted_layout_units": 57,
+        "formatted_finite_provider_bounds": 7,
+        "formatted_unresolved_bounds": 50,
+        "initial_questions": 31,
+        "previous_static_concerns_resolved": 12,
+        "additional_static_contexts_resolved": 4,
+        "remaining_review_items": 15,
+        "wording_changes": 0,
+        "new_drafts": 0,
+        "adopted_product_translations": 0,
+        "product_builds": 0,
+        "distribution_patches": 0
+      },
+      "remaining": [
+        "493 complete actual state/layout/variable/play QA; 50 formatted bounds unresolved",
+        "HTML, ku-ten entry and redisplay/persistence, nonzero-flag pixels and remaining consumer coverage",
+        "15 remaining terminology/context review items and final full wording/font/layout approval",
+        "Normal original NTGUI offline save and NF reload route remains unverified",
+        "Core dialogue/movelist/graphics/video translation and unresolved source scope",
+        "Product/distribution qualification and reproducible distributable patch"
+      ],
+      "claim_limit": "Frozen493 drafts in development artifact; all original font bytes and defined Japanese codes preserved; normal fresh boot NF exit/reentry observed; two native丿 complete74-pixel samples equal original under explicit boot-alias/data fixtures.316 originally undefined codes now display private glyphs. No all493-screen, normal input/HTML, all-flag pixel, full-game or release claim.",
+      "native_fix": {
+        "original_4808": {
+          "character": "丿",
+          "sjis_hex": "98a6",
+          "original_stream": true
+        },
+        "private_dot": {
+          "character": "·",
+          "ku": 2,
+          "ten": 15,
+          "sjis_hex": "81ad"
+        },
+        "new_rows85_94": 0,
+        "original_blob_repacked": false,
+        "undefined_input_behavior_changed": true,
+        "heap_lower_bound": "0x1584000",
+        "heap_protection_basis": "patched libc sbrk initial break; BIOS SetupHeap(-1) ignores a0"
+      }
+    },
+    "browser_offline_verification": {
+      "checkpoint": {
+        "path": "work/browser-offline-20261125-075601/integration/checkpoint.json",
+        "size_bytes": 26541,
+        "sha256": "34e445158bcd30da25d86b6f627a8115c00114aa07463a170db0d6882e3dbece"
+      },
+      "handoff": "docs/session-handoff-2026-11-25-browser-offline.md",
+      "runtime_roles": {
+        "normal-01": {
+          "class": "normal-original-entry",
+          "launch": {
+            "path": "work/browser-offline-20261125-075601/runtime/normal-01/launch.json",
+            "size_bytes": 3426,
+            "sha256": "88ddde54fe2f34e2770eff1ddea0d059ad2dddd5f0b72a5771bb4e175361596e"
+          },
+          "artifact": {
+            "path": "work/browser-consumers-20261124-125737/build/native-bank-v2/browser-private-bank.iso",
+            "size_bytes": 2719744000,
+            "sha256": "a3a4b2d9df62793c9431d222c30805a296a2eaea057cb24954a50032b67a40d5",
+            "build_report": {
+              "path": "work/browser-consumers-20261124-125737/build/native-bank-v2/build-report.json",
+              "size_bytes": 653701,
+              "sha256": "eb5831bc0d41d079cfab4dac443112cc88b15298810f2e48b5f38f329c3d312f"
+            },
+            "immutable_source": {
+              "path": "NeoGeo Online Collection Vol. 1 - The King of Fighters '94 Re-Bout (Japan).iso",
+              "profile_id": "kof94-rebout-jp-slps25448-survey-1",
+              "purpose": "survey-baseline",
+              "size_bytes": 2719744000,
+              "sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade"
+            },
+            "boot_intervention": null
+          },
+          "report": {
+            "path": "work/browser-offline-20261125-075601/runtime-final-review-v2/report.json",
+            "size_bytes": 120396,
+            "sha256": "63569acfcf3731a52a81795622c7f02e878cce81f77e0371405b6ed766ec0343"
+          },
+          "manifest": {
+            "path": "work/browser-offline-20261125-075601/runtime-final-review-v2/evidence-manifest.json",
+            "size_bytes": 64794,
+            "sha256": "dcd61da05c8b38d105f9599fce9407bf756b25363a2b5797c5500aa391592667"
+          },
+          "verification": {
+            "path": "work/browser-offline-20261125-075601/runtime-final-review-v2/verification.json",
+            "size_bytes": 167,
+            "sha256": "813462151fe3428225c42d5379eacc66d9aec61be6115536de2ddd246cc0fddb"
+          },
+          "closed_persistent_manifest": {
+            "path": "work/browser-offline-20261125-075601/closed-state/normal-01/manifest.json",
+            "size_bytes": 3955,
+            "sha256": "04cafb5282d5447a1edb113fd7a5b10a7b2c6b7bc89d60894b9fa727250b1edc"
+          },
+          "counts": {
+            "runtime_sessions": 1,
+            "fresh_boots": 1,
+            "statefile_loads": 0,
+            "data_intervention_records": 0,
+            "captures": 42,
+            "input_batches": 88,
+            "input_keycodes": 109,
+            "input_focus_samples": 2629,
+            "supervisor_focus_samples": 76535,
+            "focus_samples_total": 79164,
+            "focus_violations": 0,
+            "hide_false_returns": 6,
+            "terminated_PIDs": 2
+          },
+          "limits": [
+            "02 black screenshot does not prove missing executable; classification and visible screen are distinct",
+            "05 has all15 sampled code windows zero but nonzero bytes elsewhere in EE; sampled code clearing is a transition observation, not whole EE clearing or NTGUI readiness",
+            "Deep card filesystem/INI reload analysis belongs to card-review agent; visible text/input-state analysis belongs to image-review agent",
+            "Development artifact only; no all493 screen QA, whole-game, release or native hardware claim"
+          ]
+        },
+        "local-01": {
+          "class": "existing-boot-alias-diagnostic",
+          "launch": {
+            "path": "work/browser-offline-20261125-075601/runtime/local-01/launch.json",
+            "size_bytes": 3543,
+            "sha256": "33d981ff6e017b09967f33661916bb8dfcb2d9f7cebdbbf3089796c31beaa8e9"
+          },
+          "artifact": {
+            "path": "work/browser-consumers-20261124-125737/build/alias-native-v1/browser-alias-diagnostic.iso",
+            "size_bytes": 2719744000,
+            "sha256": "e43225d344d39bfac0a65f4bc13d3b25f074e04aa7930fd7132141a014dc8321",
+            "build_report": {
+              "path": "work/browser-consumers-20261124-125737/build/alias-native-v1/build-report.json",
+              "size_bytes": 655101,
+              "sha256": "9ce450f159d27a6dae8b6148757c537df9a628fb9732a32266bcf0ab7bebf1d4"
+            },
+            "immutable_source": {
+              "path": "NeoGeo Online Collection Vol. 1 - The King of Fighters '94 Re-Bout (Japan).iso",
+              "profile_id": "kof94-rebout-jp-slps25448-survey-1",
+              "purpose": "survey-baseline",
+              "size_bytes": 2719744000,
+              "sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade"
+            },
+            "boot_intervention": "SLPS_254.48 ISO9660/UDF entries point to NF25 payload; SYSTEM.CNF unchanged; argc/default local-homepage diagnostic"
+          },
+          "report": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-final-review-v3/report.json",
+            "size_bytes": 93401,
+            "sha256": "7dac832454998ee856013fbddfc00d0b6f4dba6a0e923d75e44fb2d6d5fd5bc1"
+          },
+          "manifest": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-final-review-v3/evidence-manifest.json",
+            "size_bytes": 36006,
+            "sha256": "75eda286d25b958ba60fcab671d77b5f7a9f11bdb62d33b4e0609f3e81f532d3"
+          },
+          "verification": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-final-review-v3/verification.json",
+            "size_bytes": 167,
+            "sha256": "af3d934fe98663a7931f200c09ccd9dd8efccd4310ce11ab3d5f4cb8739f0bbb"
+          },
+          "closed_persistent_manifest": {
+            "path": "work/browser-offline-20261125-075601/closed-state/local-01/manifest.json",
+            "size_bytes": 3939,
+            "sha256": "4651c9e21ad9edfbb47dad590c202eb138321b36bc2e5cf9560dfac7438bd7d3"
+          },
+          "counts": {
+            "runtime_sessions": 1,
+            "fresh_boots": 1,
+            "statefile_loads": 0,
+            "data_intervention_records": 0,
+            "captures": 8,
+            "input_batches": 22,
+            "input_keycodes": 22,
+            "input_focus_samples": 558,
+            "supervisor_focus_samples": 17963,
+            "focus_samples_total": 18521,
+            "focus_violations": 0,
+            "hide_false_returns": 5,
+            "terminated_PIDs": 2
+          },
+          "limits": [
+            "Alias boot intervention and native persistent seeding are explicit; this run does not strengthen normal original-entry reachability",
+            "v3 permission delta verifies source0444/runtime0600 only with registered bios/Scph70000.bin; preserved non-.bin filename collision finding is outside this runtime scope",
+            "Sampled code residency does not establish UI readiness, local HTML success, text/input QA, card filesystem semantics or complete executable integrity",
+            "Periodic hidden/focus observations allow user app and input-source changes; no exhaustive source monitoring or all-EE-writer attribution",
+            "Unchanged prebuilt ISO/source hashes and root action declaration establish zero recorded ISO builds; no system-wide execution audit",
+            "Development artifact only; no whole-game, all493, release or native hardware claim"
+          ]
+        },
+        "local-menu-01": {
+          "class": "existing-boot-alias-diagnostic",
+          "launch": {
+            "path": "work/browser-offline-20261125-075601/runtime/local-menu-01/launch.json",
+            "size_bytes": 3578,
+            "sha256": "ccec387bb6cd83af42d57b9cbfaa56e6f4b6ad734b2339b97ebf0519cd9d172b"
+          },
+          "artifact": {
+            "path": "work/browser-consumers-20261124-125737/build/alias-native-v1/browser-alias-diagnostic.iso",
+            "size_bytes": 2719744000,
+            "sha256": "e43225d344d39bfac0a65f4bc13d3b25f074e04aa7930fd7132141a014dc8321",
+            "build_report": {
+              "path": "work/browser-consumers-20261124-125737/build/alias-native-v1/build-report.json",
+              "size_bytes": 655101,
+              "sha256": "9ce450f159d27a6dae8b6148757c537df9a628fb9732a32266bcf0ab7bebf1d4"
+            },
+            "immutable_source": {
+              "path": "NeoGeo Online Collection Vol. 1 - The King of Fighters '94 Re-Bout (Japan).iso",
+              "profile_id": "kof94-rebout-jp-slps25448-survey-1",
+              "purpose": "survey-baseline",
+              "size_bytes": 2719744000,
+              "sha256": "2d70e34a9c968070979644e4c3789ebffec7d1f78d59a1b4f8b3a4e232058ade"
+            },
+            "boot_intervention": "SLPS_254.48 ISO9660/UDF entries point to NF25 payload; SYSTEM.CNF unchanged; argc/default local-homepage diagnostic"
+          },
+          "report": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-menu-final-review-v4/report.json",
+            "size_bytes": 126318,
+            "sha256": "fe05e5d8adaae5ca7fb22f09d7945af1feb65d0b58a38628b442f0bede077a06"
+          },
+          "manifest": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-menu-final-review-v4/evidence-manifest.json",
+            "size_bytes": 51011,
+            "sha256": "87589468f6591e5244fa41ba8efb0aac3cfaabd284c52ec7820591aa5cfc76de"
+          },
+          "verification": {
+            "path": "work/browser-offline-20261125-075601/runtime-local-menu-final-review-v4/verification.json",
+            "size_bytes": 179,
+            "sha256": "3209fd4bae1ece2e092d767da1209ac3c167506f18727c5f9798919392fe9731"
+          },
+          "closed_persistent_manifest": {
+            "path": "work/browser-offline-20261125-075601/closed-state/local-menu-01/manifest.json",
+            "size_bytes": 4019,
+            "sha256": "67fc864e5db42d07f28ac2d6ba875ee48486f6c84b4ace9c78e3e8424d956080"
+          },
+          "counts": {
+            "runtime_sessions": 1,
+            "fresh_boots": 1,
+            "statefile_loads": 0,
+            "data_intervention_records": 0,
+            "captures": 7,
+            "input_batches": 21,
+            "input_keycodes": 21,
+            "input_focus_samples": 837,
+            "supervisor_focus_samples": 32263,
+            "focus_samples_total": 33100,
+            "focus_violations": 0,
+            "hide_false_returns": 5,
+            "terminated_PIDs": 2
+          },
+          "limits": [
+            "Alias boot intervention and native persistent seeding are explicit; this run does not strengthen normal original-entry reachability",
+            "v3 permission delta verifies source0444/runtime0600 only with registered bios/Scph70000.bin; preserved non-.bin filename collision finding is outside this runtime scope",
+            "Sampled code residency does not establish UI readiness, local HTML success, text/input QA, card filesystem semantics or complete executable integrity",
+            "Periodic hidden/focus observations allow user app and input-source changes; no exhaustive source monitoring or all-EE-writer attribution",
+            "Unchanged prebuilt ISO/source hashes and root action declaration establish zero recorded ISO builds; no system-wide execution audit",
+            "Development artifact only; no whole-game, all493, release or native hardware claim"
+          ]
+        }
+      },
+      "evidence": {
+        "normal_card": {
+          "path": "work/browser-offline-20261125-075601/card-final-review/report.json",
+          "size_bytes": 499997,
+          "sha256": "98e92201eff5e6e60a5e164f1ff676ba0f86f117e26308ad816c372c56a99fb2"
+        },
+        "normal_card_manifest": {
+          "path": "work/browser-offline-20261125-075601/card-final-review/manifest.json",
+          "size_bytes": 56390,
+          "sha256": "1fc395a1752797184fd91e82e0490176c56f3b452882fcd335a260d59a1f318b"
+        },
+        "local03_card": {
+          "path": "work/browser-offline-20261125-075601/local-card-review/report.json",
+          "size_bytes": 94555,
+          "sha256": "ffeea4f4186eb0ea5424b1941fcd6615408c311cbc291aaef76a9942fd293e9f"
+        },
+        "local03_card_manifest": {
+          "path": "work/browser-offline-20261125-075601/local-card-review/manifest.json",
+          "size_bytes": 28893,
+          "sha256": "510b123ff9adadc06f1be3aca5970a0596dfc8fc0a1ab53a48200f1a0c0088b2"
+        },
+        "NTGUI_source_table": {
+          "path": "work/browser-offline-20261125-075601/route-static/source-japanese-table.json",
+          "size_bytes": 153658,
+          "sha256": "73a5410a6b259805e8eb24d6b40576407f897c534249f863523776fc34a551c7"
+        },
+        "NTGUI_route_manifest": {
+          "path": "work/browser-offline-20261125-075601/route-static/evidence-manifest.json",
+          "size_bytes": 13337,
+          "sha256": "cc4cb980dd806dd19c6a20d12e839ff5a2f89f24779102bf3d67dcf463af09ee"
+        },
+        "NF_inline_sources": {
+          "path": "work/browser-offline-20261125-075601/source34-static/sealed-result.json",
+          "size_bytes": 2346,
+          "sha256": "2d4a839d48721bc0eb7b2c39eddb5bf9e49840fcf2218ffdc3bb0b42b8500072"
+        },
+        "NF_failure_HTML_sources": {
+          "path": "work/browser-offline-20261125-075601/source41-static/sealed-result.json",
+          "size_bytes": 2475,
+          "sha256": "30b2d21f39adf1f88df778bb06f6a9f1ab53b84882e330ba55ddba9f9f3dc4a3"
+        },
+        "local_default_menu": {
+          "path": "work/browser-offline-20261125-075601/local-browser-static/inspection.json",
+          "size_bytes": 41535,
+          "sha256": "f04ce9adce48bedc09204c87a71d6780e256b636175d1b7e595fda280c6d93f1"
+        },
+        "ku_ten_static": {
+          "path": "work/browser-offline-20261125-075601/input-static/evidence-manifest.json",
+          "size_bytes": 1560,
+          "sha256": "b7836778e4d6c3b52dff9e2ea13157315b8344fa0c1fbf7e4611a1a275e23537"
+        },
+        "earlier_menu_gate": {
+          "path": "work/browser-offline-20261125-075601/menu-gate-static/sealed-result.json",
+          "size_bytes": 2114,
+          "sha256": "795cfda4c41013b342effbf8d84adc508360f3c638cc1ceaab7ee293a147652a"
+        },
+        "menu_key_launch": {
+          "path": "work/browser-offline-20261125-075601/menu-key-launch-review/sealed-result.json",
+          "size_bytes": 1165,
+          "sha256": "9aeec255387bae64b58efe1ba98a32873f9572682ac738634744395cfa6f4dcc"
+        },
+        "seed_permission_v3": {
+          "path": "work/browser-offline-20261125-075601/seed-review-v3/manifest.json",
+          "size_bytes": 3842,
+          "sha256": "655dea07b6c25bf41f8cdfb66abd51b7af9718efd3bb88cf1c84a9b6a0fa81f7"
+        },
+        "menu_request_consumer": {
+          "path": "work/browser-offline-20261125-075601/menu-request-static/sealed-result.json",
+          "size_bytes": 2160,
+          "sha256": "42d1bde28c07f7a7deb1cf2d1001645d2a3ab0536c858c7a77ca4ca2a27ba4fc"
+        },
+        "menu_request_consumer_verification": {
+          "path": "work/browser-offline-20261125-075601/menu-request-static/verification.json",
+          "size_bytes": 667,
+          "sha256": "40f538fdcc812ddb9241b699bf413c9d40989eca9235bfd32dc6de3fbd11d030"
+        },
+        "R2_live_read_only_trace": {
+          "path": "work/browser-offline-20261125-075601/menu-hold-root/live-edge-observation.json",
+          "size_bytes": 311176,
+          "sha256": "345da15f52eb613bf3769c9278bb40f2b021b03548710d926fab94ead8679f42"
+        },
+        "R2_trace_helper": {
+          "path": "work/browser-offline-20261125-075601/menu_edge_poll.py",
+          "size_bytes": 3240,
+          "sha256": "5acda388246712ec7c01e8e1bec0afd8eb5097143b8918b12ac7ea342696cc82"
+        },
+        "R2_held_capture_order": {
+          "path": "work/browser-offline-20261125-075601/integration/r2-held-capture-observation.json",
+          "size_bytes": 1359,
+          "sha256": "a2a9273fd9d891da245b063f319834db6644b6677afa49a743dc49b459ee407b"
+        },
+        "normal_verifier_revision": {
+          "path": "work/browser-offline-20261125-075601/runtime-final-review-v2/verification-revision-history.json",
+          "size_bytes": 2783,
+          "sha256": "dfa3c57d1ea6681480fde6976202c055279a05f99a825115bb337258e854b723"
+        },
+        "menu_verifier_revision": {
+          "path": "work/browser-offline-20261125-075601/runtime-local-menu-final-review-v4/reviewer-version-v4b/origin.json",
+          "size_bytes": 3369,
+          "sha256": "e691f5848df522416684a52e66dea28ef19216d17cfa89fe6ca5b96a57d3857e"
+        },
+        "images_01_14": {
+          "path": "work/browser-offline-20261125-075601/image-review/sealed-summary.json",
+          "size_bytes": 2122,
+          "sha256": "cc1f7a6ae6ee2ad42daeb469251edd1b63dec6a8a015d04d69354a3d64c9e145"
+        },
+        "images_16_34": {
+          "path": "work/browser-offline-20261125-075601/image-review2/evidence-manifest.json",
+          "size_bytes": 1070,
+          "sha256": "94113256973f950b2fe7ff98fc06e14975b222f8ef17fe60a26cc867cd070b43"
+        },
+        "images_normal35_42_local01_08": {
+          "path": "work/browser-offline-20261125-075601/image-review3/final-evidence-manifest.json",
+          "size_bytes": 1214,
+          "sha256": "91340ac29c039d5ac2f0a396a6fe9ca4d681799ef9991ea6b560d432c3672b1b"
+        },
+        "images_local_menu01_07": {
+          "path": "work/browser-offline-20261125-075601/image-review4/final-evidence-manifest.json",
+          "size_bytes": 7029,
+          "sha256": "d6043c7ec644dcf5a60ca19b88f14bc7c8455c9efa3193e2c057b49b919b9044"
+        }
+      },
+      "counts": {
+        "runtime_sessions": 3,
+        "fresh_boots": 3,
+        "statefile_loads": 0,
+        "data_intervention_records": 0,
+        "captures": 57,
+        "input_batches": 131,
+        "input_keycodes": 152,
+        "input_focus_samples": 4024,
+        "supervisor_focus_samples": 126761,
+        "focus_samples_total": 130785,
+        "focus_violations": 0,
+        "hide_false_returns": 16,
+        "terminated_PIDs": 6,
+        "ISO_builds": 0,
+        "new_drafts": 0,
+        "wording_changes": 0,
+        "adopted_product_translations": 0,
+        "new_source_catalog_targets": 0,
+        "product_builds": 0,
+        "distribution_patches": 0
+      },
+      "new_unadopted_source_candidates": {
+        "NTGUI_table_slots": 334,
+        "NTGUI_nonempty": 303,
+        "NTGUI_unique_nonempty_strings": 277,
+        "NTGUI_whole_population_proved": false,
+        "NF_inline_profile_physical_sources": 3,
+        "NF_failure_HTML_physical_sources": 2,
+        "catalog_targets_added": 0,
+        "translation_adoption": 0
+      },
+      "menu_observation": {
+        "R2_mask": 2,
+        "packed_event": "0x03f10193",
+        "parameter": 2,
+        "live_sampler": "Read32 opcode2 only; 1614rows; held/newpress/request2 simultaneous; profile6",
+        "consumer_analysis": "request copied into queue then reset; builtin case1/2 reset flag and return0; saved19-node list has3f1/0 but no3f1/1 or3f1/2",
+        "L2_extra_input": "Not tested; static equivalent and uninformative in this saved binding state",
+        "consumer_PC_live_trace": false,
+        "menu_or_editable_field_reached": false
+      },
+      "limits": [
+        "All observed focus violations0 and all input guards hidden/inactive",
+        "False hide returns and hidden_after observations are separate; no continuous-hiding certification",
+        "User foreground app/input-source changes allowed and observed; no global input-source invariance or causal attribution claim",
+        "Normal first withheld attempt and reconstructed initial verifier preserved; no contemporaneous pre-failure verifier hash existed",
+        "Menu v4a prepared snapshot and preexisting v4b observed delta preserved; continuation-arrival hash does not prove change time/author"
+      ],
+      "release_eligible": false
     }
+  },
+  "previous_current_direction_before_online_exclusion": {
+    "decision_record": "work/scope/japanese-scope-2026-11-17/decision.json",
+    "decision_id": "kof94.direction.japanese-focused-english-excluded.2026-11-17",
+    "user_statement": "일본어 위주의 번역으로 전환하고 영어는 번역대상에서 제외하자 범위 확정하도록 조사 계속해",
+    "current_application_record": "work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json"
+  },
+  "active_scope": {
+    "decision": {
+      "path": "config/localization-scope.json",
+      "size_bytes": 7016,
+      "sha256": "d74b033d5a2e4b3bae3c838fe9c652df1de325cc3642411a2dd0c762120956a6"
+    },
+    "source_index_records_preserved": 1776,
+    "source_cohorts_preserved": 11,
+    "excluded_source_record_count": 733,
+    "provisionally_retained_source_record_count": 1043,
+    "whole_offline_translation_denominator": null,
+    "measurement_limit": "Heterogeneous indexed text/image records retained for investigation, not final translation units",
+    "overlay": {
+      "path": "work/text-image-scope-20261126-132119/scope-overlay.json",
+      "size_bytes": 2025504,
+      "sha256": "84db4e3fbe7e05ff4a00baa17116a31a4494d3689323a0780f27ac4d3f22a5ee"
+    },
+    "source_review": {
+      "path": "work/text-image-scope-20261126-132119/report.json",
+      "size_bytes": 1278,
+      "sha256": "b04959e66d0ccd579746c37ea2c08053fe092a1e01ca053baffaffcd977e10af"
+    },
+    "online_mode": "excluded",
+    "current_offline_development_artifact": null,
+    "checkpoint": "work/text-image-scope-20261126-132119/checkpoint.json",
+    "offline_story_investigation": {
+      "result": {
+        "path": "work/story-entry-20261125-160420/integration/stage-result.json",
+        "size_bytes": 9136,
+        "sha256": "cc660b07ec1d99ce86b652fce98da1a6b6944c3ec2c8f82439f498c66b4065f6"
+      },
+      "checkpoint": "work/story-entry-20261125-160420/integration/checkpoint.json",
+      "handoff": "docs/session-handoff-2026-11-25-story0-runtime.md"
+    },
+    "excluded_online_source_record_count": 495,
+    "excluded_video_source_record_count": 238,
+    "whole_text_image_translation_denominator": null,
+    "video_mode": "excluded-by-user"
+  },
+  "current_development_artifact": {
+    "path": "work/neogeo-hangul-20261127/build/build-02/core-font-runtime.iso",
+    "size_bytes": 2719744000,
+    "sha256": "54686af4b5f3f6ec46da34dcd5e787356a3688b0a428062e6534282046d0d5cb",
+    "changed_bytes": 6621722,
+    "build_report": "work/neogeo-hangul-20261127/build/build-02/build-report.json",
+    "input_policy": "development-poc-only",
+    "release_eligible": false,
+    "scope": "NeoGeo Story0 synthetic42 bitmap16 candidate; existing NEW_MESS32/SK24 synthetic fixtures preserved; readability open"
+  },
+  "previous_online_exclusion_baseline": {
+    "path": "work/offline-scope-20261125-131612/baseline/scope-status.json",
+    "size_bytes": 114751,
+    "sha256": "215349ea022cd801fb035dd3738c15b05b1fc40b7dafa3e4c886675bc5ff1e4e"
+  },
+  "previous_offline_scope_stage_baseline": {
+    "path": "work/offline-story-20261125-133803/baseline/scope-status.json",
+    "size_bytes": 118312,
+    "sha256": "022eb5c7b3165b361fbd76149cd6d5b7121904999f284b28a231395a3b690031"
+  },
+  "offline_story_investigation": {
+    "result": {
+      "path": "work/story-entry-20261125-160420/integration/stage-result.json",
+      "size_bytes": 9136,
+      "sha256": "cc660b07ec1d99ce86b652fce98da1a6b6944c3ec2c8f82439f498c66b4065f6"
+    },
+    "checkpoint": "work/story-entry-20261125-160420/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-25-story0-runtime.md"
+  },
+  "previous_story_runtime_stage": {
+    "result": {
+      "path": "work/offline-story-20261125-133803/integration/stage-result.json",
+      "size_bytes": 6717,
+      "sha256": "f23b3e65a7aea9decbe53ab44e3d7a1fdd199480046c201ac5bb7c78c4a4b1fd"
+    },
+    "checkpoint": "work/offline-story-20261125-133803/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-25-offline-story.md"
+  },
+  "previous_font_stage_baseline": {
+    "checkpoint": "work/story-entry-20261125-160420/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-25-story0-runtime.md"
+  },
+  "body_font_design": {
+    "user_statement": "폰트설계로 넘어가자",
+    "status": "conditional-static-design-complete;implementation-runtime-and-final-visual-approval-pending",
+    "spec": "config/body-font-design.json",
+    "report": "docs/body-font-design.md",
+    "handoff": "docs/session-handoff-2026-11-25-font-design.md",
+    "stage_result": "work/font-design-20261125-170234/integration/stage-result.json",
+    "checkpoint": "work/font-design-20261125-170234/integration/checkpoint.json",
+    "proposed_profiles": {
+      "NEW_MESS": "new-mess-30",
+      "SK_PV": "sk-pv-22"
+    },
+    "new_mess_supply": "corpus-derived-immutable-subset-bank-with-owner-scoped-routing",
+    "whole_offline_denominator": null,
+    "whole_Hangul_demand": null,
+    "verified_reassignable_cells": 0,
+    "new_RAM_GS_IO_budget": null,
+    "runtime_actions": 0,
+    "new_ISO_builds": 0,
+    "font_final_adoption": false
+  },
+  "previous_font_runtime_stage_baseline": {
+    "last_checkpoint": "2026-11-25-offline-body-font-static-design",
+    "last_established_result": "원본 보존 별도 한글은행 조건부 설계. Noto Bold11172음절 본문30px/기술표22px missing/empty/clipping0;32px70/24px349경계초과. 정적8장검토·42음절subset/page회수·원문378/324전수계량. hook/ISO/runtime/최종채택0;오프라인분모/H/새공간null·재할당0.",
+    "current_development_artifact": null,
+    "new_runtime_sessions": 1,
+    "new_runtime_sessions_basis": "This original offline-story stage: one fresh boot, no savestate loads/RAM intervention; historical sessions remain separate",
+    "new_development_poc_iso_builds": 0,
+    "new_development_poc_iso_builds_basis": "Current stage changes scope records only; previous browser work remains historical; new runtime/translation/build0",
+    "next_action": "NEW_MESS와 별도 SK_PV의 실제 오프라인 소비군·원문 글리프 수요를 연결하고, 한국어 초안의 한글 수요와 보호할 기존 글리프를 계량한다. 전체 오프라인 분모와 수요를 근거로 본체 폰트 재할당/표현 방식을 설계한다. 정상4승·전체 정상 플레이·제품/배포는 별도 미완료로 유지한다.",
+    "claim_limit": "Adopted scope exclusion only; no new translation, artifact build, offline source closure, gameplay verification or release approval"
+  },
+  "body_font_runtime": {
+    "user_statement": "폰트 교체해서 실행이 가능한지 검증해",
+    "status": "bounded-runtime-font-replacement-pass",
+    "stage_result": "work/font-runtime-20261126-084041/integration/stage-result.json",
+    "checkpoint": "work/font-runtime-20261126-084041/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-26-font-runtime.md",
+    "NEW_MESS": {
+      "runtime_glyphs": 42,
+      "page1_cells": 28,
+      "page1_Hangul": 23,
+      "page2_cells": 35,
+      "page2_Hangul": 19,
+      "automatic_FFFE_clear": true,
+      "FFFF_final_page_retained": true,
+      "native_owner_reused_without_tags": true,
+      "renderer_rejects": 0,
+      "independent_review_checks": 178
+    },
+    "SK_PV": {
+      "runtime_glyphs": 22,
+      "readable_fields": 8,
+      "native_7_pages_restored": true,
+      "managed_reentry_after_story": true,
+      "reentry_text_panel_exact_RGB": true
+    },
+    "full_bank_storage_bytes": 8937600,
+    "boot_RAM_reserved_bytes": 131072,
+    "full_bank_runtime_loader_implemented": false,
+    "fresh_boots": 2,
+    "state_loads": 0,
+    "diagnostic_RAM_writes": 9,
+    "normal_four_wins_verified": false,
+    "focus_violations": 0,
+    "all_test_PIDs_terminated": true,
+    "font_final_adoption": false,
+    "release_eligible": false,
+    "whole_offline_denominator": null,
+    "whole_Hangul_demand": null,
+    "unverified": [
+      "same managed Story0 reentry and original atlas reload",
+      "complete offline corpus and Hangul demand",
+      "all11172 glyph runtime loading/streaming",
+      "all provider/caller population and DMA retirement fences",
+      "full normal play, final font adoption, translated release and physical PS2"
+    ]
+  },
+  "previous_scope_batches_stage_baseline": {
+    "path": "work/scope-batches-20261126-103028/baseline/docs/scope-status.json",
+    "size_bytes": 125823,
+    "sha256": "cfd9033a9d66ddd3e36fcc11d919dce8831b8ae4b465c2516d71a5f7bca24727"
+  },
+  "remaining_investigation_batches": {
+    "stage_result": {
+      "path": "work/text-image-scope-20261126-132119/stage-result.json",
+      "size_bytes": 2941,
+      "sha256": "5e93349d7b5c4c710291aced51cfb743952cb3d8dc6ace019c10d9f571f55cd7"
+    },
+    "decision": {
+      "path": "work/text-image-scope-20261126-132119/decision.json",
+      "size_bytes": 1696,
+      "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+    },
+    "current_source_reading_overlay": {
+      "path": "work/text-image-scope-20261126-132119/reading-projection.json",
+      "size_bytes": 38879,
+      "sha256": "31a21efcb794a0af8b53b5f8a452cebdaaa1fc5f970ed6d42845ab3139e029c8"
+    },
+    "counts": {
+      "source_index_records": 1776,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "retained": 1043,
+      "whole_translation_denominator": null
+    },
+    "checkpoint": "work/text-image-scope-20261126-132119/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-26-text-image-scope.md",
+    "video_tasks": "excluded-from-active-scope",
+    "product_build_input": false
+  },
+  "previous_text_image_scope_baseline": {
+    "path": "work/text-image-scope-20261126-132119/baseline/docs/scope-status.json",
+    "size_bytes": 147828,
+    "sha256": "2c6284dbe0ae46dd65b1e8855624572b48ca39f310a96d1318bd1f05e904840a"
+  },
+  "historical_scope_batches_before_video_exclusion": {
+    "stage_result": {
+      "path": "work/scope-batches-20261126-103028/integration/final-v2/stage-result.json",
+      "size_bytes": 12027,
+      "sha256": "cdb0192651b517078b67cefc673f71be304cf6029d74d38d3252f5f495f9e2a1"
+    },
+    "current_source_reading_overlay": {
+      "path": "work/scope-batches-20261126-103028/integration/current-source-reading-overlay.json",
+      "size_bytes": 34218,
+      "sha256": "49b3027b1559f03bb92816c92cadbe22c52543496bc981d24b04b721372de1bf"
+    },
+    "checkpoint": "work/scope-batches-20261126-103028/integration/final-v2/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-26-scope-batches.md",
+    "counts": {
+      "batches": 7,
+      "source_index_records_preserved": 1776,
+      "cohorts_preserved": 11,
+      "online_excluded_records": 495,
+      "provisional_retained_records": 1281,
+      "dat_source_marks": {
+        "before_unresolved": 6,
+        "after_unresolved": 4
+      },
+      "grc_source_candidates": {
+        "before_unresolved": 7,
+        "after_unresolved": 6
+      },
+      "opening_source_marks": {
+        "before_unresolved": 8,
+        "after_unresolved": 4
+      },
+      "video_partial_members": {
+        "before": 10,
+        "after": 9,
+        "selected_page_reading_promotions": 1
+      },
+      "GRC_scope": {
+        "offline": 12,
+        "shared": 5,
+        "unresolved": 35,
+        "full_state_coverage_unresolved": 52
+      },
+      "DAT_index_records_scope_pending": 339,
+      "DNAS_KDDI_records_scope_pending": 95,
+      "opaque_KOF_containers": 2,
+      "new_translation_units": 0,
+      "new_source_index_exclusions": 0,
+      "new_ISO_builds": 0,
+      "new_PCSX2_runs": 0,
+      "frozen_index_source_text_changes": 0,
+      "existing_video_source_text_changes": 0,
+      "new_CHAR_visual_transcriptions": 2,
+      "reading_overlay_records": 32,
+      "local_reading_overlay_resolved": 8,
+      "local_reading_overlay_unresolved": 24,
+      "images_by_session": {
+        "marks-batch01": 18,
+        "opening-marks-batch02": 12,
+        "video-partials-batch02": 11,
+        "integration_owner_this_stage": 3,
+        "integration_owner_known_total": 12
+      }
+    },
+    "whole_offline_translation_denominator": null,
+    "source_index_records_preserved": 1776,
+    "new_source_index_exclusions": 0,
+    "source_record_policy": "Frozen targets/cohorts remain unchanged. Apply the additive current reading overlay for this batch's observations and partial-source corrections.",
+    "new_runtime_sessions": 0,
+    "product_build_input": false,
+    "integration_revision": 2,
+    "previous_integration_document_snapshot_manifest": {
+      "path": "work/scope-batches-20261126-103028/integration/final-v2/previous-integration-docs-manifest.json",
+      "size_bytes": 2823,
+      "sha256": "88a035196e7f290a71fbef26b6adee11ecef511a00fcc32393fe48bc51e2efc9"
+    }
+  },
+  "text_image_scope": {
+    "stage_result": {
+      "path": "work/text-image-scope-20261126-132119/stage-result.json",
+      "size_bytes": 2941,
+      "sha256": "5e93349d7b5c4c710291aced51cfb743952cb3d8dc6ace019c10d9f571f55cd7"
+    },
+    "decision": {
+      "path": "work/text-image-scope-20261126-132119/decision.json",
+      "size_bytes": 1696,
+      "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+    },
+    "current_source_reading_overlay": {
+      "path": "work/text-image-scope-20261126-132119/reading-projection.json",
+      "size_bytes": 38879,
+      "sha256": "31a21efcb794a0af8b53b5f8a452cebdaaa1fc5f970ed6d42845ab3139e029c8"
+    },
+    "counts": {
+      "source_index_records": 1776,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "retained": 1043,
+      "whole_translation_denominator": null
+    },
+    "checkpoint": "work/text-image-scope-20261126-132119/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-26-text-image-scope.md",
+    "video_tasks": "excluded-from-active-scope",
+    "product_build_input": false
+  },
+  "previous_scope_projection_before_video_exclusion": {
+    "decision": {
+      "path": "config/localization-scope.json",
+      "size_bytes": 5489,
+      "sha256": "ad5a153c398ab369f0fcd45eb0dd1ea4feb963ee8deb746d223d2b0fec196db7"
+    },
+    "source_index_records_preserved": 1776,
+    "source_cohorts_preserved": 11,
+    "excluded_source_record_count": 495,
+    "provisionally_retained_source_record_count": 1281,
+    "whole_offline_translation_denominator": null,
+    "measurement_limit": "Heterogeneous indexed source records; retained records still require offline/shared-consumer assignment, not final translation units",
+    "overlay": {
+      "path": "work/offline-scope-20261125-131612/source-filter/scope-overlay.json",
+      "size_bytes": 1953708,
+      "sha256": "c2a5467fc34da3882fe7ecf8753c4f76e699e746a97eec0ea0c4bb5cc4892e52"
+    },
+    "source_review": {
+      "path": "work/offline-scope-20261125-131612/source-filter/report.json",
+      "size_bytes": 3980,
+      "sha256": "353dbb9c5f35e7e8a6aa5487a1478e60c4ee2adbd99ed50f95bdb82d5312039e"
+    },
+    "online_mode": "excluded",
+    "current_offline_development_artifact": null,
+    "next_review": {
+      "path": "work/offline-scope-20261125-131612/offline-next-review/recommendation.json",
+      "size_bytes": 14522,
+      "sha256": "a30d0ec20e1442ab0d53150d04b9c1ad5963e7652f7078841494666e0c9647e1"
+    },
+    "checkpoint": {
+      "path": "work/offline-scope-20261125-131612/integration/checkpoint.json",
+      "size_bytes": 81470,
+      "sha256": "914f72e5edd5a24d3f1829603297a3110aeab7867f42a501dffe12f3abe74a3b"
+    },
+    "offline_story_investigation": {
+      "result": {
+        "path": "work/story-entry-20261125-160420/integration/stage-result.json",
+        "size_bytes": 9136,
+        "sha256": "cc660b07ec1d99ce86b652fce98da1a6b6944c3ec2c8f82439f498c66b4065f6"
+      },
+      "checkpoint": "work/story-entry-20261125-160420/integration/checkpoint.json",
+      "handoff": "docs/session-handoff-2026-11-25-story0-runtime.md"
+    }
+  },
+  "retired_video_populations": [
+    {
+      "previous_population": {
+        "population_id": "opening-source-marks",
+        "unit": "unresolved source observations",
+        "value": 4,
+        "catalog": {
+          "path": "work/scope-batches-20261126-103028/opening-marks-batch02/catalog.json",
+          "size_bytes": 46719,
+          "sha256": "4470946f7f3135eceacfcfeeeacdbd3dc57d7e6940dacfe3d21004a87f11c7d7"
+        },
+        "member_key": "observations",
+        "next_action": "초대장·모자 배지 각2관찰은 정확한 원화/고해상도 일차자료가 필요하다. 영상 전체와 파일 전체를 제외하지 않는다.",
+        "previous_batch_observation": {
+          "population_id": "opening-source-marks",
+          "unit": "unresolved source observations",
+          "value": 8,
+          "catalog": {
+            "path": "work/scope/japanese-parallel-resume-2026-11-18/opening-final/catalog.json",
+            "size_bytes": 32638,
+            "sha256": "4d181b21e01388db011164a3caa8afad13500493e3c9f844db3ac95d0016126f"
+          },
+          "member_key": "unresolved_observations",
+          "next_action": "Resolve each video’s plaque, held invitation, clipped hat mark and jacket linework separately."
+        },
+        "bounded_nontext_excluded": 4,
+        "active_member_ids": [
+          "kof94.video.movie.card.2026-11-18.unresolved",
+          "kof94.video.movie.hat.2026-11-18.unresolved",
+          "kof94.video.opening.card.2026-11-18.unresolved",
+          "kof94.video.opening.hat.2026-11-18.unresolved"
+        ]
+      },
+      "disposition": "excluded-video-by-user",
+      "active": false,
+      "decision": {
+        "path": "work/text-image-scope-20261126-132119/decision.json",
+        "size_bytes": 1696,
+        "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+      }
+    },
+    {
+      "previous_population": {
+        "population_id": "video-between-sample-coverage",
+        "unit": "unreviewed temporal/display population",
+        "value": null,
+        "evidence": {
+          "path": "work/scope/japanese-scope-resume-2026-11-18/video/verified-samples.json",
+          "size_bytes": 1512445,
+          "sha256": "be2755f41d8d471794293764a05d0247c31520a6fda435e0b2b6af5b68057831"
+        },
+        "verified_cached_samples": 1472,
+        "decoded_frame_records": 44070,
+        "next_action": "Use source-asset or unobscured caption evidence for partial text; static filename paths do not establish runtime movie consumption.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "source_followup_catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+          "size_bytes": 84761,
+          "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+        },
+        "full_temporal_review_complete": false
+      },
+      "disposition": "excluded-video-by-user",
+      "active": false,
+      "decision": {
+        "path": "work/text-image-scope-20261126-132119/decision.json",
+        "size_bytes": 1696,
+        "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+      }
+    },
+    {
+      "previous_population": {
+        "population_id": "orochi-first-source-reading",
+        "unit": "partial Japanese-bearing source members",
+        "value": 1,
+        "unread_null_source_members": 0,
+        "explicit_source_observation_record_sets": [],
+        "linked_issue_or_follow_up_record_sets": [
+          {
+            "source_record_key": "remaining_source_issue",
+            "record_kind": "linked-partial-source-follow-up",
+            "record_count": 1,
+            "source_catalog": {
+              "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+              "size_bytes": 84761,
+              "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+            },
+            "source_json_pointer": "/units/0/remaining_source_issue",
+            "source_record_container": "singleton-scalar",
+            "active": true,
+            "counts_as_active_record_set": true,
+            "counts_as_additional_source_units": false,
+            "related_unit_ids": [
+              "kof94.orochi.first.montage.iori-utterance"
+            ]
+          }
+        ],
+        "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+        "catalog": {
+          "path": "work/scope-batches-20261126-103028/video-partials-batch02/catalog.json",
+          "size_bytes": 50030,
+          "sha256": "fe3fd45a9a88cad5eaaa7874f1946e3645fe026d690cafc7a7b77f2a84a205b1"
+        },
+        "next_action": "가려진 원문/끝 구두점/시작 delimiter는 식별 가능한 원본 근거로만 회복한다. 선택된 source page 판독과 전체 영상 시간·variant·runtime 소비는 별도다.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "source_followup_catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+          "size_bytes": 84761,
+          "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+        },
+        "independent_source_review": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
+          "size_bytes": 13846,
+          "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
+          "mtime_ns": 1794985407533848850
+        },
+        "historical_linked_issue_or_follow_up_record_sets": [
+          {
+            "source_record_key": "unresolved_work",
+            "record_kind": "follow-up-work-records",
+            "record_count": 1,
+            "source_catalog": {
+              "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-first/catalog.json",
+              "size_bytes": 307453,
+              "sha256": "45198928e3b021ff3f3a32c842dee63f88d4b14614f1348b3a9589f279db4f4d"
+            },
+            "source_json_pointer": "/unresolved_work",
+            "source_record_container": "array",
+            "active": false,
+            "counts_as_active_record_set": false,
+            "counts_as_additional_source_units": false
+          }
+        ],
+        "previous_batch_observation": {
+          "population_id": "orochi-first-source-reading",
+          "unit": "partial Japanese-bearing source members",
+          "value": 1,
+          "unread_null_source_members": 0,
+          "explicit_source_observation_record_sets": [],
+          "linked_issue_or_follow_up_record_sets": [
+            {
+              "source_record_key": "remaining_source_issue",
+              "record_kind": "linked-partial-source-follow-up",
+              "record_count": 1,
+              "source_catalog": {
+                "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+                "size_bytes": 84761,
+                "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+              },
+              "source_json_pointer": "/units/0/remaining_source_issue",
+              "source_record_container": "singleton-scalar",
+              "active": true,
+              "counts_as_active_record_set": true,
+              "counts_as_additional_source_units": false,
+              "related_unit_ids": [
+                "kof94.orochi.first.montage.iori-utterance"
+              ]
+            }
+          ],
+          "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+          "catalog": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/current-membership-v2/orochi-first.json",
+            "size_bytes": 42929,
+            "sha256": "6ba64216325c74944e42aa938459ad36dc8e28fa0d749ecc8b5c715dcfb0674b"
+          },
+          "next_action": "Preserve partial text; recover only unoccluded source wording/quote from discriminating evidence.",
+          "baseline_record_catalog": {
+            "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+            "size_bytes": 2006538,
+            "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+          },
+          "source_followup_catalog": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+            "size_bytes": 84761,
+            "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+          },
+          "independent_source_review": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
+            "size_bytes": 13846,
+            "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
+            "mtime_ns": 1794985407533848850
+          },
+          "historical_linked_issue_or_follow_up_record_sets": [
+            {
+              "source_record_key": "unresolved_work",
+              "record_kind": "follow-up-work-records",
+              "record_count": 1,
+              "source_catalog": {
+                "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-first/catalog.json",
+                "size_bytes": 307453,
+                "sha256": "45198928e3b021ff3f3a32c842dee63f88d4b14614f1348b3a9589f279db4f4d"
+              },
+              "source_json_pointer": "/unresolved_work",
+              "source_record_container": "array",
+              "active": false,
+              "counts_as_active_record_set": false,
+              "counts_as_additional_source_units": false
+            }
+          ]
+        },
+        "member_key": "units",
+        "active_member_ids": [
+          "kof94.orochi.first.montage.iori-utterance"
+        ],
+        "member_filter": {
+          "unit_id_prefix": "kof94.orochi.first.",
+          "source_reading_confirmed": false
+        },
+        "selected_pages_source_promotion_count": 0
+      },
+      "disposition": "excluded-video-by-user",
+      "active": false,
+      "decision": {
+        "path": "work/text-image-scope-20261126-132119/decision.json",
+        "size_bytes": 1696,
+        "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+      }
+    },
+    {
+      "previous_population": {
+        "population_id": "orochi-last-source-reading",
+        "unit": "partial Japanese-bearing source members",
+        "value": 5,
+        "unread_null_source_members": 0,
+        "explicit_source_observation_record_sets": [
+          {
+            "source_record_key": "unresolved_observations",
+            "record_kind": "explicit-source-observation-records",
+            "record_count": 0,
+            "source_catalog": {
+              "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
+              "size_bytes": 318860,
+              "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
+            },
+            "source_json_pointer": "/unresolved_observations",
+            "source_record_container": "array",
+            "active": true,
+            "counts_as_active_record_set": true,
+            "counts_as_additional_source_units": false
+          }
+        ],
+        "linked_issue_or_follow_up_record_sets": [
+          {
+            "source_record_key": "unresolved",
+            "record_kind": "issue-records",
+            "record_count": 4,
+            "source_catalog": {
+              "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
+              "size_bytes": 318860,
+              "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
+            },
+            "source_json_pointer": "/unresolved",
+            "source_record_container": "array",
+            "active": true,
+            "counts_as_active_record_set": true,
+            "counts_as_additional_source_units": false
+          }
+        ],
+        "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+        "catalog": {
+          "path": "work/scope-batches-20261126-103028/video-partials-batch02/catalog.json",
+          "size_bytes": 50030,
+          "sha256": "fe3fd45a9a88cad5eaaa7874f1946e3645fe026d690cafc7a7b77f2a84a205b1"
+        },
+        "next_action": "가려진 원문/끝 구두점/시작 delimiter는 식별 가능한 원본 근거로만 회복한다. 선택된 source page 판독과 전체 영상 시간·variant·runtime 소비는 별도다.",
+        "baseline_record_catalog": {
+          "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+          "size_bytes": 2006538,
+          "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+        },
+        "source_followup_catalog": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+          "size_bytes": 84761,
+          "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+        },
+        "independent_source_review": {
+          "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
+          "size_bytes": 13846,
+          "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
+          "mtime_ns": 1794985407533848850
+        },
+        "previous_batch_observation": {
+          "population_id": "orochi-last-source-reading",
+          "unit": "partial Japanese-bearing source members",
+          "value": 6,
+          "unread_null_source_members": 0,
+          "explicit_source_observation_record_sets": [
+            {
+              "source_record_key": "unresolved_observations",
+              "record_kind": "explicit-source-observation-records",
+              "record_count": 0,
+              "source_catalog": {
+                "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
+                "size_bytes": 318860,
+                "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
+              },
+              "source_json_pointer": "/unresolved_observations",
+              "source_record_container": "array",
+              "active": true,
+              "counts_as_active_record_set": true,
+              "counts_as_additional_source_units": false
+            }
+          ],
+          "linked_issue_or_follow_up_record_sets": [
+            {
+              "source_record_key": "unresolved",
+              "record_kind": "issue-records",
+              "record_count": 4,
+              "source_catalog": {
+                "path": "work/scope/japanese-parallel-resume-2026-11-18/orochi-last-finish/catalog.json",
+                "size_bytes": 318860,
+                "sha256": "2854dec748ef386da510b6d7ec12ad1b725327ac430a4107fa31fe4f37b9a118"
+              },
+              "source_json_pointer": "/unresolved",
+              "source_record_container": "array",
+              "active": true,
+              "counts_as_active_record_set": true,
+              "counts_as_additional_source_units": false
+            }
+          ],
+          "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+          "catalog": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/current-membership-v2/orochi-last.json",
+            "size_bytes": 50163,
+            "sha256": "d133a4a631bc3d20ec65660d705837f97fa663f049e8bc79d135e2b44e87ce9b"
+          },
+          "next_action": "Preserve partial text; recover only unoccluded source wording/quote from discriminating evidence.",
+          "baseline_record_catalog": {
+            "path": "work/scope/japanese-source-expansion-2026-11-18/integration/catalog.json",
+            "size_bytes": 2006538,
+            "sha256": "0bd489c5cd1c686e8faf316fd1f2b2458174efe0be5ad1d4f93bdd4e8873812d"
+          },
+          "source_followup_catalog": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/video-recovery/catalog.json",
+            "size_bytes": 84761,
+            "sha256": "6919eaabefb8f6ed93186915c8e82de65b1f83817160af0450916b2c14c112c6"
+          },
+          "independent_source_review": {
+            "path": "work/scope/japanese-consumer-followup-2026-11-18/review-source-runtime/review.json",
+            "size_bytes": 13846,
+            "sha256": "4ea415375493b0d4ed45ac20e3cd26eeaafc41fbcaa6e9478da062185e42a1c3",
+            "mtime_ns": 1794985407533848850
+          }
+        },
+        "member_key": "units",
+        "active_member_ids": [
+          "kof94.orochi.jp.last.blood96-i-01",
+          "kof94.orochi.jp.last.blood96-i-02",
+          "kof94.orochi.jp.last.story97-kyo-orochi-prefix",
+          "kof94.orochi.jp.last.story97-kyo-orochi-tail",
+          "kof94.orochi.jp.last.revival-orochi-visible-fragments"
+        ],
+        "member_filter": {
+          "unit_id_prefix": "kof94.orochi.jp.last.",
+          "source_reading_confirmed": false
+        },
+        "selected_pages_source_promotion_count": 1
+      },
+      "disposition": "excluded-video-by-user",
+      "active": false,
+      "decision": {
+        "path": "work/text-image-scope-20261126-132119/decision.json",
+        "size_bytes": 1696,
+        "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+      }
+    },
+    {
+      "previous_population": {
+        "population_id": "nests-source-reading",
+        "unit": "partial Japanese-bearing source members",
+        "value": 3,
+        "unread_null_source_members": 0,
+        "explicit_source_observation_record_sets": [],
+        "linked_issue_or_follow_up_record_sets": [],
+        "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+        "catalog": {
+          "path": "work/scope-batches-20261126-103028/video-partials-batch02/catalog.json",
+          "size_bytes": 50030,
+          "sha256": "fe3fd45a9a88cad5eaaa7874f1946e3645fe026d690cafc7a7b77f2a84a205b1"
+        },
+        "next_action": "가려진 원문/끝 구두점/시작 delimiter는 식별 가능한 원본 근거로만 회복한다. 선택된 source page 판독과 전체 영상 시간·variant·runtime 소비는 별도다.",
+        "previous_batch_observation": {
+          "population_id": "nests-source-reading",
+          "unit": "partial Japanese-bearing source members",
+          "value": 3,
+          "unread_null_source_members": 0,
+          "explicit_source_observation_record_sets": [],
+          "linked_issue_or_follow_up_record_sets": [],
+          "count_relationship": "Partial members, unread/null members and linked issue/work records can overlap. Do not add their counts or interpret issue records as separate displays.",
+          "catalog": {
+            "path": "work/scope/japanese-parallel-resume-2026-11-18/nests-terminal/catalog.json",
+            "size_bytes": 764064,
+            "sha256": "13b13a0e22d7b059d19a3c65e877b6a83d47d94e894601a456847a6af633ca46"
+          },
+          "next_action": "Resolve exact remaining glyphs/endings using preserved native or selected decoded source frames."
+        },
+        "member_key": "units",
+        "active_member_ids": [
+          "kof94.video.nests.unit.d2000.maxima-what-cannon",
+          "kof94.video.nests.unit.d2001.zero-champions",
+          "kof94.video.nests.unit.d2001.voice-all-planned"
+        ],
+        "member_filter": {
+          "unit_id_prefix": "kof94.video.nests.",
+          "source_reading_confirmed": false
+        },
+        "selected_pages_source_promotion_count": 0
+      },
+      "disposition": "excluded-video-by-user",
+      "active": false,
+      "decision": {
+        "path": "work/text-image-scope-20261126-132119/decision.json",
+        "size_bytes": 1696,
+        "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+      }
+    }
+  ],
+  "historical_population_before_video_exclusion": {
+    "unit": "final whole-game Japanese translation units",
+    "value": null,
+    "status": "unresolved",
+    "whole_game_translation_unit_denominator": null,
+    "aggregation_policy": "References, fields, messages, physical graphics blocks and video pages are distinct measurements. No cross-cohort total, OCR-derived unit denominator or runtime completeness claim."
+  },
+  "previous_last_established_result": "새시험ISO에서본문42음절·기술표22음절실제한글표시통과. 본문2페이지/FFFE/FFFF/native owner재사용, 기술표원본7page복원/본문후재진입통과. v2새부팅/상태적재0,본문진입진단RAM쓰기9. 전체11172은행disc8937600B,subsetRAM128KiB. 전체loader/H/제품/최종채택미완료.",
+  "previous_current_direction_before_video_exclusion": {
+    "decision_record": "config/localization-scope.json",
+    "decision_id": "kof94.direction.offline-only-online-excluded.2026-11-25",
+    "user_statement": "그럼 온라인모드는 대상에서 제외하자",
+    "language_policy_record": "work/scope/japanese-scope-2026-11-17/decision.json",
+    "current_application_record": "work/offline-scope-20261125-131612/integration/checkpoint.json"
+  },
+  "source_selector_followup_2026_11_27": {
+    "stage_result": {
+      "path": "work/scope-followup-20261127-083636/integration/stage-result.json",
+      "size_bytes": 5409,
+      "sha256": "740a090bd7eda2448119d2f8fca92bc3ea37334020139e2894dc82ba97ef4697"
+    },
+    "catalog": {
+      "path": "work/scope-followup-20261127-083636/grc-selectors/catalog.json",
+      "size_bytes": 349949,
+      "sha256": "895177d2499a676c19f4411bf21ea70a4a94a6895f72ca20a42f4a3189342cd2"
+    },
+    "checkpoint": "work/scope-followup-20261127-083636/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-27-scope-followup.md",
+    "counts": {
+      "records": 1776,
+      "cohorts": 11,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "provisionally_retained": 1043,
+      "new_exclusions": 0,
+      "new_Japanese_units": 0,
+      "final_translation_denominator": null
+    },
+    "scope_assignment": {
+      "shared": 5,
+      "unresolved": 32,
+      "offline": 15
+    },
+    "full_consumer_state_remaining": 52,
+    "product_build_input": false
+  },
+  "previous_scope_followup_baseline": {
+    "path": "work/scope-followup-20261127-083636/baseline/docs/scope-status.json",
+    "size_bytes": 155325,
+    "sha256": "cc24b8223d38184061fe408529ec14666de007ca1f0a302139e96ccff7d3bb80"
+  },
+  "remaining_source_findings_2026_11_27": {
+    "stage_result": {
+      "path": "work/remaining-followup-20261127-02/integration/stage-result-v2.json",
+      "size_bytes": 7999,
+      "sha256": "66b2f5bfc94193bf5c2c5416bfd8ad6666f4de85001c52e3a33d8630b60d7bab"
+    },
+    "reading_projection": {
+      "path": "work/remaining-followup-20261127-02/integration/reading-projection-v2.json",
+      "size_bytes": 61543,
+      "sha256": "a436472a4ef5356cc1151d3dcba4c4afa61f5c48b2378ed005fb38d3cc3497e2"
+    },
+    "checkpoint": {
+      "path": "work/remaining-followup-20261127-02/integration/checkpoint-v2.json",
+      "size_bytes": 926,
+      "sha256": "2b73ec983d62bfd69ad1f99ea7fab1b685cfb86776b1a2740c6ada4006a8ed8b"
+    },
+    "handoff": "docs/session-handoff-2026-11-27-remaining-find.md",
+    "counts": {
+      "existing_source_index_records": 1776,
+      "existing_source_cohorts": 11,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "existing_provisional_remaining": 1043,
+      "source_index_records_added": 0,
+      "additional_confirmed_source_observations": 2,
+      "additional_physical_occurrences": 6,
+      "additional_palette_forms": 12,
+      "final_translation_denominator": null
+    },
+    "grc_counts": {
+      "offline": 20,
+      "shared": 12,
+      "unresolved": 20
+    },
+    "additional_source_observations": {
+      "path": "work/remaining-followup-20261127-02/integration/additional-source-observations.csv",
+      "size_bytes": 353,
+      "sha256": "b9ecf0553725839c5f04bfeffc9895baf2019a49c478c191c7680a95c8dbade1"
+    },
+    "remaining_sources": {
+      "path": "work/remaining-followup-20261127-02/integration/remaining-sources.csv",
+      "size_bytes": 249448,
+      "sha256": "065e30756b4ba41692f0e2f6465ab192dc5cf5aec5f17ff92d7cffc4610d0537"
+    },
+    "pending_grc_files": {
+      "path": "work/remaining-followup-20261127-02/integration/pending-grc-files.csv",
+      "size_bytes": 2267,
+      "sha256": "94cd677d36fade82c706773ac84ee48380e8c0b02bc82d208b3ae0ebdc476c84"
+    },
+    "product_build_input": false
+  },
+  "previous_remaining_find_baseline": {
+    "path": "work/remaining-followup-20261127-02/baseline/docs/scope-status.json",
+    "size_bytes": 161597,
+    "sha256": "e5251da9efc0045032590dbd9c72df840361092a66ffd0bd4c15b0866fa1206b"
+  },
+  "previous_neogeo_font_runtime_stage_baseline": {
+    "path": "work/neogeo-hangul-20261127/baseline/docs/scope-status.json",
+    "sha256": "13943ba2b34700fe94a53a1c666b975744e5d3405e226ffdf794fd628959b54d",
+    "last_checkpoint": "2026-11-27-remaining-text-image-find",
+    "last_established_result": "BG 일본어 표식2 확독, GRC offline20/shared12/미귀속20, DAT 분기 조건 정정, 네오지오 정상 대전 관측. 기존 원문1776/11·잔여1043·최종 분모null 유지.",
+    "current_development_artifact": {
+      "path": "work/font-runtime-20261126-084041/integration/build-02/core-font-runtime.iso",
+      "size_bytes": 2719744000,
+      "sha256": "506e8cf2052c48bbd0a3e9a5d86804540344e5f70396852cd535c026d1a43c4a",
+      "changed_bytes": 6619093,
+      "build_report": "work/font-runtime-20261126-084041/integration/build-02/build-report.json",
+      "input_policy": "development-poc-only",
+      "release_eligible": false,
+      "scope": "one Story0 synthetic42 and Ralf c01/s0 synthetic22; local PCSX2 2.8.2"
+    },
+    "new_runtime_sessions": 2,
+    "new_runtime_sessions_basis": "This remaining-find stage: original fresh Local VS and original fresh NeoGeo; prior boots and state analyses preserved separately",
+    "new_development_poc_iso_builds": 0,
+    "new_development_poc_iso_builds_basis": "Media scope records only; previous font artifact unchanged",
+    "next_action": "Resolve KOF selection/completion, BG05 and remaining GRC roots/states, DAT high-gate producer, Han/microtext and image visibility; derive adopted Hangul demand from offline translations"
+  },
+  "neogeo_font_runtime": {
+    "status": "bounded-output-pass-readability-open",
+    "verification_request_completed": true,
+    "runtime_font_visible": true,
+    "mode_u16": 256,
+    "BG_cache": 9,
+    "cell": [
+      16,
+      16
+    ],
+    "cellstride_bytes": 128,
+    "diagnostic_fixture_glyphs": 42,
+    "runtime_unique_mapped_Hangul": 42,
+    "full42_readability_pass": false,
+    "font_final_adoption": false,
+    "renderer_rejects": 0,
+    "pages": {
+      "page1_Hangul": 23,
+      "page2_Hangul": 19,
+      "FFFE_plane_clear": true,
+      "FFFF_immediate_plane_preserved": true,
+      "FFFF_permanent_hold_claim": false,
+      "FFFF_no_input_2s": "Original end timer progresses to native11cell ハッハッハッハッ",
+      "native_quote_and_post_order_restored": true,
+      "all4planes_managed_tags_retired": true
+    },
+    "font_comparison": {
+      "v1": "NotoSansKR Bold15 binary",
+      "v2": "NeoDunggeunmo v1.601 native bitmap16",
+      "Unifont16": "static readability improvement insufficient",
+      "v2_improved_or_clear_candidates": [
+        "괘",
+        "괜",
+        "앉",
+        "읽",
+        "찮"
+      ],
+      "v2_remaining_blind_mismatches_or_uncertainty": [
+        "값",
+        "계",
+        "궈",
+        "꿇",
+        "뛟",
+        "맑",
+        "몰",
+        "본",
+        "읊",
+        "의",
+        "통",
+        "힣"
+      ],
+      "whole_11172_source_vs_TTF22_pixel_differences_unresolved": true,
+      "final_font_adopted": false
+    },
+    "GS": {
+      "unique_Hangul_matched": 41,
+      "unique_Hangul_fixture": 42,
+      "unconfirmed_final_GS_glyph": "안",
+      "original_white_slot0_reuse_observed": true,
+      "raw_failed_pixel_checks_per4snapshot_set": 5,
+      "raw_failures_preserved": true,
+      "source_plane_bank_context_and_code_pass": true,
+      "native_retirement_source_cells": 1139,
+      "native_retirement_raw_checks": 1295,
+      "lifecycle_bounded_checks": 79,
+      "claim": "41/42 exact GS residency plus actual screenshot, not full42 pixel or readability approval"
+    },
+    "candidate_artifact": {
+      "path": "work/neogeo-hangul-20261127/build/build-02/core-font-runtime.iso",
+      "sha256": "54686af4b5f3f6ec46da34dcd5e787356a3688b0a428062e6534282046d0d5cb",
+      "fontbank_sha256": "463a527ad6ae5ec5894e41f661de191a8ca816397faa9499a8b3e5b2eae72544",
+      "changed_from_v1_bytes": 2316,
+      "font_range_bytes": 5376,
+      "differences_outside_font_range": 0
+    },
+    "primary_runtime": "work/neogeo-hangul-20261127/runtime/fresh-neodgm16-v2-retry",
+    "primary_runtime_fresh_boot": true,
+    "primary_runtime_state_loads": 0,
+    "primary_runtime_local_diagnostic_writes": 7,
+    "font_text_code_job_owner_RAM_injections": 0,
+    "normal_four_wins_verified": false,
+    "full11172_runtime_loading_verified": false,
+    "static_full16_bank_bytes": 1430016,
+    "static_full16_bank_in_ISO": false,
+    "existing_full32_24_banks_disk_bytes": 8937600,
+    "raw_three_profile_disk_demand_if_adopted": 10367616,
+    "reserved_boot_RAM_bytes": 131072,
+    "whole_offline_denominator": null,
+    "whole_Hangul_demand": null,
+    "font_readability_issue_state": "open",
+    "release_eligible": false,
+    "physical_PS2_verified": false,
+    "scope": "Offline Japanese text/images, online/video excluded, English/Roman names retained",
+    "prior_safe_aborts": [
+      "v1 timer observation expired before final write",
+      "first v2 wrapper status mismatch blocked before any RAM write; root orchestration error"
+    ],
+    "evidence": {
+      "handoff": "docs/session-handoff-2026-11-27-neogeo-font-runtime.md",
+      "v1_readability": "work/neogeo-hangul-20261127/review-03/report.md",
+      "v1_native_followup": "work/neogeo-hangul-20261127/review-03-followup/report.md",
+      "v2_blind_readability": "work/neogeo-hangul-20261127/review-bitmap-v2/report.md",
+      "v2_GS_and_lifecycle": "work/neogeo-hangul-20261127/gs16-analysis/runtime-v2/runtime-report.md",
+      "static_font_sources": "work/neogeo-hangul-20261127/font16-bitmap-candidate/report.md",
+      "immutable_candidate_source_record": "work/neogeo-hangul-20261127/font16-bitmap-candidate/candidate-record.json"
+    },
+    "next_actions": [
+      "Investigate16px compound vowel/final-consonant confusion on actual sentences and backgrounds; compare correction with larger glyph/layout effort",
+      "Resolve full16 source/TTF22 single-pixel differences before claiming complete equivalence",
+      "Connect final offline translations/H/active working sets to full-bank loading/cache design",
+      "Expand actual consumer/scene, full normal-play and hardware QA only against an identified artifact"
+    ],
+    "stage_result": "work/neogeo-hangul-20261127/integration/stage-result.json",
+    "checkpoint": "work/neogeo-hangul-20261127/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-27-neogeo-font-runtime.md",
+    "runtime_sessions": 5,
+    "fresh_boots": 4,
+    "state_loads": 1,
+    "actual_local_diagnostic_writes_all_runs": 16,
+    "captures": 77,
+    "PID_input_batches": 318,
+    "focus_samples": 62059,
+    "focus_violations": 0,
+    "hide_failures": 46,
+    "all_test_PIDs_terminated": true
   }
 }

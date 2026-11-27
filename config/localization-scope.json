@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "decision_id": "kof94.direction.offline-text-image-video-excluded.2026-11-26",
+  "state": "adopted",
+  "authority": "user",
+  "user_statement": "일단 텍스트와 이미지만 대상으로하자",
+  "created_utc": "2026-11-26T04:24:02.284820+00:00",
+  "scope": "Offline Japanese game text and non-video graphics; online mode and videos excluded",
+  "preserved_language_decision": {
+    "path": "work/scope/japanese-scope-2026-11-17/decision.json",
+    "size_bytes": 4321,
+    "sha256": "ae756a185cfd54a6041c7a390381c983c2234f31e4dafb481dd5a8519b2d7431"
+  },
+  "language_policy": {
+    "Japanese_offline": "In-scope offline text and non-video graphics only; video Japanese excluded",
+    "English_and_Roman_names": "preserve original; excluded from translation",
+    "unknown_or_shared_source": "resolve actual consumers; never exclude by filename or matching wording alone",
+    "Spanish_invitation": "prior separate language decision remains unresolved"
+  },
+  "online_mode": {
+    "translation": "excluded-by-user",
+    "runtime_and_input_QA": "not-applicable-to-current-scope",
+    "branches": [
+      "NF/NetFront browser including MESSAGE.INI",
+      "NTGUI network configuration and its saved-data title",
+      "DNAS authentication, failure HTML and MMBB external content",
+      "Local SAMPLE1 and other online-browser HTML diagnostics",
+      "NF keyboard/ku-ten input, editing and redisplay/persistence QA"
+    ],
+    "known_excluded_cohort": "message",
+    "additional_excluded_target_ids": [
+      "kof94.structured.kof94.disc-file.000.icon-title",
+      "kof94.structured.html.sample1.body-line12"
+    ]
+  },
+  "scope_projection": {
+    "source_index_records_preserved": 1776,
+    "source_cohorts_preserved": 11,
+    "excluded_source_record_count": 733,
+    "excluded_online_source_record_count": 495,
+    "excluded_video_source_record_count": 238,
+    "provisionally_retained_source_record_count": 1043,
+    "whole_offline_translation_denominator": null,
+    "whole_text_image_translation_denominator": null,
+    "measurement_limit": "Heterogeneous indexed text/image records retained for investigation, not final translation units",
+    "overlay": {
+      "path": "work/text-image-scope-20261126-132119/scope-overlay.json",
+      "size_bytes": 2025504,
+      "sha256": "84db4e3fbe7e05ff4a00baa17116a31a4494d3689323a0780f27ac4d3f22a5ee"
+    },
+    "source_review": {
+      "path": "work/text-image-scope-20261126-132119/report.json",
+      "size_bytes": 1278,
+      "sha256": "b04959e66d0ccd579746c37ea2c08053fe092a1e01ca053baffaffcd977e10af"
+    }
+  },
+  "evidence_baseline": {
+    "before_change_docs": {
+      "path": "work/offline-scope-20261125-131612/baseline/manifest.json",
+      "size_bytes": 1674,
+      "sha256": "7526e94972b7b3b40ebe43d256b2d4db2f806275160c6ebfc12ba13b10721dd0"
+    },
+    "previous_scope_checkpoint": {
+      "path": "work/browser-offline-20261125-075601/integration/checkpoint.json",
+      "size_bytes": 26541,
+      "sha256": "34e445158bcd30da25d86b6f627a8115c00114aa07463a170db0d6882e3dbece"
+    },
+    "service_history": {
+      "path": "work/online-service-history-20261125/service-history-evidence.json",
+      "size_bytes": 2753,
+      "sha256": "5b818d9c087a4b65a5d68214110a43a6d06ce98294043e09ff3139894aa77762"
+    },
+    "source_catalog": {
+      "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/catalog.json",
+      "size_bytes": 2038958,
+      "sha256": "0c58f4f38eb46e5d33c1ec7934d86e6b56b32c1506e34c8baa63b33958b7ec72"
+    }
+  },
+  "effects": {
+    "retired_tasks": {
+      "path": "work/offline-scope-20261125-131612/source-filter/online-task-retirement.json",
+      "size_bytes": 5985,
+      "sha256": "be1afea3a380dfbd7d6d3f8c332b79110e353d5a229cfc6a4bccbf380473490d"
+    },
+    "previous_browser_drafts_and_artifacts": "historical development evidence preserved; no longer active offline localization artifact or input",
+    "game_UI": "Keep original network entry and behavior; no removal/disable change authorized by this scope decision",
+    "future_build": "Use original source baseline. Preserve online-only original assets; shared core resources require proven offline boundaries and write protection. Do not promote existing browser-only ISO as offline product",
+    "release_eligible": false,
+    "technical_completion": false,
+    "video_exclusion": {
+      "source_records_excluded": 238,
+      "previous_source_and_evidence": "preserved",
+      "active_tasks_retired": [
+        "Video transcription and partial recovery",
+        "Whole movie temporal/variant coverage",
+        "Video subtitle/edit/reencode implementation and QA"
+      ]
+    }
+  },
+  "next_action": "KOF47/48의 실제 publisher/read와 내용, DAT 공유root의 공동guard/lifetime, GRC미귀속32·전체state52, BG_BIN30의 언어/표식, DAT4·GRC6표식과 본문/기술표의 채택 한글수요H를 조사한다. 온라인·영상은 제외하며 스페인어 초대장 정책은 보류한다.",
+  "reassessment": [
+    "New explicit user scope decision",
+    "A source thought online-only is consumed by the declared offline game path",
+    "Source revision changes",
+    "Explicit user media-scope decision: text/images only; video excluded"
+  ],
+  "claim_limit": "오프라인 텍스트·이미지 범위 유지. 원문1776/11 보존·제외733·잠정잔여1043·최종분모null. GRC boundedoffline15/shared5/미귀속32, 전체소비52미완료. DAT339·KOF2·BG_BIN30 언어/소비 미확정. 새원본부팅2/적재0/RAM쓰기0, 캡처7·포커스12798/침범0·hide실패20; PINE동시poll timeout/종료13 보존. 번역·ISO·제품0.",
+  "offline_story_investigation": {
+    "result": {
+      "path": "work/offline-story-20261125-133803/integration/stage-result.json",
+      "size_bytes": 6717,
+      "sha256": "f23b3e65a7aea9decbe53ab44e3d7a1fdd199480046c201ac5bb7c78c4a4b1fd"
+    },
+    "checkpoint": "work/offline-story-20261125-133803/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-25-offline-story.md"
+  },
+  "previous_scope_decision": {
+    "path": "work/text-image-scope-20261126-132119/baseline/config/localization-scope.json",
+    "size_bytes": 5489,
+    "sha256": "ad5a153c398ab369f0fcd45eb0dd1ea4feb963ee8deb746d223d2b0fec196db7"
+  },
+  "current_scope_decision": {
+    "path": "work/text-image-scope-20261126-132119/decision.json",
+    "size_bytes": 1696,
+    "sha256": "7acda7cfaa7f53254eb3cd3d48c062b1a709ce06c569c74156854ad1d6c05137"
+  },
+  "media_policy": {
+    "text_and_images": "in-scope",
+    "videos": "excluded-by-user",
+    "video_families": [
+      "MOVIE",
+      "OPENING",
+      "OROCHI",
+      "NESTS"
+    ],
+    "video_cohorts": [
+      "nests",
+      "opening",
+      "orochi-first",
+      "orochi-last"
+    ],
+    "video_follow_up_and_QA": "not-applicable",
+    "unknown_media": "Investigate whether it contains in-scope text/images; never exclude an opaque/shared container by name or absence of a current observation."
+  },
+  "source_selector_followup_2026_11_27": {
+    "stage_result": {
+      "path": "work/scope-followup-20261127-083636/integration/stage-result.json",
+      "size_bytes": 5409,
+      "sha256": "740a090bd7eda2448119d2f8fca92bc3ea37334020139e2894dc82ba97ef4697"
+    },
+    "catalog": {
+      "path": "work/scope-followup-20261127-083636/grc-selectors/catalog.json",
+      "size_bytes": 349949,
+      "sha256": "895177d2499a676c19f4411bf21ea70a4a94a6895f72ca20a42f4a3189342cd2"
+    },
+    "checkpoint": "work/scope-followup-20261127-083636/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-27-scope-followup.md",
+    "counts": {
+      "records": 1776,
+      "cohorts": 11,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "provisionally_retained": 1043,
+      "new_exclusions": 0,
+      "new_Japanese_units": 0,
+      "final_translation_denominator": null
+    },
+    "scope_assignment": {
+      "shared": 5,
+      "unresolved": 32,
+      "offline": 15
+    },
+    "full_consumer_state_remaining": 52,
+    "product_build_input": false
+  }
+}

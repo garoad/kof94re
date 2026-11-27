@@ -5448,11 +5448,7 @@
     "user_statement": "일본어 위주의 번역으로 전환하고 영어는 번역대상에서 제외하자 범위 확정하도록 조사 계속해",
     "current_application_record": "work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json"
   },
-  "current_checkpoint": {
-    "path": "work/scope/japanese-consumer-followup-2026-11-18/integration/checkpoint.json",
-    "size_bytes": 7136,
-    "sha256": "afdde65109c2ac71ee081096c3ab70f6c5d89ef6940675e3f8d7f987c7381b52"
-  },
+  "current_checkpoint": "work/remaining-followup-20261127-02/integration/checkpoint-v2.json",
   "historical_population": {
     "archive": {
       "path": "work/scope/japanese-parallel-resume-2026-11-18/baseline-documents/docs/text-map.json",
@@ -7700,5 +7696,89 @@
     },
     "new_confirmed_GRC_Japanese_units": 0,
     "record_counts_are_not_translation_workload": true
+  },
+  "source_selector_followup_2026_11_27": {
+    "stage_result": {
+      "path": "work/scope-followup-20261127-083636/integration/stage-result.json",
+      "size_bytes": 5409,
+      "sha256": "740a090bd7eda2448119d2f8fca92bc3ea37334020139e2894dc82ba97ef4697"
+    },
+    "catalog": {
+      "path": "work/scope-followup-20261127-083636/grc-selectors/catalog.json",
+      "size_bytes": 349949,
+      "sha256": "895177d2499a676c19f4411bf21ea70a4a94a6895f72ca20a42f4a3189342cd2"
+    },
+    "checkpoint": "work/scope-followup-20261127-083636/integration/checkpoint.json",
+    "handoff": "docs/session-handoff-2026-11-27-scope-followup.md",
+    "counts": {
+      "records": 1776,
+      "cohorts": 11,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "provisionally_retained": 1043,
+      "new_exclusions": 0,
+      "new_Japanese_units": 0,
+      "final_translation_denominator": null
+    },
+    "scope_assignment": {
+      "shared": 5,
+      "unresolved": 32,
+      "offline": 15
+    },
+    "full_consumer_state_remaining": 52,
+    "product_build_input": false
+  },
+  "remaining_source_findings_2026_11_27": {
+    "stage_result": {
+      "path": "work/remaining-followup-20261127-02/integration/stage-result-v2.json",
+      "size_bytes": 7999,
+      "sha256": "66b2f5bfc94193bf5c2c5416bfd8ad6666f4de85001c52e3a33d8630b60d7bab"
+    },
+    "reading_projection": {
+      "path": "work/remaining-followup-20261127-02/integration/reading-projection-v2.json",
+      "size_bytes": 61543,
+      "sha256": "a436472a4ef5356cc1151d3dcba4c4afa61f5c48b2378ed005fb38d3cc3497e2"
+    },
+    "checkpoint": {
+      "path": "work/remaining-followup-20261127-02/integration/checkpoint-v2.json",
+      "size_bytes": 926,
+      "sha256": "2b73ec983d62bfd69ad1f99ea7fab1b685cfb86776b1a2740c6ada4006a8ed8b"
+    },
+    "handoff": "docs/session-handoff-2026-11-27-remaining-find.md",
+    "counts": {
+      "existing_source_index_records": 1776,
+      "existing_source_cohorts": 11,
+      "excluded_online": 495,
+      "excluded_video": 238,
+      "excluded_total": 733,
+      "existing_provisional_remaining": 1043,
+      "source_index_records_added": 0,
+      "additional_confirmed_source_observations": 2,
+      "additional_physical_occurrences": 6,
+      "additional_palette_forms": 12,
+      "final_translation_denominator": null
+    },
+    "grc_counts": {
+      "offline": 20,
+      "shared": 12,
+      "unresolved": 20
+    },
+    "additional_source_observations": {
+      "path": "work/remaining-followup-20261127-02/integration/additional-source-observations.csv",
+      "size_bytes": 353,
+      "sha256": "b9ecf0553725839c5f04bfeffc9895baf2019a49c478c191c7680a95c8dbade1"
+    },
+    "remaining_sources": {
+      "path": "work/remaining-followup-20261127-02/integration/remaining-sources.csv",
+      "size_bytes": 249448,
+      "sha256": "065e30756b4ba41692f0e2f6465ab192dc5cf5aec5f17ff92d7cffc4610d0537"
+    },
+    "pending_grc_files": {
+      "path": "work/remaining-followup-20261127-02/integration/pending-grc-files.csv",
+      "size_bytes": 2267,
+      "sha256": "94cd677d36fade82c706773ac84ee48380e8c0b02bc82d208b3ae0ebdc476c84"
+    },
+    "product_build_input": false
   }
 }

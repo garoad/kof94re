@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "design_id": "kof94-offline-body-font-design-v1",
+  "purpose": "static-font-design-and-reference-rasterization",
+  "input_policy": "development-design-only",
+  "release_eligible": false,
+  "source_font": {
+    "name": "Noto Sans KR Bold",
+    "version": "2.004",
+    "size_bytes": 4816044,
+    "sha256": "5a6ceb287ed2fc6cfc6213144ebea68cbd94b20fc9eb873d8486493bf02d9bda",
+    "source_commit": "523d033d6cb47f4a80c58a35753646f5c3608a78",
+    "source_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/Sans/SubsetOTF/KR/NotoSansKR-Bold.otf",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://raw.githubusercontent.com/notofonts/noto-cjk/523d033d6cb47f4a80c58a35753646f5c3608a78/LICENSE",
+    "approval_scope": "identified-existing-source-candidate; final-game-typography-pending"
+  },
+  "toolchain": {
+    "Pillow": "13.0.0",
+    "FreeType": "2.14.3",
+    "fontTools": "4.68.0",
+    "layout_engine": "BASIC",
+    "anchor": "ls"
+  },
+  "repertoire": {
+    "reference_first": 44032,
+    "reference_last": 55203,
+    "reference_count": 11172,
+    "reference_kind": "complete-modern-precomposed-hangul-coverage-reference",
+    "product_required_hangul_count": null,
+    "product_subset_policy": "derive-sorted-unicode-membership-from-selected-corpus-and-runtime-inputs",
+    "normalization_policy": "require-NFC-input; do-not-silently-rewrite-prose"
+  },
+  "profiles": [
+    {"id": "new-mess-32", "consumer": "NEW_MESS", "cell_width": 32, "cell_height": 32, "pixel_size": 32, "x_origin": 1, "baseline_y": 28, "threshold": 128, "foreground_index": 1, "background_index": 0},
+    {"id": "new-mess-30", "consumer": "NEW_MESS", "cell_width": 32, "cell_height": 32, "pixel_size": 30, "x_origin": 2, "baseline_y": 27, "threshold": 128, "foreground_index": 1, "background_index": 0},
+    {"id": "sk-pv-24", "consumer": "SK_PV", "cell_width": 24, "cell_height": 24, "pixel_size": 24, "x_origin": 1, "baseline_y": 21, "threshold": 128, "foreground_index": 1, "background_index": 0},
+    {"id": "sk-pv-22", "consumer": "SK_PV", "cell_width": 24, "cell_height": 24, "pixel_size": 22, "x_origin": 2, "baseline_y": 20, "threshold": 128, "foreground_index": 1, "background_index": 0}
+  ],
+  "proposed_profiles": {
+    "NEW_MESS": "new-mess-30",
+    "SK_PV": "sk-pv-22",
+    "reason": "complete-reference-repertoire-has-zero-missing-empty-or-clipped-glyphs",
+    "status": "conditional-static-design; runtime-and-final-visual-approval-pending"
+  },
+  "reference_bank": {
+    "layout": "sequential-cells-linear-4bpp-low-nibble-first",
+    "glyph_order": "ascending-unicode-codepoint",
+    "logical_id_rule": "codepoint-minus-AC00; reference-bank-index-only",
+    "runtime_mapping_implemented": false,
+    "claim_limit": "Reference banks are not loadable replacements for either original atlas."
+  },
+  "preview": {
+    "background_rgb": [20, 24, 32],
+    "foreground_rgb": [245, 245, 240],
+    "scale": 2,
+    "rows": [
+      {"id": "existing-victory-poc-1", "text": "일본에선 최고일지 몰라도,", "status": "existing-unadopted-poc-candidate"},
+      {"id": "existing-victory-poc-2", "text": "세계에선 안 통하지!", "status": "existing-unadopted-poc-candidate"},
+      {"id": "density", "text": "괜찮 꽃 값 맑 앉 읽 삶 읊 꿇 뛟 힣", "status": "synthetic-glyph-stress-sequence"},
+      {"id": "compound-vowels", "text": "과 괘 괴 궈 궤 귀 의 와 왜 외 워 웨 위", "status": "synthetic-glyph-stress-sequence"},
+      {"id": "mixed-protected", "text": "KYO 94 1P ABC!? 가나", "status": "synthetic-protected-latin-and-digit-sequence"}
+    ],
+    "non_hangul_provider": "original-NEW_MESS-cells; space-is-advance-without-ink",
+    "comma_preview_alias": "ASCII-comma-placeholder-displays-original-ideographic-comma-cell-0074; no-product-encoding-policy",
+    "SK_PV_non_hangul_limit": "original-NEW_MESS-cells-scaled-with-NEAREST-for-static-comparison-only; actual-SK_PV-provider-not-shown",
+    "claim_limit": "Static index-contrast previews; no real background, game CLUT, UI width or screen rendering claim."
+  },
+  "scope": {
+    "online": "excluded",
+    "english_and_roman_names": "preserve-source-bytes-and-glyph-provider",
+    "verified_reassignable_source_cells": 0,
+    "new_mess_original_cells": 1024,
+    "sk_pv_original_cells": 700,
+    "whole_offline_translation_denominator": null
+  }
+}
