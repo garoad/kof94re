@@ -57,3 +57,4 @@ desktop.ini
 *.[pP]2[sS]
 *.xdelta
 *.xdelta3
+!/patch/xdelta/*.xdelta

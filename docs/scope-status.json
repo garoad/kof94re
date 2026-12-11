@@ -4,8 +4,8 @@
   "source_profile": "config/source-profile.json",
   "objective": "온라인·영상을 제외한 오프라인 텍스트·이미지의 일본어 원문과 소비 경계를 확정하고 한글화한다. 영어와 Roman 이름은 보존한다.",
   "state": "in_progress",
-  "last_checkpoint": "2026-11-27-neogeo-font-runtime-readability-open",
-  "last_established_result": "네오지오BG09/16픽셀 한글42음절 출력·두페이지/FFFE/원문복원 확인. GS41/42·안미확정·원시5실패 보존, 일부받침 가독성미합격. 후보2ISO/5실행 모두종료·포커스침범0. 전체분모/H/loader/제품 미완료.",
+  "last_checkpoint": "2026-12-04-v11-Neo-game-border-cause-and-rate-layout-in-progress",
+  "last_established_result": "v11 Neo 초대장 오른쪽 잘림은 원본 game border overwrite. 실제 HW draw39 전252/후124 native foreground,128px 삭제와 full640target/scissor/GS pre-Merge를 확인. 독립245checks·834source/ELF/EE words·동기화HW/SW RGB exact. 진단4적재·새부팅/RAM개입0·모든PID종료/포커스침범0. 배치수리/새빌드는 진행 중.",
   "current_direction": {
     "decision_record": "config/localization-scope.json",
     "decision_id": "kof94.direction.offline-text-image-video-excluded.2026-11-26",
@@ -1056,11 +1056,11 @@
       "scope": "bounded original observations; full story and offline runtime remain pending"
     }
   },
-  "new_runtime_sessions": 5,
+  "new_runtime_sessions": 4,
   "new_translations": 0,
   "new_product_builds": 0,
-  "next_action": "Resolve NeoGeo16 compound vowel/final-consonant readability and source/TTF22 pixel differences; connect adopted offline translations/H/working sets to loader/cache, while remaining KOF/GRC/DAT source investigations stay open.",
-  "claim_limit": "오프라인 텍스트·이미지 범위 유지. 원문1776/11 보존·제외733·잠정잔여1043·최종분모null. GRC boundedoffline15/shared5/미귀속32, 전체소비52미완료. DAT339·KOF2·BG_BIN30 언어/소비 미확정. 새원본부팅2/적재0/RAM쓰기0, 캡처7·포커스12798/침범0·hide실패20; PINE동시poll timeout/종료13 보존. 번역·ISO·제품0.",
+  "next_action": "17셀·장면별 행 수·모든 문자/공백/reset 보존을 독립 확인한 LF 배치 후보를 strict serializer·Expected Write·build gate에 연결하고, 같은 artifact의 host·숨긴 새 부팅·긴 대사/초대장/main32/SK/Story/ending을 회귀한다. 후속 모델 작업은 작은 단일 세션으로 진행한다.",
+  "claim_limit": "Fixed v11 game-side clipping cause and bounded original-byte naming/host proofs only. No layout correction, new build, full routes/readability/offline denominator/human final wording or font approval/distribution claim yet.",
   "source_population_investigations": [
     {
       "scope_id": "grc",
@@ -1671,10 +1671,10 @@
     "path": "work/browser-hangul-20261120-144137/baseline/scope-status.json",
     "sha256": "054f47c155c5c86886b5f737ea96ffdf389e75df88666bdaa8dc46bd9fcdd47e"
   },
-  "new_runtime_sessions_basis": "This NeoGeo font stage:4fresh boots and1same-ISO saved-state resume. Safe precondition aborts preserved separately.",
-  "new_development_poc_iso_builds": 2,
+  "new_runtime_sessions_basis": "Current root04: four hidden isolated diagnostic state-load runs on fixed v11, zero fresh boots/RAM writes; prior natural routes remain their own artifact/run evidence.",
+  "new_development_poc_iso_builds": 0,
   "new_development_poc_translation_candidates": 0,
-  "new_translations_basis": "Current source investigation; no source wording or translated text changed.",
+  "new_translations_basis": "Frozen authored wording/font/source inputs unchanged; proposed LF-only layout derivative is not an adopted translation or release approval.",
   "new_product_builds_basis": "Original ISO observed; no new ISO or product builds.",
   "runtime_observation_2026_11_20": {
     "path": "work/browser-hangul-20261120-144137/runtime/summary.json",
@@ -1714,7 +1714,7 @@
     "size_bytes": 85249,
     "sha256": "5cfd25180a8de7ecfad658f242bfdfb72f4627fb070890257155d188b94eff9a"
   },
-  "new_development_poc_iso_builds_basis": "New16px adapter plus glyph-only readability variant, both from immutable source; earlier general-mode ISO preserved.",
+  "new_development_poc_iso_builds_basis": "Current root04 no new ELF/ISO yet; layout-only derivative is being prepared in separate small single model session.",
   "reused_development_poc_translation_candidates": 0,
   "previous_browser_offline_stage_baseline": {
     "path": "work/browser-offline-20261125-075601/baseline/scope-status.json",
@@ -2467,14 +2467,14 @@
     "video_mode": "excluded-by-user"
   },
   "current_development_artifact": {
-    "path": "work/neogeo-hangul-20261127/build/build-02/core-font-runtime.iso",
+    "path": "work/translation-resume-20261203-08/build-development-01/kof94-multiprovider-development.iso",
     "size_bytes": 2719744000,
-    "sha256": "54686af4b5f3f6ec46da34dcd5e787356a3688b0a428062e6534282046d0d5cb",
-    "changed_bytes": 6621722,
-    "build_report": "work/neogeo-hangul-20261127/build/build-02/build-report.json",
+    "sha256": "d26c88622e20feb467876497912af4149ba94ec0e7308fd245d57a40b3d9b80a",
+    "changed_bytes": 3106514,
+    "build_report": "work/translation-resume-20261203-08/build-development-01/artifact-manifest.json",
     "input_policy": "development-poc-only",
     "release_eligible": false,
-    "scope": "NeoGeo Story0 synthetic42 bitmap16 candidate; existing NEW_MESS32/SK24 synthetic fixtures preserved; readability open"
+    "scope": "Frozen body378/SK324 v11 with1048 static registrations; root09 Neo invitation/victory natural samples; root04 same-state clipping cause only; current-v11 main32/SK fresh regression remains open"
   },
   "previous_online_exclusion_baseline": {
     "path": "work/offline-scope-20261125-131612/baseline/scope-status.json",
@@ -3454,5 +3454,315 @@
     "focus_violations": 0,
     "hide_failures": 46,
     "all_test_PIDs_terminated": true
+  },
+  "previous_native_transition_stage_baseline": {
+    "scope_status": {
+      "path": "work/translation-resume-20261203-05/baseline/docs/scope-status.json",
+      "size_bytes": 172060,
+      "sha256": "1cf246e00a4e107fde8a5bb9fe3a9279b79236ee35959a53e53ec510df06aee2"
+    },
+    "last_checkpoint": "2026-11-27-neogeo-font-runtime-readability-open",
+    "last_established_result": "네오지오BG09/16픽셀 한글42음절 출력·두페이지/FFFE/원문복원 확인. GS41/42·안미확정·원시5실패 보존, 일부받침 가독성미합격. 후보2ISO/5실행 모두종료·포커스침범0. 전체분모/H/loader/제품 미완료.",
+    "current_development_artifact": {
+      "path": "work/neogeo-hangul-20261127/build/build-02/core-font-runtime.iso",
+      "size_bytes": 2719744000,
+      "sha256": "54686af4b5f3f6ec46da34dcd5e787356a3688b0a428062e6534282046d0d5cb",
+      "changed_bytes": 6621722,
+      "build_report": "work/neogeo-hangul-20261127/build/build-02/build-report.json",
+      "input_policy": "development-poc-only",
+      "release_eligible": false,
+      "scope": "NeoGeo Story0 synthetic42 bitmap16 candidate; existing NEW_MESS32/SK24 synthetic fixtures preserved; readability open"
+    },
+    "new_runtime_sessions": 5,
+    "new_development_poc_iso_builds": 2
+  },
+  "translation_runtime_2026_12_03": {
+    "status": "v10-current-main32-lifecycle-pass-neo-runtime-open",
+    "handoff": "docs/session-handoff-2026-12-03-runtime-expansion.md",
+    "session_plan": {
+      "path": "work/translation-resume-20261203-05/session-plan.json",
+      "size_bytes": 1690,
+      "sha256": "171b52839f8572b4ed308bff20b6440ded6ed2c41ab713aba2a662c9623ea3ef"
+    },
+    "frozen_inputs": {
+      "path": "work/translation-resume-20261203-01/integration-final/freeze-manifest.json",
+      "size_bytes": 11143,
+      "sha256": "eae225c2a5309ea44cca87f9fe82efc3bc49a6612451a2b4ab1cfcbd9dd1765d"
+    },
+    "body_units": 378,
+    "command_fields": 324,
+    "body_custom_glyphs": 576,
+    "command_Hangul_syllables": 259,
+    "skill_physical_streams": 26,
+    "source_records": 378,
+    "conditional_registrations": 855,
+    "translation_changes_this_stage": 0,
+    "human_final_approval": false,
+    "distribution_eligible": false,
+    "all_individual_routes_verified": false,
+    "whole_offline_denominator": null,
+    "prior_v8_failure": {
+      "path": "work/translation-resume-20261203-05/reason10-state-observation.json",
+      "size_bytes": 99202,
+      "sha256": "9773473c5f6428bcce4c3fbd33e7081efaf22f388df15721672ca622ce78d6d1"
+    },
+    "prior_v8_shutdown": {
+      "path": "work/translation-resume-20261203-05/prior-runtime-shutdown-review.json",
+      "size_bytes": 659,
+      "sha256": "434efc2aabd5c438436df179f46e59aae1368501a35c884a8a2e9c87b18c7d94"
+    },
+    "current_artifact": {
+      "path": "work/translation-resume-20261203-06/build-development-01/artifact-manifest.json",
+      "size_bytes": 6577,
+      "sha256": "46dd20afa19bde8499474061106b00df7403c88f2ae16f216231a94b2931d7f1"
+    },
+    "current_complete_plan": {
+      "path": "work/translation-resume-20261203-06/plan-lifecycle-01/plan.json",
+      "size_bytes": 934537,
+      "sha256": "7ca1b19eaf0a2eec33aa43674654aaedbbdd4c6ad2d4273fbe47c42499e41559"
+    },
+    "additional32_and_BG09_16_actual_registrations": 0,
+    "runtime_runs": [
+      {
+        "run": "work/translation-resume-20261203-05/runtime-boot-01",
+        "fresh_boots": 1,
+        "state_loads": 0,
+        "RAM_interventions": 0,
+        "capture_count": 11,
+        "completed_body_source": "dlg.004a5fe0",
+        "actual_body_GS_cells": 18,
+        "body_GS_indices_exact": 18432,
+        "FFFF_persistent_selector_minus1_observed": true,
+        "native_entry_visible_text": "GAME OVER",
+        "CONTINUE_countdown_choice_interaction_verified": false,
+        "native_to_attract_to_main_menu_observed": true,
+        "actual_skill_streams": [
+          "skill.stream.00004d92",
+          "skill.stream.00000900"
+        ],
+        "body_and_SK_rejects": 0,
+        "all_run_PIDs_terminated": true,
+        "focus_samples": 52321,
+        "focus_violations": 0,
+        "hide_failures": 9
+      },
+      {
+        "run": "work/translation-resume-20261203-06/runtime-boot-01",
+        "fresh_boots": 1,
+        "state_loads": 0,
+        "RAM_interventions": 0,
+        "completed_body_sources": [
+          "dlg.004a4f50",
+          "dlg.004a5790"
+        ],
+        "actual_body_GS_cells": [
+          22,
+          19
+        ],
+        "body_GS_indices_exact": [
+          22528,
+          19456
+        ],
+        "actual_second_source_FFFF_GS_selector_minus1_observed": true,
+        "font_reset_calls": 2,
+        "attachments_retired": 1,
+        "second_source_epoch": 2,
+        "native_entry_visible_text": "CONTINUE 3",
+        "CONTINUE_countdown_expiry_verified": true,
+        "CONTINUE_confirm_choice_verified": false,
+        "native_to_main_menu_observed": true,
+        "actual_skill_streams": [
+          "skill.stream.00000c96",
+          "skill.stream.00002254"
+        ],
+        "body_and_SK_rejects": 0,
+        "all_run_PIDs_terminated": true,
+        "focus_samples": 30030,
+        "focus_violations": 0,
+        "hide_failures": 10,
+        "result": {
+          "path": "work/translation-resume-20261203-07/observations/23-main32-run-final-summary.json",
+          "size_bytes": 1758,
+          "sha256": "2f4100c8b61d406cb0e2869459c11d5f20d735511c607d6de31ba5378ee1e85f"
+        }
+      }
+    ],
+    "v9_runtime_result": {
+      "path": "work/translation-resume-20261203-06/v9-native-transition-result.json",
+      "size_bytes": 11222,
+      "sha256": "1feb5fe6371a1063b425a03943723de59e34919f3a7451adc3887989a214c89c"
+    },
+    "independent_v9_host_report": {
+      "path": "work/translation-resume-20261203-05/reason10-host/candidate-validation-01/full-regression/report.json",
+      "size_bytes": 84964,
+      "sha256": "8c3e40ce93ec16c6bf72d14c2b2dd8cf744b8645945fb1cf57d6d038f4695fd2"
+    },
+    "current_v10_static_candidate": {
+      "status": "static-and-bounded-main32-runtime-pass-Neo-open",
+      "work": "work/translation-resume-20261203-06/lifecycle-repair",
+      "source_hooks": 11,
+      "additional_registrations": 477,
+      "total_registrations": 855,
+      "metadata_capacity_bytes": 40960,
+      "candidate_metadata_used_bytes": 35552,
+      "incremental_RAM_and_heap_loss_bytes": 0,
+      "allocation_proof": {
+        "path": "work/translation-resume-20261203-05/allocation-extended-metadata/validation-01/proof.json",
+        "size_bytes": 20566,
+        "sha256": "86476416724bd95d225667345570b89d21f6fa940fb60777283ef861e35a3d2a"
+      },
+      "registration_classes": {
+        "path": "work/translation-resume-20261203-06/registration-class-inputs.json",
+        "size_bytes": 1581,
+        "sha256": "172078b06f464e798c607656d7cdb42e813bfb1f3e1f72124f0751750b8d0cf5"
+      },
+      "producer_admission_verified": true,
+      "ELF_or_ISO_created": true,
+      "runtime_verified": true,
+      "runtime_claim": "Two main32 CPU victory sources and reset/rebind/terminal/native/menu/SK transitions; not all conditional routes",
+      "complete_plan": {
+        "path": "work/translation-resume-20261203-06/plan-lifecycle-01/plan.json",
+        "size_bytes": 934537,
+        "sha256": "7ca1b19eaf0a2eec33aa43674654aaedbbdd4c6ad2d4273fbe47c42499e41559"
+      },
+      "independent_integration_audit": {
+        "path": "work/translation-resume-20261203-06/integration-audit/final-02/report.json",
+        "size_bytes": 23862,
+        "sha256": "c65bb3e2b98c0ac8e41a4de6fe1ef7cfaa5424b0daf362e186c284d233bcfe5d"
+      },
+      "independent_host": {
+        "path": "work/translation-resume-20261203-06/lifecycle-host/report.json",
+        "size_bytes": 6241,
+        "sha256": "ae5e5bb88ebd9cad5eec1e65c92f527b2de670a88d0acb14f9b24c37b556f742"
+      }
+    },
+    "current_registered_BG09_16_conditionals": 243,
+    "current_v10_main32_summary": {
+      "path": "work/translation-resume-20261203-07/observations/23-main32-run-final-summary.json",
+      "size_bytes": 1758,
+      "sha256": "2f4100c8b61d406cb0e2869459c11d5f20d735511c607d6de31ba5378ee1e85f"
+    },
+    "active_Neo_runtime": {
+      "run": "work/translation-resume-20261203-07/runtime-neo-01",
+      "PID": 48864,
+      "supervisor_PID": 48843,
+      "fresh_boot": true,
+      "state_loads": 0,
+      "RAM_interventions": 0,
+      "status": "title/game-select/native navigation in progress",
+      "termination_verified": false,
+      "current_artifact": {
+        "path": "work/translation-resume-20261203-06/build-development-01/kof94-multiprovider-development.iso",
+        "size_bytes": 2719744000,
+        "sha256": "9dc8bd4faca6d8362f809242c54fb362a7f527d9c4e991e27e7104f2a338cec9",
+        "changed_bytes": 3104625
+      }
+    },
+    "proposed_body_route_expansion": {
+      "status": "source-class-and-count-only-allocation-proof-in-progress",
+      "work": "work/translation-resume-20261203-06/body-route-closure",
+      "proposed_additional_registrations": 193,
+      "proposed_total_registrations": 1048,
+      "proposed_metadata_capacity_bytes": 43008,
+      "proposed_SK_code_capacity_bytes": 2048,
+      "proposed_combined_metadata_used_bytes": 41696,
+      "current_artifact_unchanged": true,
+      "runtime_verified": false
+    }
+  },
+  "previous_clear_lifecycle_stage_baseline": {
+    "scope_status": {
+      "path": "work/translation-resume-20261203-06/baseline/docs/scope-status.json",
+      "size_bytes": 175738,
+      "sha256": "ee7129c503bd6542a142f037fb6198bcb88a1f8c401e72df953b464fe164f0e6"
+    },
+    "worklog": {
+      "path": "work/translation-resume-20261203-06/baseline/docs/worklog.md",
+      "size_bytes": 20635,
+      "sha256": "00b84868cf413a7a78c2da237a37f16fc8ae20427e59c35e52f0f51c13488259"
+    },
+    "handoff": "docs/session-handoff-2026-12-03-native-transition.md"
+  },
+  "previous_v10_runtime_expansion_stage_baseline": {
+    "scope_status": {
+      "path": "work/translation-resume-20261203-07/baseline/docs/scope-status.json",
+      "size_bytes": 179067,
+      "sha256": "d9b5c2469f182c5c5faaa9b5dec2200f71cb5f7b56a54b438275f95946c6af89"
+    },
+    "worklog": {
+      "path": "work/translation-resume-20261203-07/baseline/docs/worklog.md",
+      "size_bytes": 21932,
+      "sha256": "94de6a596c0fad263016e3b5ef31b2ff6f9f0c36c424c0f41ac9ececc645bda2"
+    },
+    "handoff": "docs/session-handoff-2026-12-03-clear-lifecycle.md"
+  },
+  "previous_v11_rate_clipping_stage_baseline": {
+    "scope_record_before_resume": {
+      "path": "work/translation-resume-20261204-01/baseline/docs/scope-status.json",
+      "size_bytes": 182937,
+      "sha256": "2a67795210a57a3b91ba7e3a4dc90770a979740d47a52ab1d5a1b01be1ee77a2"
+    },
+    "latest_handoff_at_resume": "docs/session-handoff-2026-12-03-rate-neo-clipping.md",
+    "actual_v11_artifact": {
+      "path": "work/translation-resume-20261203-08/build-development-01/artifact-manifest.json",
+      "size_bytes": 7362,
+      "sha256": "cbb24b4f0530304edd15e0ecf8f2e914e5d795e4659cbec206520d13419203ff"
+    }
+  },
+  "translation_runtime_2026_12_04": {
+    "status": "game-border-cause-confirmed-layout-candidate-in-progress",
+    "handoff": "docs/session-handoff-2026-12-04-neo-layout-rate.md",
+    "session_plan": {
+      "path": "work/translation-resume-20261204-01/session-plan.json",
+      "size_bytes": 1207,
+      "sha256": "2f8d6a7b9f5685ac6febedf6f39c2f0b765fdc78018966669eb66ffc47ea4651"
+    },
+    "source_baseline": {
+      "path": "work/translation-resume-20261203-08/build-development-01/artifact-manifest.json",
+      "size_bytes": 7362,
+      "sha256": "cbb24b4f0530304edd15e0ecf8f2e914e5d795e4659cbec206520d13419203ff"
+    },
+    "cause_report": {
+      "path": "work/translation-resume-20261204-01/gs-pipeline-source/report.json",
+      "size_bytes": 4940,
+      "sha256": "0fb4c3aeda9767795e694dacf35fff779761f017b86c1e72f4949a266af40a8a"
+    },
+    "screen_transforms": {
+      "path": "work/translation-resume-20261204-01/gs-pipeline-source/consumer-screen-transforms.json",
+      "size_bytes": 3423,
+      "sha256": "b740176f8eb9e988ff969e498e9a86ff518ca92336be44591dab52a632ce9cce"
+    },
+    "diagnostic_runtime": {
+      "path": "work/translation-resume-20261204-01/runtime-diagnosis-summary.json",
+      "size_bytes": 1785,
+      "sha256": "a178ce607f0003405f39830ee71f2ab0c1338aadbf4d95615a742906ecb3959d"
+    },
+    "DAT_followup": {
+      "path": "work/translation-resume-20261204-01/dat-offline-followup/report.json",
+      "size_bytes": 8570,
+      "sha256": "7e52c524a778f094acdb6e27fd2715a39e4a4e9a3c7118c6fe827c6536f13b96"
+    },
+    "GRC_partial_independent_replay": {
+      "path": "work/translation-resume-20261204-01/grc-audit-01/verification-independent.json",
+      "size_bytes": 145472,
+      "sha256": "eb268e75bd575a8e36e1b66f56aa76e98a7ff280f2ad1770fa67913919320166"
+    },
+    "rate_limit": {
+      "path": "work/translation-resume-20261204-01/stream-diagnosis/current-rate-limit.json",
+      "size_bytes": 5221,
+      "sha256": "15863a6870a6c7d57a25bfe5320c8fb39ddd065e049a43eca46084f70fbfc72f"
+    },
+    "candidate_work": "work/translation-resume-20261204-01/layout-candidate",
+    "candidate_adopted": false,
+    "body_units": 378,
+    "command_fields": 324,
+    "conditional_registrations": 1048,
+    "whole_offline_denominator": null,
+    "wording_changes": 0,
+    "font_changes": 0,
+    "new_product_builds": 0,
+    "human_final_approval": false,
+    "distribution_eligible": false,
+    "current_model_parallel_workers": 1
   }
 }
